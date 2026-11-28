@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 28 Nov 2026 20:45 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 28 Nov 2026 20:55 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -9,9 +9,11 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
+| 🔥 **POST THESE** | 72 | ohnePixel | Pixel's baffling radio moment #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-2049_s072_ohnepixel_p73.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-2049_s072_ohnepixel_p73.txt) |
 | 🔥 **POST THESE** | 71 | ohnePixel | Pixel picks a car for Lucia #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-2000_s071_ohnepixel_p65.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-2000_s071_ohnepixel_p65.txt) |
-| 🔥 **POST THESE** | 68 | ohnePixel | Pixel explores the luxe hotel #GTA6 launch | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-2010_s068_ohnepixel_p66.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-2010_s068_ohnepixel_p66.txt) |
-| 🔥 **POST THESE** | 67 | Nick Eh 30 | #GTA6 Van Wait Drama on Launch Day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2000_s067_nickeh30_p48.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2000_s067_nickeh30_p48.txt) |
+| 🔥 **POST THESE** | 68 | Nick Eh 30 | Nick’s High‑Altitude Hunt #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2048_s068_nickeh30_p53.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2048_s068_nickeh30_p53.txt) |
+|  | 68 | ohnePixel | Pixel explores the luxe hotel #GTA6 launch | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-2010_s068_ohnepixel_p66.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-2010_s068_ohnepixel_p66.txt) |
+|  | 67 | Nick Eh 30 | #GTA6 Van Wait Drama on Launch Day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2000_s067_nickeh30_p48.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2000_s067_nickeh30_p48.txt) |
 |  | 66 | ohnePixel | #GTA6 Chaos on Floor 7 – Pixel’s wild car moment | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-2038_s066_ohnepixel_p71.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-2038_s066_ohnepixel_p71.txt) |
 |  | 63 | ohnePixel | #GTA6 Unexpected chaos on launch day! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-2017_s063_ohnepixel_p68.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-2017_s063_ohnepixel_p68.txt) |
 |  | 62 | ohnePixel | #GTA6 Launch Chaos: Pixel's Car Comes Back to Life | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-2040_s062_ohnepixel_p72.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-2040_s062_ohnepixel_p72.txt) |
