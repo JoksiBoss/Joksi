@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 28 Nov 2026 17:36 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 28 Nov 2026 17:37 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -16,6 +16,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 74 | ohnePixel | #GTA6 Rooftop Mystery Unfolds! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1716_s074_ohnepixel_p35.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1716_s074_ohnepixel_p35.txt) |
 |  | 70 | Nick Eh 30 | Nick: "Oh why did he die?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1723_s070_nickeh30_p30.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1723_s070_nickeh30_p30.txt) |
 |  | 70 | Nick Eh 30 | Nick: "Okay fuel's up and ready to go guys" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1720_s070_nickeh30_p31.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1720_s070_nickeh30_p31.txt) |
+|  | 69 | ohnePixel | #GTA6 Rooftop Rumble: Pixel Calls Out Littering Chaos | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1736_s069_ohnepixel_p39.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1736_s069_ohnepixel_p39.txt) |
 |  | 69 | ohnePixel | Pixel hits 8K subs on chaotic roof #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1706_s069_ohnepixel_p33.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1706_s069_ohnepixel_p33.txt) |
 |  | 66 | ohnePixel | #GTA6 Launch Day Rooftop Mayhem | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1736_s066_ohnepixel_p38.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1736_s066_ohnepixel_p38.txt) |
 |  | 65 | Nick Eh 30 | Nick: "Aw man I feel bad for me!" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1725_s065_nickeh30_p32.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1725_s065_nickeh30_p32.txt) |
