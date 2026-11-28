@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 28 Nov 2026 17:24 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 28 Nov 2026 17:25 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -13,6 +13,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 78 | ohnePixel | #GTA6 Pixel's chaotic chat showdown | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1716_s078_ohnepixel_p34.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1716_s078_ohnepixel_p34.txt) |
 | 🔥 **POST THESE** | 74 | ohnePixel | #GTA6 Rooftop Mystery Unfolds! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1716_s074_ohnepixel_p35.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1716_s074_ohnepixel_p35.txt) |
 |  | 70 | Nick Eh 30 | Nick: "Oh why did he die?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1723_s070_nickeh30_p30.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1723_s070_nickeh30_p30.txt) |
+|  | 70 | Nick Eh 30 | Nick: "Okay fuel's up and ready to go guys" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1720_s070_nickeh30_p31.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1720_s070_nickeh30_p31.txt) |
 |  | 69 | ohnePixel | Pixel hits 8K subs on chaotic roof #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1706_s069_ohnepixel_p33.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1706_s069_ohnepixel_p33.txt) |
 |  | 54 | ohnePixel | Pixel: "You think we needed him?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1713_s054_ohnepixel_p28.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1713_s054_ohnepixel_p28.txt) |
 |  | 38 | Nick Eh 30 | Nick: "But this goes even further" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1705_s038_nickeh30_p29.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1705_s038_nickeh30_p29.txt) |
