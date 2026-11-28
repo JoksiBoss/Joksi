@@ -11,6 +11,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 85 | Nick Eh 30 | Nick: "We're doing good" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1606_s085_nickeh30_p18.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1606_s085_nickeh30_p18.txt) |
 | 🔥 **POST THESE** | 64 | ohnePixel | Pixel: "Or a West shit video?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1603_s064_ohnepixel_p19.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1603_s064_ohnepixel_p19.txt) |
+|  | 53 | ohnePixel | Pixel: "What's what's what's what's I'm dead" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1610_s053_ohnepixel_p20.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1610_s053_ohnepixel_p20.txt) |
 
 ### 28/11/2026 15:00–16:00 CET
 
