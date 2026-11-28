@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 28 Nov 2026 21:55 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 28 Nov 2026 22:05 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -18,6 +18,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 62 | ohnePixel | #GTA6 Launch Chaos: Cordell’s Release | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-2110_s062_ohnepixel_p76.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-2110_s062_ohnepixel_p76.txt) |
 |  | 60 | Nick Eh 30 | Nick discovers a weird Easter egg #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2151_s060_nickeh30_p61.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2151_s060_nickeh30_p61.txt) |
 |  | 60 | Nick Eh 30 | Nick’s Safe Code Chaos #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2104_s060_nickeh30_p56.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2104_s060_nickeh30_p56.txt) |
+|  | 57 | Nick Eh 30 | Nick: "He's not scared of me" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2159_s057_nickeh30_p62.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2159_s057_nickeh30_p62.txt) |
 |  | 57 | Nick Eh 30 | Nick Gets a 4x4 Upgrade #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2117_s057_nickeh30_p58.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2117_s057_nickeh30_p58.txt) |
 |  | 51 | Nick Eh 30 | Nick: "Oh my god!" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2137_s051_nickeh30_p60.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2137_s051_nickeh30_p60.txt) |
 |  | 50 | Nick Eh 30 | Nick Took The Worst Shortcut #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2128_s050_nickeh30_p59.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2128_s050_nickeh30_p59.txt) |
