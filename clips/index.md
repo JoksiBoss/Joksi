@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 28 Nov 2026 19:05 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 28 Nov 2026 19:15 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 28/11/2026 19:00–20:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 55 | Nick Eh 30 | #GTA6 Nick pulls off a perfect gun restore on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1913_s055_nickeh30_p42.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1913_s055_nickeh30_p42.txt) |
 
 ### 28/11/2026 18:00–19:00 CET
 
