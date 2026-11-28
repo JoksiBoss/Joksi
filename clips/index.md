@@ -9,6 +9,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
+| 🔥 **POST THESE** | 71 | ohnePixel | Pixel picks a car for Lucia #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-2000_s071_ohnepixel_p65.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-2000_s071_ohnepixel_p65.txt) |
 | 🔥 **POST THESE** | 67 | Nick Eh 30 | #GTA6 Van Wait Drama on Launch Day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2000_s067_nickeh30_p48.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2000_s067_nickeh30_p48.txt) |
 
 ### 28/11/2026 19:00–20:00 CET
