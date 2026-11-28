@@ -9,6 +9,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
+| 🔥 **POST THESE** | 63 | ohnePixel | Pixel uncovers a secret home #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1914_s063_ohnepixel_p60.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1914_s063_ohnepixel_p60.txt) |
 | 🔥 **POST THESE** | 55 | Nick Eh 30 | #GTA6 Nick pulls off a perfect gun restore on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1913_s055_nickeh30_p42.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1913_s055_nickeh30_p42.txt) |
 
 ### 28/11/2026 18:00–19:00 CET
