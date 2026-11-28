@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 28 Nov 2026 17:48 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 28 Nov 2026 17:49 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -13,6 +13,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 88 | Kai Cenat | #GTA6 Kai's launch day cash rush | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261128/20261128-1747_s088_kaicenat_p23.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261128/20261128-1747_s088_kaicenat_p23.txt) |
 | 🔥 **POST THESE** | 88 | ohnePixel | #GTA6 Pixel's rooftop shock moment | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1726_s088_ohnepixel_p36.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1726_s088_ohnepixel_p36.txt) |
 |  | 88 | ohnePixel | Pixel's rooftop gamble #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1706_s088_ohnepixel_p32.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1706_s088_ohnepixel_p32.txt) |
+|  | 85 | Kai Cenat | #GTA6 Launch Day Rush: Kai's Weapon Grab | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261128/20261128-1748_s085_kaicenat_p26.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261128/20261128-1748_s085_kaicenat_p26.txt) |
 |  | 81 | ohnePixel | #GTA6 Pixel’s rooftop breakout | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1726_s081_ohnepixel_p37.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1726_s081_ohnepixel_p37.txt) |
 |  | 80 | Kai Cenat | #GTA6 Launch Day Cash Clash! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261128/20261128-1748_s080_kaicenat_p24.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261128/20261128-1748_s080_kaicenat_p24.txt) |
 |  | 78 | ohnePixel | #GTA6 Pixel's chaotic chat showdown | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1716_s078_ohnepixel_p34.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1716_s078_ohnepixel_p34.txt) |
