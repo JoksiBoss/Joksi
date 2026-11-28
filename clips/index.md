@@ -10,6 +10,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 65 | Nick Eh 30 | Nick's Launch Day Chaos: Easter Egg Surprise #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2101_s065_nickeh30_p55.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2101_s065_nickeh30_p55.txt) |
+| 🔥 **POST THESE** | 64 | ohnePixel | Pixel's baffling moment on launch day #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-2106_s064_ohnepixel_p75.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-2106_s064_ohnepixel_p75.txt) |
 | 🔥 **POST THESE** | 60 | Nick Eh 30 | Nick’s Safe Code Chaos #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2104_s060_nickeh30_p56.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2104_s060_nickeh30_p56.txt) |
 |  | 50 | Nick Eh 30 | Nick's Engine Surprise #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2113_s050_nickeh30_p57.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2113_s050_nickeh30_p57.txt) |
 
