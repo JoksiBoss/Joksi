@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 28 Nov 2026 19:45 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 28 Nov 2026 19:55 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -10,8 +10,9 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 71 | Nick Eh 30 | #GTA6 Nick’s daring contest tow attempt | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1927_s071_nickeh30_p44.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1927_s071_nickeh30_p44.txt) |
+| 🔥 **POST THESE** | 67 | ohnePixel | Pixel celebrates arrival at corner 701 #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1946_s067_ohnepixel_p64.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1946_s067_ohnepixel_p64.txt) |
 | 🔥 **POST THESE** | 66 | Nick Eh 30 | #GTA6 Nick's wild outfit swap and tow trick | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1926_s066_nickeh30_p45.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1926_s066_nickeh30_p45.txt) |
-| 🔥 **POST THESE** | 63 | ohnePixel | Pixel uncovers a secret home #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1914_s063_ohnepixel_p60.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1914_s063_ohnepixel_p60.txt) |
+|  | 63 | ohnePixel | Pixel uncovers a secret home #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1914_s063_ohnepixel_p60.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1914_s063_ohnepixel_p60.txt) |
 |  | 62 | ohnePixel | Pixel’s weird discovery in #GTA6 launch stream | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1915_s062_ohnepixel_p61.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1915_s062_ohnepixel_p61.txt) |
 |  | 61 | ohnePixel | #GTA6 Launch Chaos: Pixel's Restaurant Rendezvous | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1932_s061_ohnepixel_p62.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1932_s061_ohnepixel_p62.txt) |
 |  | 59 | Nick Eh 30 | Nick's post‑heist mishap! #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1939_s059_nickeh30_p46.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1939_s059_nickeh30_p46.txt) |
