@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 29 Nov 2026 00:17 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 29 Nov 2026 00:27 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -11,6 +11,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 85 | Nick Eh 30 | #GTA6 Launch Day: Nick’s First Dive into Vice City | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261129-0016_s085_nickeh30_p76.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261129-0016_s085_nickeh30_p76.txt) |
 | 🔥 **POST THESE** | 79 | Nick Eh 30 | #GTA6 Stream Prep: Green Screen & Mic Test | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261129-0015_s079_nickeh30_p77.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261129-0015_s079_nickeh30_p77.txt) |
+|  | 48 | Nick Eh 30 | #GTA6 Pre‑Game Webcam Setup & Basketball Warm‑Up | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261129-0018_s048_nickeh30_p78.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261129-0018_s048_nickeh30_p78.txt) |
 |  | 47 | Nick Eh 30 | #GTA6 Epic Tall Skateboard Build | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261129-0000_s047_nickeh30_p75.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261129-0000_s047_nickeh30_p75.txt) |
 
 ### 28/11/2026 23:00–00:00 CET
