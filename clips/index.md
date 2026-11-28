@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 28 Nov 2026 17:05 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 28 Nov 2026 17:06 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 28/11/2026 17:00–18:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 88 | ohnePixel | Pixel's rooftop gamble #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1706_s088_ohnepixel_p32.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1706_s088_ohnepixel_p32.txt) |
 
 ### 28/11/2026 16:00–17:00 CET
 
