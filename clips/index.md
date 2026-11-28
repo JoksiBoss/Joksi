@@ -15,6 +15,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 63 | ohnePixel | #GTA6 Unexpected chaos on launch day! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-2017_s063_ohnepixel_p68.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-2017_s063_ohnepixel_p68.txt) |
 |  | 60 | ohnePixel | #GTA6 Launch Chaos: Pixel’s Laundry Mystery | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-2006_s060_ohnepixel_p67.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-2006_s060_ohnepixel_p67.txt) |
 |  | 49 | Nick Eh 30 | Nick's bulldozer quest #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2014_s049_nickeh30_p49.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2014_s049_nickeh30_p49.txt) |
+|  | 45 | Nick Eh 30 | #GTA6 Nick's risky car steal goes south | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2021_s045_nickeh30_p50.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2021_s045_nickeh30_p50.txt) |
 
 ### 28/11/2026 19:00–20:00 CET
 
