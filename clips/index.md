@@ -5,6 +5,12 @@ _Updated 28 Nov 2026 18:05 CET · [All releases](https://github.com/JoksiBoss/Jo
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 
+### 28/11/2026 18:00–19:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 52 | Nick Eh 30 | Nick discovers a girls‑only gym on launch day #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1800_s052_nickeh30_p35.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1800_s052_nickeh30_p35.txt) |
+
 ### 28/11/2026 17:00–18:00 CET
 
 | | Score | Creator | Title | Video | Title + description |
