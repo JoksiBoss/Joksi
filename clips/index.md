@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 28 Nov 2026 23:57 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 29 Nov 2026 00:07 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 29/11/2026 00:00–01:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 47 | Nick Eh 30 | #GTA6 Epic Tall Skateboard Build | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261129-0000_s047_nickeh30_p75.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261129-0000_s047_nickeh30_p75.txt) |
 
 ### 28/11/2026 23:00–00:00 CET
 
