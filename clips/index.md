@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 28 Nov 2026 17:50 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 28 Nov 2026 17:51 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -10,8 +10,9 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 88 | Kai Cenat | #GTA6 Kai faces police heat and an alien surprise | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261128/20261128-1750_s088_kaicenat_p30.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261128/20261128-1750_s088_kaicenat_p30.txt) |
+| 🔥 **POST THESE** | 88 | Kai Cenat | #GTA6 Kai’s comeback on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261128/20261128-1750_s088_kaicenat_p32.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261128/20261128-1750_s088_kaicenat_p32.txt) |
 | 🔥 **POST THESE** | 88 | Kai Cenat | #GTA6 Chaos: Stuck in the Heat | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261128/20261128-1749_s088_kaicenat_p29.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261128/20261128-1749_s088_kaicenat_p29.txt) |
-| 🔥 **POST THESE** | 88 | Kai Cenat | #GTA6 Unexpected boss showdown on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261128/20261128-1748_s088_kaicenat_p25.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261128/20261128-1748_s088_kaicenat_p25.txt) |
+|  | 88 | Kai Cenat | #GTA6 Unexpected boss showdown on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261128/20261128-1748_s088_kaicenat_p25.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261128/20261128-1748_s088_kaicenat_p25.txt) |
 |  | 88 | Kai Cenat | #GTA6 Kai's launch day cash rush | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261128/20261128-1747_s088_kaicenat_p23.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261128/20261128-1747_s088_kaicenat_p23.txt) |
 |  | 88 | ohnePixel | #GTA6 Pixel's rooftop shock moment | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1726_s088_ohnepixel_p36.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1726_s088_ohnepixel_p36.txt) |
 |  | 88 | ohnePixel | Pixel's rooftop gamble #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1706_s088_ohnepixel_p32.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1706_s088_ohnepixel_p32.txt) |
