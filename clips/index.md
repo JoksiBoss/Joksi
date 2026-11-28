@@ -12,6 +12,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 88 | ohnePixel | Pixel's rooftop gamble #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1706_s088_ohnepixel_p32.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1706_s088_ohnepixel_p32.txt) |
 | 🔥 **POST THESE** | 69 | ohnePixel | Pixel hits 8K subs on chaotic roof #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1706_s069_ohnepixel_p33.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1706_s069_ohnepixel_p33.txt) |
 |  | 54 | ohnePixel | Pixel: "You think we needed him?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1713_s054_ohnepixel_p28.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1713_s054_ohnepixel_p28.txt) |
+|  | 38 | Nick Eh 30 | Nick: "But this goes even further" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1705_s038_nickeh30_p29.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1705_s038_nickeh30_p29.txt) |
 
 ### 28/11/2026 16:00–17:00 CET
 
