@@ -21,6 +21,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 55 | Nick Eh 30 | #GTA6 Nick faces a risky rooftop promotion | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1933_s055_nickeh30_p23.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1933_s055_nickeh30_p23.txt) |
 |  | 54 | ohnePixel | Pixel's final push #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1908_s054_ohnepixel_p32.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1908_s054_ohnepixel_p32.txt) |
 |  | 48 | Nick Eh 30 | #GTA6 Bridge Lift Experiment Gone Wild | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1908_s048_nickeh30_p21.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1908_s048_nickeh30_p21.txt) |
+|  | 38 | ohnePixel | Pixel's Craziest Crash Yet #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1958_s038_ohnepixel_p38.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1958_s038_ohnepixel_p38.txt) |
 
 ### 29/11/2026 18:00–19:00 CET
 
