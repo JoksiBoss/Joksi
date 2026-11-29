@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 29 Nov 2026 23:23 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 29 Nov 2026 23:27 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -12,6 +12,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 79 | Nick Eh 30 | Ice Cream Power‑Up! #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2305_s079_nickeh30_p49.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2305_s079_nickeh30_p49.txt) |
 | 🔥 **POST THESE** | 66 | ohnePixel | #GTA6 Pixel’s angle test on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-2308_s066_ohnepixel_p62.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-2308_s066_ohnepixel_p62.txt) |
 | 🔥 **POST THESE** | 62 | ohnePixel | Pixel's near‑wall mishap #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-2318_s062_ohnepixel_p63.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-2318_s062_ohnepixel_p63.txt) |
+|  | 61 | Nick Eh 30 | #GTA6 Outfit Glitch Chaos | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2321_s061_nickeh30_p51.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2321_s061_nickeh30_p51.txt) |
 |  | 52 | Nick Eh 30 | #GTA6 Nick's chaotic house hunt | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2314_s052_nickeh30_p50.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2314_s052_nickeh30_p50.txt) |
 |  | 46 | ohnePixel | Pixel's strip club spawn shock #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-2322_s046_ohnepixel_p64.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-2322_s046_ohnepixel_p64.txt) |
 
