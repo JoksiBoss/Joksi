@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 29 Nov 2026 15:27 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 29 Nov 2026 15:35 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -11,7 +11,8 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 73 | MontanaBlack | #GTA6: Monte sucht nach Raketenwerfern – Chaos im Vice City | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1520_s073_montanablack88_p52.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1520_s073_montanablack88_p52.txt) |
 | 🔥 **POST THESE** | 71 | MontanaBlack | Monte entdeckt versteckte Items in engen Gängen #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1508_s071_montanablack88_p50.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1508_s071_montanablack88_p50.txt) |
-| 🔥 **POST THESE** | 69 | MontanaBlack | Monte’s verrückter Moment im Launch von #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1513_s069_montanablack88_p51.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1513_s069_montanablack88_p51.txt) |
+| 🔥 **POST THESE** | 69 | MontanaBlack | Monte verliert seinen Truck – Chaos in Vice City #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1528_s069_montanablack88_p54.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1528_s069_montanablack88_p54.txt) |
+|  | 69 | MontanaBlack | Monte’s verrückter Moment im Launch von #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1513_s069_montanablack88_p51.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1513_s069_montanablack88_p51.txt) |
 |  | 69 | ohnePixel | #GTA6 Pixel's spoiler dilemma on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1501_s069_ohnepixel_p04.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1501_s069_ohnepixel_p04.txt) |
 |  | 66 | MontanaBlack | Monte lässt das gegnerische Auto fliehen #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1518_s066_montanablack88_p53.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1518_s066_montanablack88_p53.txt) |
 |  | 64 | ohnePixel | #GTA6 Pixel's downtown dash goes wild! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1521_s064_ohnepixel_p06.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1521_s064_ohnepixel_p06.txt) |
