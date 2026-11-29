@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 29 Nov 2026 18:07 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 29 Nov 2026 18:15 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 29/11/2026 18:00–19:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 54 | Nick Eh 30 | #GTA6 Nick’s bathroom break during a side quest | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1809_s054_nickeh30_p15.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1809_s054_nickeh30_p15.txt) |
 
 ### 29/11/2026 17:00–18:00 CET
 
@@ -1272,20 +1278,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 49 | CaseOh | CaseOh: "I do take pleasure in your work" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0558_s049_caseoh_p21.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0558_s049_caseoh_p21.txt) |
 |  | 49 | CaseOh | CaseOh Can'T Believe What Just Happened #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0550_s049_caseoh_p22.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0550_s049_caseoh_p22.txt) |
 |  | 46 | CaseOh | CaseOh: "But you're going to miss it" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0548_s046_caseoh_p20.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0548_s046_caseoh_p20.txt) |
-
-### 24/11/2026 04:00–05:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 64 | CaseOh | #GTA6 Chaotic Escape: Body Armor Rush | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0459_s064_caseoh_p09.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0459_s064_caseoh_p09.txt) |
-| 🔥 **POST THESE** | 61 | CaseOh | #GTA6 Chaos Unleashed: Safe Gone Wrong | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0413_s061_caseoh_p01.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0413_s061_caseoh_p01.txt) |
-| 🔥 **POST THESE** | 60 | CaseOh | #GTA6 Vault Dilemma – Stay or Run? | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0407_s060_caseoh_p61.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0407_s060_caseoh_p61.txt) |
-|  | 57 | CaseOh | #GTA6 Safe discovery turns chaotic | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0416_s057_caseoh_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0416_s057_caseoh_p02.txt) |
-|  | 56 | CaseOh | CaseOh: "We can't sell the cars anymore bro" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0452_s056_caseoh_p10.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0452_s056_caseoh_p10.txt) |
-|  | 55 | CaseOh | #GTA6 Chaotic Outfit Switch! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0425_s055_caseoh_p04.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0425_s055_caseoh_p04.txt) |
-|  | 50 | CaseOh | #GTA6 Shoe Store Standoff – What Happens Next? | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0420_s050_caseoh_p03.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0420_s050_caseoh_p03.txt) |
-|  | 49 | CaseOh | CaseOh: "Just believe in a chat just believe" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0446_s049_caseoh_p07.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0446_s049_caseoh_p07.txt) |
-|  | 49 | CaseOh | CaseOh Went Full GTA Mode #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0443_s049_caseoh_p08.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0443_s049_caseoh_p08.txt) |
-|  | 49 | CaseOh | CaseOh: "We'll be in the same place" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0434_s049_caseoh_p05.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0434_s049_caseoh_p05.txt) |
-|  | 48 | CaseOh | CaseOh: "I'm gonna be sucking crap in your kitchen" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0437_s048_caseoh_p06.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0437_s048_caseoh_p06.txt) |
-|  | 34 | CaseOh | #GTA6: Vault Dilemma on Launch Day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0408_s034_caseoh_p62.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0408_s034_caseoh_p62.txt) |
