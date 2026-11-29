@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 29 Nov 2026 18:55 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 29 Nov 2026 18:58 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -10,8 +10,9 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 81 | ohnePixel | #GTA6 Parking Lot Chaos on Launch Day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1819_s081_ohnepixel_p26.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1819_s081_ohnepixel_p26.txt) |
+| 🔥 **POST THESE** | 69 | ohnePixel | #GTA6 Live: Pixel hits a coin‑trading glitch! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1850_s069_ohnepixel_p30.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1850_s069_ohnepixel_p30.txt) |
 | 🔥 **POST THESE** | 62 | ohnePixel | #GTA6 Launch Chaos: Near‑miss at the Spa! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1813_s062_ohnepixel_p25.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1813_s062_ohnepixel_p25.txt) |
-| 🔥 **POST THESE** | 61 | Nick Eh 30 | #GTA6 Beach Fire Madness | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1844_s061_nickeh30_p19.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1844_s061_nickeh30_p19.txt) |
+|  | 61 | Nick Eh 30 | #GTA6 Beach Fire Madness | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1844_s061_nickeh30_p19.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1844_s061_nickeh30_p19.txt) |
 |  | 61 | Nick Eh 30 | Grass Ambush Chaos #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1843_s061_nickeh30_p18.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1843_s061_nickeh30_p18.txt) |
 |  | 60 | ohnePixel | #GTA6 Chaos: Big Island Panic on Launch Day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1818_s060_ohnepixel_p27.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1818_s060_ohnepixel_p27.txt) |
 |  | 58 | Nick Eh 30 | #GTA6 Beach Fire Stunt Fails Spectacularly | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1847_s058_nickeh30_p20.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1847_s058_nickeh30_p20.txt) |
