@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 29 Nov 2026 12:36 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 29 Nov 2026 12:46 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -11,7 +11,8 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 84 | MontanaBlack | Monte entdeckt mysteriösen Beutel #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1223_s084_montanablack88_p19.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1223_s084_montanablack88_p19.txt) |
 | 🔥 **POST THESE** | 83 | MontanaBlack | #GTA6: Monte entdeckt ein seltsames Liefer-Problem | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1214_s083_montanablack88_p17.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1214_s083_montanablack88_p17.txt) |
-| 🔥 **POST THESE** | 73 | MontanaBlack | Monte kämpft mit harter Mission #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1205_s073_montanablack88_p18.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1205_s073_montanablack88_p18.txt) |
+| 🔥 **POST THESE** | 81 | MontanaBlack | Monte entschlüsselt ein seltsames Code‑Fragment #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1237_s081_montanablack88_p23.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1237_s081_montanablack88_p23.txt) |
+|  | 73 | MontanaBlack | Monte kämpft mit harter Mission #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1205_s073_montanablack88_p18.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1205_s073_montanablack88_p18.txt) |
 |  | 71 | MontanaBlack | Monte kämpft mit 30‑Minuten‑Mission #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1216_s071_montanablack88_p20.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1216_s071_montanablack88_p20.txt) |
 |  | 69 | MontanaBlack | Monte verwirrt in #GTA6 – Was geht hier ab? | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1233_s069_montanablack88_p21.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1233_s069_montanablack88_p21.txt) |
 |  | 64 | MontanaBlack | #GTA6: Monte fragt nach dem ersten Banküberfall | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1230_s064_montanablack88_p22.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1230_s064_montanablack88_p22.txt) |
