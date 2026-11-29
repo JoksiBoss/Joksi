@@ -5,6 +5,12 @@ _Updated 29 Nov 2026 15:08 CET · [All releases](https://github.com/JoksiBoss/Jo
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 
+### 29/11/2026 15:00–16:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 69 | ohnePixel | #GTA6 Pixel's spoiler dilemma on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1501_s069_ohnepixel_p04.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1501_s069_ohnepixel_p04.txt) |
+
 ### 29/11/2026 14:00–15:00 CET
 
 | | Score | Creator | Title | Video | Title + description |
@@ -1259,20 +1265,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 51 | CaseOh | #GTA6 Silent Search for Explosives | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0203_s051_caseoh_p39.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0203_s051_caseoh_p39.txt) |
 |  | 50 | CaseOh | CaseOh: "They're not they're not bad criminals" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0208_s050_caseoh_p41.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0208_s050_caseoh_p41.txt) |
 |  | 47 | CaseOh | CaseOh: "I wouldn't put the landing gear down" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0251_s047_caseoh_p49.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0251_s047_caseoh_p49.txt) |
-
-### 24/11/2026 01:00–02:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 73 | CaseOh | CaseOh's low‑flying stunt earns 4 stars #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0121_s073_caseoh_p30.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0121_s073_caseoh_p30.txt) |
-| 🔥 **POST THESE** | 65 | CaseOh | #GTA6 Launch Day Chaos Unfolds | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0141_s065_caseoh_p34.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0141_s065_caseoh_p34.txt) |
-| 🔥 **POST THESE** | 63 | CaseOh | #GTA6 chaotic low‑fly chase with Jason | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0122_s063_caseoh_p31.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0122_s063_caseoh_p31.txt) |
-|  | 60 | CaseOh | #GTA6 Glitchy Phone Panic in Vice City | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0144_s060_caseoh_p35.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0144_s060_caseoh_p35.txt) |
-|  | 60 | CaseOh | #GTA6 Crazy police chase spikes wanted level | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0131_s060_caseoh_p32.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0131_s060_caseoh_p32.txt) |
-|  | 57 | CaseOh | CaseOh: "He don't live in a trailer!" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0148_s057_caseoh_p36.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0148_s057_caseoh_p36.txt) |
-|  | 57 | CaseOh | #GTA6 Old House Money Reveal | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0108_s057_caseoh_p26.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0108_s057_caseoh_p26.txt) |
-|  | 55 | CaseOh | #GTA6 Launch Day Chaos: Paying the Fee | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0106_s055_caseoh_p27.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0106_s055_caseoh_p27.txt) |
-|  | 53 | CaseOh | CaseOh: "Yeah we wanted a bang" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0153_s053_caseoh_p37.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0153_s053_caseoh_p37.txt) |
-|  | 51 | CaseOh | CaseOh: "What does it mean?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0132_s051_caseoh_p33.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0132_s051_caseoh_p33.txt) |
-|  | 49 | CaseOh | #GTA6 Launch Day Madness – Tau Mystery! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0113_s049_caseoh_p28.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0113_s049_caseoh_p28.txt) |
-|  | 49 | CaseOh | #GTA6 Launch Day Madness: Tension Peaks | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0112_s049_caseoh_p29.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0112_s049_caseoh_p29.txt) |
