@@ -10,7 +10,8 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 72 | ohnePixel | Pixel explores the manager’s office mystery #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-2109_s072_ohnepixel_p46.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-2109_s072_ohnepixel_p46.txt) |
-| 🔥 **POST THESE** | 53 | Nick Eh 30 | #GTA6 Chaos: Nick’s sudden mishap! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2105_s053_nickeh30_p33.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2105_s053_nickeh30_p33.txt) |
+| 🔥 **POST THESE** | 70 | ohnePixel | #GTA6 Launch Chaos: Pixel's Unexpected Reaction | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-2106_s070_ohnepixel_p47.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-2106_s070_ohnepixel_p47.txt) |
+|  | 53 | Nick Eh 30 | #GTA6 Chaos: Nick’s sudden mishap! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2105_s053_nickeh30_p33.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2105_s053_nickeh30_p33.txt) |
 
 ### 29/11/2026 20:00–21:00 CET
 
