@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 29 Nov 2026 14:35 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 29 Nov 2026 14:45 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -15,6 +15,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 71 | MontanaBlack | Monte startet das Skuff‑Gewinnspiel! #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1427_s071_montanablack88_p44.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1427_s071_montanablack88_p44.txt) |
 |  | 70 | MontanaBlack | Monte fragt das Publikum nach dem nächsten Schritt #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1406_s070_montanablack88_p41.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1406_s070_montanablack88_p41.txt) |
 |  | 67 | MontanaBlack | Monte testet das ultimative Sexy‑Auto #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1417_s067_montanablack88_p43.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1417_s067_montanablack88_p43.txt) |
+|  | 64 | MontanaBlack | Monte startet den Überfall – Breaking Bad Easter Egg #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1439_s064_montanablack88_p45.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1439_s064_montanablack88_p45.txt) |
 
 ### 29/11/2026 13:00–14:00 CET
 
