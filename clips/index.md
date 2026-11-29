@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 29 Nov 2026 09:59 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 29 Nov 2026 10:09 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 29/11/2026 10:00–11:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 55 | MontanaBlack | #GTA6: Unheimliche Geschichte einer verschwundenen Medizinstudentin | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1003_s055_montanablack88_p06.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1003_s055_montanablack88_p06.txt) |
 
 ### 29/11/2026 09:00–10:00 CET
 
@@ -1277,12 +1283,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 51 | DjMaRiiO | Mario: "Or you are burning without antiball guns" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/djmariio-20261118/20261118-0205_s051_djmariio_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/djmariio-20261118/20261118-0205_s051_djmariio_p02.txt) |
 |  | 48 | DjMaRiiO | Mario: "There's that tomorrow he eats" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/djmariio-20261118/20261118-0213_s048_djmariio_p03.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/djmariio-20261118/20261118-0213_s048_djmariio_p03.txt) |
 |  | 46 | DjMaRiiO | Mario: "They will have different seats" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/djmariio-20261118/20261118-0215_s046_djmariio_p04.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/djmariio-20261118/20261118-0215_s046_djmariio_p04.txt) |
-
-### 17/11/2026 22:00–23:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 76 | Luality | #GTA6 Launch Day Chaos – Luality’s Yellow Mystery | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/luality-20261117/20261117-2217_s076_luality_p01.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/luality-20261117/20261117-2217_s076_luality_p01.txt) |
-| 🔥 **POST THESE** | 68 | Luality | #GTA6 Luality battles a tricky crane on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/luality-20261117/20261117-2218_s068_luality_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/luality-20261117/20261117-2218_s068_luality_p02.txt) |
-|  | 56 | Luality | #GTA6 Launch Day Madness: Luality's Controller Confusion | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/luality-20261117/20261117-2224_s056_luality_p03.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/luality-20261117/20261117-2224_s056_luality_p03.txt) |
-|  | 54 | Luality | Luality: "Guine oh he go" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/luality-20261117/20261117-2227_s054_luality_p04.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/luality-20261117/20261117-2227_s054_luality_p04.txt) |
