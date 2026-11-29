@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 29 Nov 2026 14:05 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 29 Nov 2026 14:06 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 29/11/2026 14:00–15:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 72 | MontanaBlack | Monte verpasst den Graffiti-Zug #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1402_s072_montanablack88_p39.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1402_s072_montanablack88_p39.txt) |
 
 ### 29/11/2026 13:00–14:00 CET
 
@@ -1257,18 +1263,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 51 | CaseOh | CaseOh: "What does it mean?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0132_s051_caseoh_p33.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0132_s051_caseoh_p33.txt) |
 |  | 49 | CaseOh | #GTA6 Launch Day Madness – Tau Mystery! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0113_s049_caseoh_p28.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0113_s049_caseoh_p28.txt) |
 |  | 49 | CaseOh | #GTA6 Launch Day Madness: Tension Peaks | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0112_s049_caseoh_p29.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0112_s049_caseoh_p29.txt) |
-
-### 24/11/2026 00:00–01:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 72 | CaseOh | #GTA6 Door Drama on Launch Day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0028_s072_caseoh_p21.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0028_s072_caseoh_p21.txt) |
-| 🔥 **POST THESE** | 68 | CaseOh | #GTA6 Hospital scramble spirals out of control | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0003_s068_caseoh_p15.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0003_s068_caseoh_p15.txt) |
-|  | 56 | CaseOh | #GTA6 Chaos: Selling Cars & Lawyer Laughs | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0052_s056_caseoh_p24.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0052_s056_caseoh_p24.txt) |
-|  | 56 | CaseOh | #GTA6 Madness: CaseOh Saves the Dog! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0019_s056_caseoh_p19.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0019_s056_caseoh_p19.txt) |
-|  | 51 | CaseOh | CaseOh: "Did y'all phone for some update last night?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0053_s051_caseoh_p25.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0053_s051_caseoh_p25.txt) |
-|  | 51 | CaseOh | #GTA6 Bridge Blunder – Chaos Unleashed | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0012_s051_caseoh_p18.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0012_s051_caseoh_p18.txt) |
-|  | 51 | CaseOh | #GTA6 Chaos Unleashed – CaseOh’s Wild Gear‑Up | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0009_s051_caseoh_p17.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0009_s051_caseoh_p17.txt) |
-|  | 50 | CaseOh | CaseOh Lost It In GTA 6 #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0021_s050_caseoh_p20.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0021_s050_caseoh_p20.txt) |
-|  | 45 | CaseOh | CaseOh Can'T Believe What Just Happened #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0033_s045_caseoh_p22.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0033_s045_caseoh_p22.txt) |
-|  | 40 | CaseOh | GTA 6 Broke CaseOh #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0043_s040_caseoh_p23.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261124-0043_s040_caseoh_p23.txt) |
