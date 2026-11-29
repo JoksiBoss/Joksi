@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 29 Nov 2026 10:09 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 29 Nov 2026 10:19 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -9,6 +9,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
+| 🔥 **POST THESE** | 56 | MontanaBlack | #GTA6: Monte enthüllt das überraschende Alibi von Sebastian | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1010_s056_montanablack88_p07.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1010_s056_montanablack88_p07.txt) |
 | 🔥 **POST THESE** | 55 | MontanaBlack | #GTA6: Unheimliche Geschichte einer verschwundenen Medizinstudentin | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1003_s055_montanablack88_p06.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1003_s055_montanablack88_p06.txt) |
 
 ### 29/11/2026 09:00–10:00 CET
