@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 29 Nov 2026 16:06 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 29 Nov 2026 16:08 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -9,6 +9,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
+| 🔥 **POST THESE** | 54 | ohnePixel | Pixel's disastrous rental #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1602_s054_ohnepixel_p10.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1602_s054_ohnepixel_p10.txt) |
 | 🔥 **POST THESE** | 47 | MontanaBlack | Monte genießt den Sonntag im #GTA6 Stream | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1606_s047_montanablack88_p62.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1606_s047_montanablack88_p62.txt) |
 
 ### 29/11/2026 15:00–16:00 CET
