@@ -9,6 +9,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
+| 🔥 **POST THESE** | 61 | Nick Eh 30 | #GTA6 Parachute Panic with Rocco! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2205_s061_nickeh30_p42.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2205_s061_nickeh30_p42.txt) |
 | 🔥 **POST THESE** | 61 | Nick Eh 30 | #GTA6 Parachute Panic: Nick's Dilemma with Rocco | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2204_s061_nickeh30_p41.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2204_s061_nickeh30_p41.txt) |
 
 ### 29/11/2026 21:00–22:00 CET
