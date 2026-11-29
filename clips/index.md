@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 29 Nov 2026 15:36 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 29 Nov 2026 15:38 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -17,6 +17,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 67 | MontanaBlack | Monte knackt ein Rätsel wie ein MLG-Pro #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1534_s067_montanablack88_p55.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1534_s067_montanablack88_p55.txt) |
 |  | 66 | MontanaBlack | Monte lässt das gegnerische Auto fliehen #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1518_s066_montanablack88_p53.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1518_s066_montanablack88_p53.txt) |
 |  | 64 | ohnePixel | #GTA6 Pixel's downtown dash goes wild! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1521_s064_ohnepixel_p06.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1521_s064_ohnepixel_p06.txt) |
+|  | 56 | ohnePixel | #GTA6 Door Drama: Pixel's Intense Confrontation | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1535_s056_ohnepixel_p07.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1535_s056_ohnepixel_p07.txt) |
 |  | 56 | ohnePixel | #GTA6 Pixel's downtown getaway on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1516_s056_ohnepixel_p05.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1516_s056_ohnepixel_p05.txt) |
 
 ### 29/11/2026 14:00–15:00 CET
