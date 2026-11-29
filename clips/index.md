@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 29 Nov 2026 17:47 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 29 Nov 2026 17:55 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -19,6 +19,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 60 | Nick Eh 30 | #GTA6 Nick vs. Crypto Scammer Chaos | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1700_s060_nickeh30_p08.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1700_s060_nickeh30_p08.txt) |
 |  | 49 | Nick Eh 30 | Nick's deadly car stunt #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1722_s049_nickeh30_p10.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1722_s049_nickeh30_p10.txt) |
 |  | 45 | Nick Eh 30 | Nick brings F1 legends to #GTA6 Vice City! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1744_s045_nickeh30_p12.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1744_s045_nickeh30_p12.txt) |
+|  | 44 | Nick Eh 30 | Nick: "We're totally crying" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1751_s044_nickeh30_p13.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1751_s044_nickeh30_p13.txt) |
 |  | 39 | Nick Eh 30 | #GTA6 Nick lands a plane and heads for Times Square! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1712_s039_nickeh30_p09.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1712_s039_nickeh30_p09.txt) |
 |  | 35 | Nick Eh 30 | Nick: "I love Monica" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1734_s035_nickeh30_p11.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1734_s035_nickeh30_p11.txt) |
 
