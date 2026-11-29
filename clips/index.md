@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 29 Nov 2026 23:00 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 29 Nov 2026 23:07 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 29/11/2026 23:00–00:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 79 | Nick Eh 30 | Ice Cream Power‑Up! #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2305_s079_nickeh30_p49.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2305_s079_nickeh30_p49.txt) |
 
 ### 29/11/2026 22:00–23:00 CET
 
@@ -1281,17 +1287,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 50 | ohnePixel | Pixel: "She's flipping seeking to my face" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1627_s050_ohnepixel_p15.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1627_s050_ohnepixel_p15.txt) |
 |  | 47 | ohnePixel | #GTA6 Pixel’s chaotic car chase | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1614_s047_ohnepixel_p13.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1614_s047_ohnepixel_p13.txt) |
 |  | 44 | ohnePixel | #GTA6 Launch Day Madness: Pixel's Greedy Sprint | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1610_s044_ohnepixel_p11.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1610_s044_ohnepixel_p11.txt) |
-
-### 24/11/2026 15:00–16:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 57 | ohnePixel | Pixel's impromptu GTA 6 workout #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1532_s057_ohnepixel_p03.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1532_s057_ohnepixel_p03.txt) |
-| 🔥 **POST THESE** | 55 | ohnePixel | #GTA6 Launch Day: Maxed Relationship Madness | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1555_s055_ohnepixel_p09.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1555_s055_ohnepixel_p09.txt) |
-|  | 54 | ohnePixel | Pixel's genta hunt in #GTA6 launch day chaos | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1547_s054_ohnepixel_p07.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1547_s054_ohnepixel_p07.txt) |
-|  | 54 | ohnePixel | Pixel's wild workout glitch #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1533_s054_ohnepixel_p05.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1533_s054_ohnepixel_p05.txt) |
-|  | 53 | ohnePixel | Pixel: "Wait I know her" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1550_s053_ohnepixel_p08.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1550_s053_ohnepixel_p08.txt) |
-|  | 52 | ohnePixel | Pixel's club hunt on launch day #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1537_s052_ohnepixel_p06.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1537_s052_ohnepixel_p06.txt) |
-|  | 50 | ohnePixel | #GTA6 Pixel battles a sudden robbery! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1526_s050_ohnepixel_p04.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1526_s050_ohnepixel_p04.txt) |
-|  | 50 | ohnePixel | #GTA6 Launch Day: Pixel shares a surprise hair tip! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1521_s050_ohnepixel_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1521_s050_ohnepixel_p02.txt) |
-|  | 50 | ohnePixel | Pixel's eye‑tracker driving test #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1517_s050_ohnepixel_p01.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1517_s050_ohnepixel_p01.txt) |
