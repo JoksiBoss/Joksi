@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 29 Nov 2026 18:58 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 29 Nov 2026 19:08 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 29/11/2026 19:00–20:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 57 | ohnePixel | Pixel's hiring spree #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1901_s057_ohnepixel_p31.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1901_s057_ohnepixel_p31.txt) |
 
 ### 29/11/2026 18:00–19:00 CET
 
@@ -1272,20 +1278,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 46 | CaseOh | CaseOh: "Yo this is cinema!" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0631_s046_caseoh_p28.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0631_s046_caseoh_p28.txt) |
 |  | 40 | CaseOh | CaseOh: "No who with this?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0637_s040_caseoh_p29.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0637_s040_caseoh_p29.txt) |
 |  | 37 | CaseOh | CaseOh: "Yeah I'm coming" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0640_s037_caseoh_p30.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0640_s037_caseoh_p30.txt) |
-
-### 24/11/2026 05:00–06:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 74 | CaseOh | #GTA6: New Plans After the Heist | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0547_s074_caseoh_p19.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0547_s074_caseoh_p19.txt) |
-| 🔥 **POST THESE** | 72 | CaseOh | #GTA6 Heist Rush: Car Chaos Before the Bank | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0516_s072_caseoh_p13.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0516_s072_caseoh_p13.txt) |
-| 🔥 **POST THESE** | 62 | CaseOh | #GTA6 Bank escape turns into a heated call | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0536_s062_caseoh_p17.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0536_s062_caseoh_p17.txt) |
-|  | 59 | CaseOh | #GTA6 Beach dash on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0522_s059_caseoh_p15.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0522_s059_caseoh_p15.txt) |
-|  | 58 | CaseOh | #GTA6 Epic 10‑second getaway! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0528_s058_caseoh_p16.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0528_s058_caseoh_p16.txt) |
-|  | 56 | CaseOh | #GTA6 Heist Rush: Targeting the Security Van | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0514_s056_caseoh_p14.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0514_s056_caseoh_p14.txt) |
-|  | 54 | CaseOh | CaseOh's Reaction Is Everything #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0531_s054_caseoh_p18.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0531_s054_caseoh_p18.txt) |
-|  | 54 | CaseOh | #GTA6 Money Mayhem in Vice City! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0502_s054_caseoh_p12.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0502_s054_caseoh_p12.txt) |
-|  | 51 | CaseOh | #GTA6 Bank Heist Panic – Take Off! Move! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0510_s051_caseoh_p11.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0510_s051_caseoh_p11.txt) |
-|  | 49 | CaseOh | CaseOh: "I do take pleasure in your work" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0558_s049_caseoh_p21.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0558_s049_caseoh_p21.txt) |
-|  | 49 | CaseOh | CaseOh Can'T Believe What Just Happened #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0550_s049_caseoh_p22.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0550_s049_caseoh_p22.txt) |
-|  | 46 | CaseOh | CaseOh: "But you're going to miss it" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0548_s046_caseoh_p20.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0548_s046_caseoh_p20.txt) |
