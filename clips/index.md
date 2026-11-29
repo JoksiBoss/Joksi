@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 29 Nov 2026 13:46 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 29 Nov 2026 13:55 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -9,9 +9,10 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
+| 🔥 **POST THESE** | 87 | MontanaBlack | Ferrari Test Rossa Easter Egg gefunden #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1355_s087_montanablack88_p36.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1355_s087_montanablack88_p36.txt) |
 | 🔥 **POST THESE** | 80 | MontanaBlack | Monte fragt das Publikum #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1324_s080_montanablack88_p30.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1324_s080_montanablack88_p30.txt) |
 | 🔥 **POST THESE** | 75 | MontanaBlack | Monte sucht den Eingang im Hochhaus – #GTA6 Live-Stream | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1329_s075_montanablack88_p32.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1329_s075_montanablack88_p32.txt) |
-| 🔥 **POST THESE** | 69 | MontanaBlack | Monte dreht durch in #GTA6 – Chaos auf den Straßen! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1310_s069_montanablack88_p28.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1310_s069_montanablack88_p28.txt) |
+|  | 69 | MontanaBlack | Monte dreht durch in #GTA6 – Chaos auf den Straßen! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1310_s069_montanablack88_p28.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1310_s069_montanablack88_p28.txt) |
 |  | 68 | MontanaBlack | Monte entdeckt Mallorca‑Red‑Bull im GTA 6 Stream #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1325_s068_montanablack88_p33.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1325_s068_montanablack88_p33.txt) |
 |  | 68 | MontanaBlack | Monte entdeckt das geheimnisvolle Gebäude #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1317_s068_montanablack88_p31.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1317_s068_montanablack88_p31.txt) |
 |  | 65 | MontanaBlack | Monte findet unerwarteten Freund im #GTA6-Stream | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1300_s065_montanablack88_p27.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1300_s065_montanablack88_p27.txt) |
