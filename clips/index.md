@@ -10,8 +10,9 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 67 | ohnePixel | Pixel goes full spender #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1712_s067_ohnepixel_p17.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1712_s067_ohnepixel_p17.txt) |
+| 🔥 **POST THESE** | 63 | ohnePixel | Pixel goes supersonic on launch day #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1713_s063_ohnepixel_p18.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1713_s063_ohnepixel_p18.txt) |
 | 🔥 **POST THESE** | 63 | ohnePixel | #GTA6 Pixel confronts a creepy rock on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1703_s063_ohnepixel_p16.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1703_s063_ohnepixel_p16.txt) |
-| 🔥 **POST THESE** | 60 | Nick Eh 30 | #GTA6 Nick vs. Crypto Scammer Chaos | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1700_s060_nickeh30_p08.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1700_s060_nickeh30_p08.txt) |
+|  | 60 | Nick Eh 30 | #GTA6 Nick vs. Crypto Scammer Chaos | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1700_s060_nickeh30_p08.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1700_s060_nickeh30_p08.txt) |
 |  | 39 | Nick Eh 30 | #GTA6 Nick lands a plane and heads for Times Square! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1712_s039_nickeh30_p09.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1712_s039_nickeh30_p09.txt) |
 
 ### 29/11/2026 16:00–17:00 CET
