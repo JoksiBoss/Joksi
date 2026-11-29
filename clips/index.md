@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 29 Nov 2026 22:56 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 29 Nov 2026 23:00 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -14,6 +14,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 70 | ohnePixel | #GTA6 Pixel's wild taxi ride on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-2248_s070_ohnepixel_p60.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-2248_s070_ohnepixel_p60.txt) |
 |  | 69 | Nick Eh 30 | #GTA6 Outfit Glitch Leaves Nick Scrambling for Clothes | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2245_s069_nickeh30_p46.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2245_s069_nickeh30_p46.txt) |
 |  | 67 | Nick Eh 30 | Exploring a secret bedroom in #GTA6 launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2240_s067_nickeh30_p47.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2240_s067_nickeh30_p47.txt) |
+|  | 66 | ohnePixel | #GTA6 Pixel hunts a hidden secret | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-2253_s066_ohnepixel_p61.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-2253_s066_ohnepixel_p61.txt) |
 |  | 64 | ohnePixel | Pixel hunts a Bugatti on launch night #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-2232_s064_ohnepixel_p59.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-2232_s064_ohnepixel_p59.txt) |
 |  | 63 | ohnePixel | Pixel hunts the ultimate luxury car on the island #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-2212_s063_ohnepixel_p56.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-2212_s063_ohnepixel_p56.txt) |
 |  | 61 | Nick Eh 30 | #GTA6 Parachute Panic with Rocco! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2205_s061_nickeh30_p42.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2205_s061_nickeh30_p42.txt) |
