@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 29 Nov 2026 20:05 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 29 Nov 2026 20:10 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 29/11/2026 20:00–21:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 70 | ohnePixel | #GTA6 Launch Chaos: Unexpected Cow Encounter | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-2001_s070_ohnepixel_p39.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-2001_s070_ohnepixel_p39.txt) |
 
 ### 29/11/2026 19:00–20:00 CET
 
@@ -1277,17 +1283,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 51 | CaseOh | #GTA6 chaotic block moment! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0700_s051_caseoh_p32.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0700_s051_caseoh_p32.txt) |
 |  | 47 | CaseOh | CaseOh: "Search all the endings some are pretty bad" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0710_s047_caseoh_p36.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0710_s047_caseoh_p36.txt) |
 |  | 45 | CaseOh | CaseOh: "Great stream to I was here bro" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0734_s045_caseoh_p39.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0734_s045_caseoh_p39.txt) |
-
-### 24/11/2026 06:00–07:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 63 | CaseOh | #GTA6 Warehouse Escape Chaos | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0624_s063_caseoh_p27.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0624_s063_caseoh_p27.txt) |
-| 🔥 **POST THESE** | 55 | CaseOh | #GTA6 Crew Tension After the Heist | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0604_s055_caseoh_p23.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0604_s055_caseoh_p23.txt) |
-|  | 53 | CaseOh | #GTA6 Party Chaos on Launch Day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0606_s053_caseoh_p24.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0606_s053_caseoh_p24.txt) |
-|  | 51 | CaseOh | #GTA6 Warzone Escape Chaos | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0619_s051_caseoh_p25.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0619_s051_caseoh_p25.txt) |
-|  | 50 | CaseOh | CaseOh's Reaction Is Everything #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0617_s050_caseoh_p26.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0617_s050_caseoh_p26.txt) |
-|  | 47 | CaseOh | CaseOh: "Wake up in bed right?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0653_s047_caseoh_p31.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0653_s047_caseoh_p31.txt) |
-|  | 46 | CaseOh | CaseOh: "Yo this is cinema!" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0631_s046_caseoh_p28.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0631_s046_caseoh_p28.txt) |
-|  | 40 | CaseOh | CaseOh: "No who with this?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0637_s040_caseoh_p29.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0637_s040_caseoh_p29.txt) |
-|  | 37 | CaseOh | CaseOh: "Yeah I'm coming" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0640_s037_caseoh_p30.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0640_s037_caseoh_p30.txt) |
