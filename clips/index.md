@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 29 Nov 2026 19:17 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 29 Nov 2026 19:25 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -9,8 +9,9 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
+| 🔥 **POST THESE** | 61 | Nick Eh 30 | #GTA6 Glitchy Boat Walk - Nick's First Experiment | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1923_s061_nickeh30_p22.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1923_s061_nickeh30_p22.txt) |
 | 🔥 **POST THESE** | 57 | ohnePixel | Pixel's hiring spree #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1901_s057_ohnepixel_p31.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1901_s057_ohnepixel_p31.txt) |
-| 🔥 **POST THESE** | 54 | ohnePixel | Pixel's final push #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1908_s054_ohnepixel_p32.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1908_s054_ohnepixel_p32.txt) |
+|  | 54 | ohnePixel | Pixel's final push #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1908_s054_ohnepixel_p32.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1908_s054_ohnepixel_p32.txt) |
 |  | 48 | Nick Eh 30 | #GTA6 Bridge Lift Experiment Gone Wild | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1908_s048_nickeh30_p21.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1908_s048_nickeh30_p21.txt) |
 
 ### 29/11/2026 18:00–19:00 CET
