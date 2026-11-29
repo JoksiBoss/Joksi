@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 29 Nov 2026 22:00 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 29 Nov 2026 22:07 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 29/11/2026 22:00–23:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 61 | Nick Eh 30 | #GTA6 Parachute Panic: Nick's Dilemma with Rocco | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2204_s061_nickeh30_p41.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2204_s061_nickeh30_p41.txt) |
 
 ### 29/11/2026 21:00–22:00 CET
 
@@ -1274,32 +1280,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 50 | ohnePixel | #GTA6 Pixel battles a sudden robbery! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1526_s050_ohnepixel_p04.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1526_s050_ohnepixel_p04.txt) |
 |  | 50 | ohnePixel | #GTA6 Launch Day: Pixel shares a surprise hair tip! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1521_s050_ohnepixel_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1521_s050_ohnepixel_p02.txt) |
 |  | 50 | ohnePixel | Pixel's eye‑tracker driving test #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1517_s050_ohnepixel_p01.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1517_s050_ohnepixel_p01.txt) |
-
-### 24/11/2026 13:00–14:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 88 | Kai Cenat | #GTA6 Launch Day Chaos: Kai's Big Bang Move | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1352_s088_kaicenat_p17.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1352_s088_kaicenat_p17.txt) |
-| 🔥 **POST THESE** | 88 | Kai Cenat | #GTA6 Launch Day Chaos: Kai Trapped Behind a Barrier | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1350_s088_kaicenat_p13.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1350_s088_kaicenat_p13.txt) |
-| 🔥 **POST THESE** | 88 | Kai Cenat | #GTA6 Kai's chaotic mid‑floor adventure | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1347_s088_kaicenat_p06.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1347_s088_kaicenat_p06.txt) |
-|  | 88 | Kai Cenat | #GTA6 Kai demands the ultimate ride with nitro | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1347_s088_kaicenat_p07.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1347_s088_kaicenat_p07.txt) |
-|  | 88 | Kai Cenat | #GTA6 Hospital Chaos on Launch Day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1346_s088_kaicenat_p05.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1346_s088_kaicenat_p05.txt) |
-|  | 87 | Kai Cenat | #GTA6 Launch Day Chaos: Kai's Bank Plan | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1351_s087_kaicenat_p15.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1351_s087_kaicenat_p15.txt) |
-|  | 87 | Kai Cenat | Kai's chaotic chase on launch day #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1344_s087_kaicenat_p01.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1344_s087_kaicenat_p01.txt) |
-|  | 86 | Kai Cenat | #GTA6 Launch Day: Kai's 3‑Night Sleep Plan | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1348_s086_kaicenat_p09.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1348_s086_kaicenat_p09.txt) |
-|  | 84 | Kai Cenat | #GTA6 Launch Mayhem: Kai's Car Trouble | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1348_s084_kaicenat_p08.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1348_s084_kaicenat_p08.txt) |
-|  | 83 | Kai Cenat | Strange fruit barrier appears #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1351_s083_kaicenat_p14.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1351_s083_kaicenat_p14.txt) |
-|  | 83 | Kai Cenat | Kai's Sleep Challenge on Launch Day #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1349_s083_kaicenat_p10.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1349_s083_kaicenat_p10.txt) |
-|  | 82 | Kai Cenat | #GTA6 Kai's risky escape plan goes live | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1353_s082_kaicenat_p19.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1353_s082_kaicenat_p19.txt) |
-|  | 80 | Kai Cenat | #GTA6 Launch Day Dilemma – Kai's Sleep Debate | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1349_s080_kaicenat_p11.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1349_s080_kaicenat_p11.txt) |
-|  | 79 | Kai Cenat | #GTA6 Kai's tasty break on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1345_s079_kaicenat_p03.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1345_s079_kaicenat_p03.txt) |
-|  | 77 | Kai Cenat | Kai's post‑fix dash #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1354_s077_kaicenat_p20.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1354_s077_kaicenat_p20.txt) |
-|  | 74 | Kai Cenat | #GTA6 Kai's tense hunt for a fort on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1345_s074_kaicenat_p04.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1345_s074_kaicenat_p04.txt) |
-|  | 73 | Kai Cenat | #GTA6 Launch Day Madness: Kai’s Money Panic | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1350_s073_kaicenat_p12.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1350_s073_kaicenat_p12.txt) |
-|  | 72 | Kai Cenat | #GTA6 Police showdown on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1344_s072_kaicenat_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1344_s072_kaicenat_p02.txt) |
-|  | 70 | Kai Cenat | #GTA6 Kai's loot scramble after the gas‑station chaos | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1356_s070_kaicenat_p24.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1356_s070_kaicenat_p24.txt) |
-|  | 68 | Kai Cenat | #GTA6 Panic Escape on Launch Day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1356_s068_kaicenat_p23.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1356_s068_kaicenat_p23.txt) |
-|  | 67 | Kai Cenat | #GTA6 Nighttime Whisper Shocks Kai’s Launch Day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1355_s067_kaicenat_p21.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1355_s067_kaicenat_p21.txt) |
-|  | 67 | Kai Cenat | #GTA6 Kai’s explosive gas‑station stunt on launch day! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1355_s067_kaicenat_p22.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1355_s067_kaicenat_p22.txt) |
-|  | 67 | Kai Cenat | #GTA6 Kai’s heated cyclist rant | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1353_s067_kaicenat_p18.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1353_s067_kaicenat_p18.txt) |
-|  | 64 | Kai Cenat | #GTA6 Launch Day Explosive Fail! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1352_s064_kaicenat_p16.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1352_s064_kaicenat_p16.txt) |
