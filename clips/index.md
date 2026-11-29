@@ -5,6 +5,12 @@ _Updated 29 Nov 2026 21:05 CET · [All releases](https://github.com/JoksiBoss/Jo
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 
+### 29/11/2026 21:00–22:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 53 | Nick Eh 30 | #GTA6 Chaos: Nick’s sudden mishap! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2105_s053_nickeh30_p33.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2105_s053_nickeh30_p33.txt) |
+
 ### 29/11/2026 20:00–21:00 CET
 
 | | Score | Creator | Title | Video | Title + description |
@@ -1282,16 +1288,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 67 | Kai Cenat | #GTA6 Kai’s explosive gas‑station stunt on launch day! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1355_s067_kaicenat_p22.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1355_s067_kaicenat_p22.txt) |
 |  | 67 | Kai Cenat | #GTA6 Kai’s heated cyclist rant | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1353_s067_kaicenat_p18.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1353_s067_kaicenat_p18.txt) |
 |  | 64 | Kai Cenat | #GTA6 Launch Day Explosive Fail! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1352_s064_kaicenat_p16.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-1352_s064_kaicenat_p16.txt) |
-
-### 24/11/2026 07:00–08:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 64 | CaseOh | #GTA6 True Ending Theory with CaseOh | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0725_s064_caseoh_p37.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0725_s064_caseoh_p37.txt) |
-| 🔥 **POST THESE** | 63 | CaseOh | #GTA6: CaseOh jumps for joy over the true ending | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0727_s063_caseoh_p38.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0727_s063_caseoh_p38.txt) |
-| 🔥 **POST THESE** | 62 | CaseOh | #GTA6 Shocked by the Wrong Ending – What Now? | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0706_s062_caseoh_p33.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0706_s062_caseoh_p33.txt) |
-|  | 60 | CaseOh | Chasing the Canon Ending in GTA 6 #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0714_s060_caseoh_p35.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0714_s060_caseoh_p35.txt) |
-|  | 53 | CaseOh | Unexpected obstacle shocks CaseOh #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0700_s053_caseoh_p34.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0700_s053_caseoh_p34.txt) |
-|  | 51 | CaseOh | #GTA6 chaotic block moment! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0700_s051_caseoh_p32.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0700_s051_caseoh_p32.txt) |
-|  | 47 | CaseOh | CaseOh: "Search all the endings some are pretty bad" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0710_s047_caseoh_p36.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0710_s047_caseoh_p36.txt) |
-|  | 45 | CaseOh | CaseOh: "Great stream to I was here bro" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0734_s045_caseoh_p39.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261124/20261124-0734_s045_caseoh_p39.txt) |
