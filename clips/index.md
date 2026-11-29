@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 29 Nov 2026 10:19 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 29 Nov 2026 11:35 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 29/11/2026 11:00–12:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 74 | MontanaBlack | #GTA6 Gewinnspiel: 200 € für einen Follow! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1132_s074_montanablack88_p09.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1132_s074_montanablack88_p09.txt) |
 
 ### 29/11/2026 10:00–11:00 CET
 
@@ -1276,12 +1282,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 57 | CaseOh | CaseOh trains, discovers a hidden gym #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261123-2255_s057_caseoh_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/caseoh-20261123/20261123-2255_s057_caseoh_p02.txt) |
 |  | 57 | Kai Cenat | Kai: "VIP 1000 want one?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261123/20261123-2238_s057_kaicenat_p18.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261123/20261123-2238_s057_kaicenat_p18.txt) |
 |  | 46 | Kai Cenat | #GTA6 Chaos: Kai's baffling moment | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261123/20261123-2240_s046_kaicenat_p20.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261123/20261123-2240_s046_kaicenat_p20.txt) |
-
-### 18/11/2026 02:00–03:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 55 | DjMaRiiO | Mario: "And one that has tried the game" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/djmariio-20261118/20261118-0203_s055_djmariio_p01.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/djmariio-20261118/20261118-0203_s055_djmariio_p01.txt) |
-| 🔥 **POST THESE** | 51 | DjMaRiiO | Mario: "Or you are burning without antiball guns" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/djmariio-20261118/20261118-0205_s051_djmariio_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/djmariio-20261118/20261118-0205_s051_djmariio_p02.txt) |
-|  | 48 | DjMaRiiO | Mario: "There's that tomorrow he eats" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/djmariio-20261118/20261118-0213_s048_djmariio_p03.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/djmariio-20261118/20261118-0213_s048_djmariio_p03.txt) |
-|  | 46 | DjMaRiiO | Mario: "They will have different seats" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/djmariio-20261118/20261118-0215_s046_djmariio_p04.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/djmariio-20261118/20261118-0215_s046_djmariio_p04.txt) |
