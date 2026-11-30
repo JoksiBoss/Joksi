@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 30 Nov 2026 02:27 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 30 Nov 2026 02:34 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -13,6 +13,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 63 | Nick Eh 30 | #GTA6 Bad ending surprise! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0201_s063_nickeh30_p70.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0201_s063_nickeh30_p70.txt) |
 |  | 52 | Nick Eh 30 | Mendez's Unexpected Switch #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0223_s052_nickeh30_p72.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0223_s052_nickeh30_p72.txt) |
 |  | 48 | Nick Eh 30 | Nick Can'T Believe What Just Happened #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0227_s048_nickeh30_p73.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0227_s048_nickeh30_p73.txt) |
+|  | 44 | Nick Eh 30 | #GTA6 Launch Day Celebration: Thank You Fans! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-0233_s044_nickeh30_p01.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-0233_s044_nickeh30_p01.txt) |
 
 ### 30/11/2026 01:00–02:00 CET
 
