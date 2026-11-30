@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 01 Dec 2026 00:36 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 01 Dec 2026 00:37 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -11,6 +11,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 63 | Nick Eh 30 | #GTA6 Dog Chaos on Nick's Launch Day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261201-0030_s063_nickeh30_p41.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261201-0030_s063_nickeh30_p41.txt) |
 | 🔥 **POST THESE** | 62 | Nick Eh 30 | Nick's beach hunt gone wrong #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261201-0009_s062_nickeh30_p39.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261201-0009_s062_nickeh30_p39.txt) |
+| 🔥 **POST THESE** | 60 | Nick Eh 30 | #GTA6 Dog Poop Dilemma on Launch Day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261201-0032_s060_nickeh30_p42.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261201-0032_s060_nickeh30_p42.txt) |
 |  | 59 | Nick Eh 30 | Nick discovers a tennis court on launch day #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261201-0021_s059_nickeh30_p40.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261201-0021_s059_nickeh30_p40.txt) |
 |  | 48 | Nick Eh 30 | #GTA6 Boardwalk Race Drama | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261201-0000_s048_nickeh30_p38.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261201-0000_s048_nickeh30_p38.txt) |
 
