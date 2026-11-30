@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 30 Nov 2026 01:56 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 30 Nov 2026 01:57 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -11,6 +11,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 62 | Nick Eh 30 | #GTA6 Live: Nick faces a tense showdown | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0147_s062_nickeh30_p68.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0147_s062_nickeh30_p68.txt) |
 | 🔥 **POST THESE** | 61 | Nick Eh 30 | #GTA6 Escape Panic – Jailbreak Mayhem | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0114_s061_nickeh30_p64.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0114_s061_nickeh30_p64.txt) |
+| 🔥 **POST THESE** | 60 | Nick Eh 30 | #GTA6 Unexpected boring ending reaction | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0149_s060_nickeh30_p69.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0149_s060_nickeh30_p69.txt) |
 |  | 48 | Nick Eh 30 | #GTA6 Parachute Drop Replay Shocks Nick | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0144_s048_nickeh30_p67.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0144_s048_nickeh30_p67.txt) |
 |  | 48 | Nick Eh 30 | #GTA6 Parachute Chaos – Who's Got a Plan? | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0125_s048_nickeh30_p65.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0125_s048_nickeh30_p65.txt) |
 |  | 45 | Nick Eh 30 | #GTA6 frantic rescue attempt! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0134_s045_nickeh30_p66.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0134_s045_nickeh30_p66.txt) |
