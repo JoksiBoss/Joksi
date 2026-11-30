@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 30 Nov 2026 19:05 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 30 Nov 2026 19:15 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 30/11/2026 19:00–20:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 61 | ohnePixel | #GTA6 Vice City launch day: Waiting on Nate | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1911_s061_ohnepixel_p27.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1911_s061_ohnepixel_p27.txt) |
 
 ### 30/11/2026 18:00–19:00 CET
 
@@ -1211,15 +1217,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 60 | MontanaBlack | Monte rastet aus in GTA 6 #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261125/20261125-1006_s060_montanablack88_p01.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261125/20261125-1006_s060_montanablack88_p01.txt) |
 |  | 57 | MontanaBlack | Monte: "Scheiß der Hund was drauf" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261125/20261125-1039_s057_montanablack88_p08.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261125/20261125-1039_s057_montanablack88_p08.txt) |
 |  | 57 | MontanaBlack | Monte: "Oh der ist hier von der anderen Gang" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261125/20261125-1010_s057_montanablack88_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261125/20261125-1010_s057_montanablack88_p02.txt) |
-
-### 24/11/2026 23:00–00:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 69 | Kai Cenat | #GTA6 Crazy Truck Jump Attempt! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2318_s069_kaicenat_p71.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2318_s069_kaicenat_p71.txt) |
-| 🔥 **POST THESE** | 63 | Kai Cenat | #GTA6: Kai's risky decision on the truck run | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2302_s063_kaicenat_p69.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2302_s063_kaicenat_p69.txt) |
-|  | 59 | Kai Cenat | #GTA6 Kai’s risky truck decision | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2304_s059_kaicenat_p70.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2304_s059_kaicenat_p70.txt) |
-|  | 55 | Kai Cenat | Kai Pulled Off The Heist?! #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2321_s055_kaicenat_p73.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2321_s055_kaicenat_p73.txt) |
-|  | 51 | Kai Cenat | Kai: "I fucking so fucking 500 fuck it!" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2312_s051_kaicenat_p72.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2312_s051_kaicenat_p72.txt) |
-|  | 49 | Kai Cenat | Kai: "Easy right now oh" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2319_s049_kaicenat_p74.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2319_s049_kaicenat_p74.txt) |
-|  | 33 | Kai Cenat | Kai: "Three gaming channel videos okay?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2329_s033_kaicenat_p75.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2329_s033_kaicenat_p75.txt) |
