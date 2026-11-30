@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 30 Nov 2026 21:16 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 30 Nov 2026 21:18 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -11,6 +11,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 66 | Nick Eh 30 | #GTA6 Nick finally finds the shopping cart on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2112_s066_nickeh30_p13.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2112_s066_nickeh30_p13.txt) |
 | 🔥 **POST THESE** | 59 | ohnePixel | Pixel's wild van encounter #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2104_s059_ohnepixel_p39.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2104_s059_ohnepixel_p39.txt) |
+|  | 54 | ohnePixel | Pixel's risky hack in GTA6 #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2117_s054_ohnepixel_p41.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2117_s054_ohnepixel_p41.txt) |
 |  | 50 | ohnePixel | #GTA6 Vice City Mystery Unlocked | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2105_s050_ohnepixel_p40.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2105_s050_ohnepixel_p40.txt) |
 
 ### 30/11/2026 20:00–21:00 CET
