@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 30 Nov 2026 22:17 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 30 Nov 2026 22:26 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -12,6 +12,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 68 | Nick Eh 30 | #GTA6 Nick's food hunt at the fridge | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2212_s068_nickeh30_p21.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2212_s068_nickeh30_p21.txt) |
 | 🔥 **POST THESE** | 68 | Nick Eh 30 | #GTA6 Nick’s alligator quest stalls at a closed gas station | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2203_s068_nickeh30_p19.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2203_s068_nickeh30_p19.txt) |
 | 🔥 **POST THESE** | 67 | Nick Eh 30 | #GTA6 Fast travel hack on launch day! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2210_s067_nickeh30_p22.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2210_s067_nickeh30_p22.txt) |
+|  | 64 | Nick Eh 30 | #GTA6 Nick faces a safe puzzle defeat | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2222_s064_nickeh30_p23.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2222_s064_nickeh30_p23.txt) |
 |  | 60 | ohnePixel | #GTA6 Pixel’s timing confusion sparks chat | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2214_s060_ohnepixel_p50.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2214_s060_ohnepixel_p50.txt) |
 |  | 59 | Nick Eh 30 | #GTA6 Launch Day Chaos: Nick's Safe Standoff | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2202_s059_nickeh30_p20.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2202_s059_nickeh30_p20.txt) |
 
