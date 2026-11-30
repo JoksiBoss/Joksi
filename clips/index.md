@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 30 Nov 2026 21:46 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 30 Nov 2026 21:48 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -11,7 +11,8 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 68 | Nick Eh 30 | Nick’s side‑step search for the hidden floorboard #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2127_s068_nickeh30_p15.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2127_s068_nickeh30_p15.txt) |
 | 🔥 **POST THESE** | 68 | ohnePixel | #GTA6 Pixel's covert terminal breach | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2118_s068_ohnepixel_p42.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2118_s068_ohnepixel_p42.txt) |
-| 🔥 **POST THESE** | 66 | Nick Eh 30 | #GTA6 Nick finally finds the shopping cart on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2112_s066_nickeh30_p13.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2112_s066_nickeh30_p13.txt) |
+| 🔥 **POST THESE** | 67 | ohnePixel | #GTA6 Pixel finally stows the wreck! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2142_s067_ohnepixel_p45.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2142_s067_ohnepixel_p45.txt) |
+|  | 66 | Nick Eh 30 | #GTA6 Nick finally finds the shopping cart on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2112_s066_nickeh30_p13.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2112_s066_nickeh30_p13.txt) |
 |  | 65 | Nick Eh 30 | #GTA6 Launch Day Chaos: Nick Stumped by Giant Crab | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2134_s065_nickeh30_p16.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2134_s065_nickeh30_p16.txt) |
 |  | 63 | ohnePixel | #GTA6 Pixel's hack turns chaotic crash | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2121_s063_ohnepixel_p43.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2121_s063_ohnepixel_p43.txt) |
 |  | 60 | ohnePixel | #GTA6 Pixel's cryptic moment after the crash | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2132_s060_ohnepixel_p44.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2132_s060_ohnepixel_p44.txt) |
