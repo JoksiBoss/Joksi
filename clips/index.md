@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 30 Nov 2026 23:57 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 01 Dec 2026 00:07 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 01/12/2026 00:00–01:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 48 | Nick Eh 30 | #GTA6 Boardwalk Race Drama | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261201-0000_s048_nickeh30_p38.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261201-0000_s048_nickeh30_p38.txt) |
 
 ### 30/11/2026 23:00–00:00 CET
 
@@ -1212,19 +1218,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 48 | ohnePixel | Pixel: "Already ordered the new camera" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261125/20261125-1523_s048_ohnepixel_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261125/20261125-1523_s048_ohnepixel_p02.txt) |
 |  | 46 | ohnePixel | Pixel: "What the hell?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261125/20261125-1535_s046_ohnepixel_p04.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261125/20261125-1535_s046_ohnepixel_p04.txt) |
 |  | 45 | ohnePixel | Pixel: "Ah I see my drunk" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261125/20261125-1548_s045_ohnepixel_p05.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261125/20261125-1548_s045_ohnepixel_p05.txt) |
-
-### 25/11/2026 14:00–15:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 76 | MontanaBlack | Monte am Steuer in GTA 6 #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261125/20261125-1409_s076_montanablack88_p49.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261125/20261125-1409_s076_montanablack88_p49.txt) |
-| 🔥 **POST THESE** | 70 | MontanaBlack | Monte: "Nicht so ja weiß nicht" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261125/20261125-1428_s070_montanablack88_p53.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261125/20261125-1428_s070_montanablack88_p53.txt) |
-| 🔥 **POST THESE** | 69 | MontanaBlack | Monte: "Ich habe eine eine für die Prices" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261125/20261125-1455_s069_montanablack88_p60.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261125/20261125-1455_s069_montanablack88_p60.txt) |
-|  | 67 | MontanaBlack | Monte: "Wie machen wir es?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261125/20261125-1424_s067_montanablack88_p54.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261125/20261125-1424_s067_montanablack88_p54.txt) |
-|  | 63 | MontanaBlack | GTA 6 zerstört Monte #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261125/20261125-1450_s063_montanablack88_p57.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261125/20261125-1450_s063_montanablack88_p57.txt) |
-|  | 63 | MontanaBlack | Monte: "Schmutz wird 10 gebt in Zabst danke schön" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261125/20261125-1446_s063_montanablack88_p58.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261125/20261125-1446_s063_montanablack88_p58.txt) |
-|  | 62 | MontanaBlack | Monte: "Die kommt ja gar nicht klar!" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261125/20261125-1419_s062_montanablack88_p51.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261125/20261125-1419_s062_montanablack88_p51.txt) |
-|  | 61 | MontanaBlack | Monte: "Ja ja ja!" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261125/20261125-1413_s061_montanablack88_p52.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261125/20261125-1413_s061_montanablack88_p52.txt) |
-|  | 60 | MontanaBlack | Monte: "Oh oh schaut mal zum Glück" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261125/20261125-1407_s060_montanablack88_p50.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261125/20261125-1407_s060_montanablack88_p50.txt) |
-|  | 58 | MontanaBlack | Monte: "Geheim versteck oh" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261125/20261125-1435_s058_montanablack88_p55.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261125/20261125-1435_s058_montanablack88_p55.txt) |
-|  | 54 | MontanaBlack | Monte: "Das waren 5 Geheimer Orte in GTA 6" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261125/20261125-1436_s054_montanablack88_p56.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261125/20261125-1436_s054_montanablack88_p56.txt) |
