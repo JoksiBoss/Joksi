@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 30 Nov 2026 21:28 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 30 Nov 2026 21:36 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -9,9 +9,10 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
+| 🔥 **POST THESE** | 68 | Nick Eh 30 | Nick’s side‑step search for the hidden floorboard #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2127_s068_nickeh30_p15.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2127_s068_nickeh30_p15.txt) |
 | 🔥 **POST THESE** | 68 | ohnePixel | #GTA6 Pixel's covert terminal breach | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2118_s068_ohnepixel_p42.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2118_s068_ohnepixel_p42.txt) |
 | 🔥 **POST THESE** | 66 | Nick Eh 30 | #GTA6 Nick finally finds the shopping cart on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2112_s066_nickeh30_p13.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2112_s066_nickeh30_p13.txt) |
-| 🔥 **POST THESE** | 63 | ohnePixel | #GTA6 Pixel's hack turns chaotic crash | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2121_s063_ohnepixel_p43.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2121_s063_ohnepixel_p43.txt) |
+|  | 63 | ohnePixel | #GTA6 Pixel's hack turns chaotic crash | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2121_s063_ohnepixel_p43.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2121_s063_ohnepixel_p43.txt) |
 |  | 59 | Nick Eh 30 | Nick hunts the safe code 0072 in GTA6 launch day #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2125_s059_nickeh30_p14.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2125_s059_nickeh30_p14.txt) |
 |  | 59 | ohnePixel | Pixel's wild van encounter #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2104_s059_ohnepixel_p39.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2104_s059_ohnepixel_p39.txt) |
 |  | 54 | ohnePixel | Pixel's risky hack in GTA6 #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2117_s054_ohnepixel_p41.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2117_s054_ohnepixel_p41.txt) |
