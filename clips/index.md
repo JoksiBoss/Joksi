@@ -10,7 +10,8 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 65 | ohnePixel | #GTA6 Unexpected panic in Vice City! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1617_s065_ohnepixel_p05.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1617_s065_ohnepixel_p05.txt) |
-| 🔥 **POST THESE** | 53 | ohnePixel | Pixel's risky ladder sneak #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1612_s053_ohnepixel_p04.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1612_s053_ohnepixel_p04.txt) |
+| 🔥 **POST THESE** | 60 | ohnePixel | Pixel’s hidden zone chaos #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1615_s060_ohnepixel_p06.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1615_s060_ohnepixel_p06.txt) |
+|  | 53 | ohnePixel | Pixel's risky ladder sneak #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1612_s053_ohnepixel_p04.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1612_s053_ohnepixel_p04.txt) |
 
 ### 30/11/2026 15:00–16:00 CET
 
