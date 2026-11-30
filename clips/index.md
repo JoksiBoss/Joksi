@@ -10,6 +10,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 78 | ohnePixel | #GTA6 Pixel's wild NPC encounter on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1918_s078_ohnepixel_p28.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1918_s078_ohnepixel_p28.txt) |
+| 🔥 **POST THESE** | 71 | ohnePixel | Pixel's weird gym encounter #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1915_s071_ohnepixel_p29.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1915_s071_ohnepixel_p29.txt) |
 | 🔥 **POST THESE** | 61 | ohnePixel | #GTA6 Vice City launch day: Waiting on Nate | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1911_s061_ohnepixel_p27.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1911_s061_ohnepixel_p27.txt) |
 
 ### 30/11/2026 18:00–19:00 CET
