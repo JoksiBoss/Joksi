@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 30 Nov 2026 20:06 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 30 Nov 2026 20:15 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -10,7 +10,8 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 63 | ohnePixel | Pixel faces a harsh NPC in #GTA6 Vice City | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2003_s063_ohnepixel_p33.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2003_s063_ohnepixel_p33.txt) |
-| 🔥 **POST THESE** | 56 | Nick Eh 30 | #GTA6 Nick drops gear and enters the airport | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2005_s056_nickeh30_p05.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2005_s056_nickeh30_p05.txt) |
+| 🔥 **POST THESE** | 60 | ohnePixel | #GTA6 Pixel's wild moment with Rodridge | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2005_s060_ohnepixel_p34.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2005_s060_ohnepixel_p34.txt) |
+|  | 56 | Nick Eh 30 | #GTA6 Nick drops gear and enters the airport | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2005_s056_nickeh30_p05.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2005_s056_nickeh30_p05.txt) |
 
 ### 30/11/2026 19:00–20:00 CET
 
