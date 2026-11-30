@@ -12,6 +12,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 68 | Nick Eh 30 | #GTA6 Parachute Drop Check – Are they all good? | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0212_s068_nickeh30_p71.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0212_s068_nickeh30_p71.txt) |
 | 🔥 **POST THESE** | 63 | Nick Eh 30 | #GTA6 Bad ending surprise! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0201_s063_nickeh30_p70.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0201_s063_nickeh30_p70.txt) |
 |  | 52 | Nick Eh 30 | Mendez's Unexpected Switch #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0223_s052_nickeh30_p72.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0223_s052_nickeh30_p72.txt) |
+|  | 48 | Nick Eh 30 | Nick Can'T Believe What Just Happened #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0227_s048_nickeh30_p73.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0227_s048_nickeh30_p73.txt) |
 
 ### 30/11/2026 01:00–02:00 CET
 
