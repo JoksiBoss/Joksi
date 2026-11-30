@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 30 Nov 2026 19:36 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 30 Nov 2026 19:45 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -13,6 +13,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 71 | ohnePixel | Pixel's weird gym encounter #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1915_s071_ohnepixel_p29.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1915_s071_ohnepixel_p29.txt) |
 | 🔥 **POST THESE** | 69 | ohnePixel | Pixel's shady oil deal #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1931_s069_ohnepixel_p30.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1931_s069_ohnepixel_p30.txt) |
 |  | 61 | ohnePixel | #GTA6 Vice City launch day: Waiting on Nate | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1911_s061_ohnepixel_p27.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1911_s061_ohnepixel_p27.txt) |
+|  | 59 | ohnePixel | Pixel: "Here could be anywhere storm drain" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1943_s059_ohnepixel_p31.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1943_s059_ohnepixel_p31.txt) |
 |  | 49 | Nick Eh 30 | #GTA6 Launch Day Glitch Reaction | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-1932_s049_nickeh30_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-1932_s049_nickeh30_p02.txt) |
 
 ### 30/11/2026 18:00–19:00 CET
