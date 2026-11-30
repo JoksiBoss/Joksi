@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 30 Nov 2026 19:55 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 30 Nov 2026 19:56 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -16,6 +16,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 61 | ohnePixel | #GTA6 Vice City launch day: Waiting on Nate | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1911_s061_ohnepixel_p27.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1911_s061_ohnepixel_p27.txt) |
 |  | 60 | Nick Eh 30 | #GTA6 Airport scramble as Nick hunts a plane | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-1940_s060_nickeh30_p03.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-1940_s060_nickeh30_p03.txt) |
 |  | 59 | ohnePixel | Pixel: "Here could be anywhere storm drain" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1943_s059_ohnepixel_p31.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1943_s059_ohnepixel_p31.txt) |
+|  | 54 | Nick Eh 30 | Nick's Airport Drop at Gate E #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-1953_s054_nickeh30_p04.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-1953_s054_nickeh30_p04.txt) |
 |  | 49 | Nick Eh 30 | #GTA6 Launch Day Glitch Reaction | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-1932_s049_nickeh30_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-1932_s049_nickeh30_p02.txt) |
 
 ### 30/11/2026 18:00–19:00 CET
