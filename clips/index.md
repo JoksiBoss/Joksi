@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 30 Nov 2026 17:55 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 30 Nov 2026 18:05 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 30/11/2026 18:00–19:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 58 | ohnePixel | Pixel tests car colors at night #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1803_s058_ohnepixel_p20.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1803_s058_ohnepixel_p20.txt) |
 
 ### 30/11/2026 17:00–18:00 CET
 
@@ -1211,21 +1217,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 51 | Kai Cenat | Kai: "I fucking so fucking 500 fuck it!" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2312_s051_kaicenat_p72.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2312_s051_kaicenat_p72.txt) |
 |  | 49 | Kai Cenat | Kai: "Easy right now oh" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2319_s049_kaicenat_p74.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2319_s049_kaicenat_p74.txt) |
 |  | 33 | Kai Cenat | Kai: "Three gaming channel videos okay?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2329_s033_kaicenat_p75.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2329_s033_kaicenat_p75.txt) |
-
-### 24/11/2026 22:00–23:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 79 | Kai Cenat | #GTA6 Kai races to dock and head back to the city | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2238_s079_kaicenat_p63.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2238_s079_kaicenat_p63.txt) |
-| 🔥 **POST THESE** | 70 | Kai Cenat | #GTA6 Chaos: Kai's bike burglary panic | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2202_s070_kaicenat_p57.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2202_s070_kaicenat_p57.txt) |
-| 🔥 **POST THESE** | 62 | Kai Cenat | #GTA6 Kai's tense showdown on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2200_s062_kaicenat_p58.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2200_s062_kaicenat_p58.txt) |
-|  | 61 | Kai Cenat | #GTA6 Kai’s comeback plan | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2213_s061_kaicenat_p59.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2213_s061_kaicenat_p59.txt) |
-|  | 58 | Kai Cenat | Kai: "It's over GGs" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2216_s058_kaicenat_p60.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2216_s058_kaicenat_p60.txt) |
-|  | 55 | Kai Cenat | Kai: "That's a good one" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2237_s055_kaicenat_p64.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2237_s055_kaicenat_p64.txt) |
-|  | 54 | Kai Cenat | Kai: "It's 29000 bro" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2254_s054_kaicenat_p67.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2254_s054_kaicenat_p67.txt) |
-|  | 54 | Kai Cenat | Kai: "Wait Chad he still has it" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2244_s054_kaicenat_p65.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2244_s054_kaicenat_p65.txt) |
-|  | 53 | Kai Cenat | Kai: "I think the big first" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2219_s053_kaicenat_p61.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2219_s053_kaicenat_p61.txt) |
-|  | 52 | Kai Cenat | Kai: "It's almost killed me!" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2220_s052_kaicenat_p62.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2220_s052_kaicenat_p62.txt) |
-|  | 51 | Kai Cenat | Kai: "We're gonna you finish the one you got" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2249_s051_kaicenat_p68.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2249_s051_kaicenat_p68.txt) |
-|  | 50 | ohnePixel | Pixel reveals 40k & 100k heists #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-2206_s050_ohnepixel_p83.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-2206_s050_ohnepixel_p83.txt) |
-|  | 49 | Kai Cenat | Kai: "Go for another bank right?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2239_s049_kaicenat_p66.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2239_s049_kaicenat_p66.txt) |
