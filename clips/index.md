@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 30 Nov 2026 17:35 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 30 Nov 2026 17:45 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -9,8 +9,9 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
+| 🔥 **POST THESE** | 69 | ohnePixel | #GTA6 Car Customization Chaos | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1740_s069_ohnepixel_p17.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1740_s069_ohnepixel_p17.txt) |
 | 🔥 **POST THESE** | 62 | ohnePixel | Pixel's Bugatti Blast #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1713_s062_ohnepixel_p14.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1713_s062_ohnepixel_p14.txt) |
-| 🔥 **POST THESE** | 59 | ohnePixel | Pixel's wild escape in Vice City #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1703_s059_ohnepixel_p12.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1703_s059_ohnepixel_p12.txt) |
+|  | 59 | ohnePixel | Pixel's wild escape in Vice City #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1703_s059_ohnepixel_p12.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1703_s059_ohnepixel_p12.txt) |
 |  | 58 | ohnePixel | #GTA6 Pixel's high‑altitude stunt! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1707_s058_ohnepixel_p13.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1707_s058_ohnepixel_p13.txt) |
 |  | 54 | ohnePixel | GTA 6 Broke Pixel #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1729_s054_ohnepixel_p16.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1729_s054_ohnepixel_p16.txt) |
 |  | 48 | ohnePixel | Pixel Can'T Believe What Just Happened #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1716_s048_ohnepixel_p15.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1716_s048_ohnepixel_p15.txt) |
