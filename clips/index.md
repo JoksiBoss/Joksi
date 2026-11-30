@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 30 Nov 2026 01:07 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 30 Nov 2026 01:16 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 30/11/2026 01:00–02:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 61 | Nick Eh 30 | #GTA6 Escape Panic – Jailbreak Mayhem | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0114_s061_nickeh30_p64.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0114_s061_nickeh30_p64.txt) |
 
 ### 30/11/2026 00:00–01:00 CET
 
@@ -1275,20 +1281,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 59 | ohnePixel | #GTA6 Launch Day Mayhem – Pixel's Fast Move | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1804_s059_ohnepixel_p34.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1804_s059_ohnepixel_p34.txt) |
 |  | 58 | ohnePixel | #GTA6 Launch Day Mayhem | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1812_s058_ohnepixel_p35.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1812_s058_ohnepixel_p35.txt) |
 |  | 51 | ohnePixel | Pixel: "You all right?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1821_s051_ohnepixel_p37.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1821_s051_ohnepixel_p37.txt) |
-
-### 24/11/2026 17:00–18:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 73 | ohnePixel | #GTA6 Launch Day Chaos with Pixel | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1752_s073_ohnepixel_p30.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1752_s073_ohnepixel_p30.txt) |
-| 🔥 **POST THESE** | 64 | ohnePixel | #GTA6 Lab Chaos on Launch Day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1757_s064_ohnepixel_p32.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1757_s064_ohnepixel_p32.txt) |
-| 🔥 **POST THESE** | 63 | ohnePixel | #GTA6 Launch Day Chaos: Pixel's Shop Showdown | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1710_s063_ohnepixel_p22.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1710_s063_ohnepixel_p22.txt) |
-|  | 61 | ohnePixel | #GTA6 Pixel's wild car sale on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1743_s061_ohnepixel_p31.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1743_s061_ohnepixel_p31.txt) |
-|  | 61 | ohnePixel | Pixel's No‑Kill Challenge #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1712_s061_ohnepixel_p23.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1712_s061_ohnepixel_p23.txt) |
-|  | 55 | ohnePixel | Pixel's car confusion #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1723_s055_ohnepixel_p26.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1723_s055_ohnepixel_p26.txt) |
-|  | 54 | ohnePixel | Pixel's chaotic chase on launch day #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1715_s054_ohnepixel_p24.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1715_s054_ohnepixel_p24.txt) |
-|  | 53 | ohnePixel | Pixel: "I really don't want it" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1759_s053_ohnepixel_p33.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1759_s053_ohnepixel_p33.txt) |
-|  | 50 | ohnePixel | Pixel's First Heist Went Wrong #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1726_s050_ohnepixel_p27.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1726_s050_ohnepixel_p27.txt) |
-|  | 47 | ohnePixel | Pixel: "He's one slippery motherfucker" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1717_s047_ohnepixel_p25.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1717_s047_ohnepixel_p25.txt) |
-|  | 46 | ohnePixel | Pixel: "12k back in the white Lotus" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1734_s046_ohnepixel_p29.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1734_s046_ohnepixel_p29.txt) |
-|  | 43 | ohnePixel | Pixel Lost It In GTA 6 #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1735_s043_ohnepixel_p28.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-1735_s043_ohnepixel_p28.txt) |
