@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 30 Nov 2026 16:55 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 30 Nov 2026 17:05 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 30/11/2026 17:00–18:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 59 | ohnePixel | Pixel's wild escape in Vice City #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1703_s059_ohnepixel_p12.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1703_s059_ohnepixel_p12.txt) |
 
 ### 30/11/2026 16:00–17:00 CET
 
@@ -1216,33 +1222,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 51 | Kai Cenat | Kai: "We're gonna you finish the one you got" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2249_s051_kaicenat_p68.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2249_s051_kaicenat_p68.txt) |
 |  | 50 | ohnePixel | Pixel reveals 40k & 100k heists #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-2206_s050_ohnepixel_p83.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-2206_s050_ohnepixel_p83.txt) |
 |  | 49 | Kai Cenat | Kai: "Go for another bank right?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2239_s049_kaicenat_p66.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2239_s049_kaicenat_p66.txt) |
-
-### 24/11/2026 21:00–22:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 81 | Kai Cenat | #GTA6 Chaos: Unexpected Wall Collapse! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2137_s081_kaicenat_p51.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2137_s081_kaicenat_p51.txt) |
-| 🔥 **POST THESE** | 76 | ohnePixel | #GTA6 Chaos: Pixel tests a knife on a strange inflatable! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-2156_s076_ohnepixel_p81.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-2156_s076_ohnepixel_p81.txt) |
-| 🔥 **POST THESE** | 72 | ohnePixel | #GTA6 Pixel uncovers a cryptic message | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-2150_s072_ohnepixel_p79.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-2150_s072_ohnepixel_p79.txt) |
-|  | 71 | Kai Cenat | #GTA6 Kai’s comeback moment | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2149_s071_kaicenat_p55.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2149_s071_kaicenat_p55.txt) |
-|  | 69 | Kai Cenat | Day 1 Chaos: Kai debates a missed bank heist #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2142_s069_kaicenat_p53.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2142_s069_kaicenat_p53.txt) |
-|  | 67 | Kai Cenat | #GTA6 Chaos: Sticky Bombs Fail in Vice City | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2122_s067_kaicenat_p49.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2122_s067_kaicenat_p49.txt) |
-|  | 66 | ohnePixel | Pixel’s frantic restart in Vice City #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-2107_s066_ohnepixel_p71.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-2107_s066_ohnepixel_p71.txt) |
-|  | 65 | ohnePixel | Pixel discovers a mysterious sunken boat #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-2148_s065_ohnepixel_p80.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-2148_s065_ohnepixel_p80.txt) |
-|  | 64 | Kai Cenat | #GTA6: Kai's risky door stack attempt | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2148_s064_kaicenat_p54.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2148_s064_kaicenat_p54.txt) |
-|  | 64 | Kai Cenat | #GTA6 Chaos: Kai pleads for mercy as enemies swarm | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2101_s064_kaicenat_p45.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2101_s064_kaicenat_p45.txt) |
-|  | 63 | ohnePixel | Pixel's scrap grab #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-2118_s063_ohnepixel_p73.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-2118_s063_ohnepixel_p73.txt) |
-|  | 63 | ohnePixel | Pixel's chaotic car drop and casino curiosity #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-2112_s063_ohnepixel_p72.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-2112_s063_ohnepixel_p72.txt) |
-|  | 62 | ohnePixel | #GTA6: Pixel battles flamingos after locked doors at Bellpoint Station | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-2159_s062_ohnepixel_p82.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-2159_s062_ohnepixel_p82.txt) |
-|  | 62 | Kai Cenat | #GTA6 Kai's risky double‑bank plan | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2100_s062_kaicenat_p46.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2100_s062_kaicenat_p46.txt) |
-|  | 61 | ohnePixel | #GTA6 Chaos: Pixel faces the cops | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-2130_s061_ohnepixel_p75.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-2130_s061_ohnepixel_p75.txt) |
-|  | 60 | Kai Cenat | #GTA6 Kai's massive haul leads to a daring double‑bank plan | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2124_s060_kaicenat_p50.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2124_s060_kaicenat_p50.txt) |
-|  | 60 | ohnePixel | #GTA6 Vice City chase erupts as Pixel faces three stars | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-2100_s060_ohnepixel_p70.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-2100_s060_ohnepixel_p70.txt) |
-|  | 59 | Kai Cenat | Kai Was Not Ready #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2132_s059_kaicenat_p52.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2132_s059_kaicenat_p52.txt) |
-|  | 59 | Kai Cenat | #GTA6 Chaos: Kai's Jammer Decision | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2113_s059_kaicenat_p47.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2113_s059_kaicenat_p47.txt) |
-|  | 58 | Kai Cenat | Kai: "Where's the entrance to the gas station?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2111_s058_kaicenat_p48.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2111_s058_kaicenat_p48.txt) |
-|  | 57 | ohnePixel | Pixel: "What can I save us?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-2145_s057_ohnepixel_p77.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-2145_s057_ohnepixel_p77.txt) |
-|  | 55 | Kai Cenat | Kai: "And he's in the chat face like yo" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2157_s055_kaicenat_p56.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261124/20261124-2157_s055_kaicenat_p56.txt) |
-|  | 55 | ohnePixel | Pixel's Craziest Crash Yet #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-2133_s055_ohnepixel_p76.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-2133_s055_ohnepixel_p76.txt) |
-|  | 54 | ohnePixel | Pixel: "No you have no discipline" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-2142_s054_ohnepixel_p78.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-2142_s054_ohnepixel_p78.txt) |
-|  | 50 | ohnePixel | Pixel: "Does that work?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-2120_s050_ohnepixel_p74.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261124/20261124-2120_s050_ohnepixel_p74.txt) |
