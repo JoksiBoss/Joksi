@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 01 Dec 2026 20:06 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 01 Dec 2026 20:12 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -10,6 +10,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 56 | Nick Eh 30 | #GTA6 Launch Day Mayhem: Nick's Tank Hunt | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2005_s056_nickeh30_p38.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2005_s056_nickeh30_p38.txt) |
+| 🔥 **POST THESE** | 48 | ohnePixel | #GTA6 Launch Chaos: Pixel's Shocking Discovery | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-2010_s048_ohnepixel_p31.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-2010_s048_ohnepixel_p31.txt) |
 
 ### 01/12/2026 19:00–20:00 CET
 
