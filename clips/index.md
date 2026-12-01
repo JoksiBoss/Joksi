@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 01 Dec 2026 17:22 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 01 Dec 2026 17:32 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -9,8 +9,9 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
+| 🔥 **POST THESE** | 79 | ohnePixel | Pixel's wild launch day #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1721_s079_ohnepixel_p11.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1721_s079_ohnepixel_p11.txt) |
 | 🔥 **POST THESE** | 60 | ohnePixel | #GTA6 Launch Chaos: Pixel’s Epic Rage Moment | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1701_s060_ohnepixel_p08.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1701_s060_ohnepixel_p08.txt) |
-| 🔥 **POST THESE** | 59 | ohnePixel | Pixel confronts rivals on launch day #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1717_s059_ohnepixel_p10.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1717_s059_ohnepixel_p10.txt) |
+|  | 59 | ohnePixel | Pixel confronts rivals on launch day #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1717_s059_ohnepixel_p10.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1717_s059_ohnepixel_p10.txt) |
 |  | 54 | ohnePixel | Pixel's multiplayer hype #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1708_s054_ohnepixel_p09.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1708_s054_ohnepixel_p09.txt) |
 
 ### 01/12/2026 16:00–17:00 CET
