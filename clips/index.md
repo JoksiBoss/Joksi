@@ -10,6 +10,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 80 | Nick Eh 30 | Nick flips the script with cheat codes #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2323_s080_nickeh30_p60.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2323_s080_nickeh30_p60.txt) |
+| 🔥 **POST THESE** | 68 | Nick Eh 30 | #GTA6 Escape attempt with a dump truck! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2324_s068_nickeh30_p61.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2324_s068_nickeh30_p61.txt) |
 | 🔥 **POST THESE** | 62 | Nick Eh 30 | #GTA6 Nick's sneaky baseball takedown on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2307_s062_nickeh30_p59.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2307_s062_nickeh30_p59.txt) |
 
 ### 01/12/2026 22:00–23:00 CET
