@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 01 Dec 2026 22:36 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 01 Dec 2026 22:46 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -10,8 +10,9 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 65 | Nick Eh 30 | Nick’s weird party reveal #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2226_s065_nickeh30_p55.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2226_s065_nickeh30_p55.txt) |
+| 🔥 **POST THESE** | 60 | Nick Eh 30 | #GTA6: Nick discovers a mysterious ladder on his dump truck | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2240_s060_nickeh30_p56.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2240_s060_nickeh30_p56.txt) |
 | 🔥 **POST THESE** | 60 | Nick Eh 30 | #GTA6: Nick discovers a wild naked yacht party | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2224_s060_nickeh30_p54.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2224_s060_nickeh30_p54.txt) |
-| 🔥 **POST THESE** | 60 | Nick Eh 30 | #GTA6: Nick attempts a helicopter landing on a moving train | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2209_s060_nickeh30_p53.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2209_s060_nickeh30_p53.txt) |
+|  | 60 | Nick Eh 30 | #GTA6: Nick attempts a helicopter landing on a moving train | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2209_s060_nickeh30_p53.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2209_s060_nickeh30_p53.txt) |
 
 ### 01/12/2026 21:00–22:00 CET
 
