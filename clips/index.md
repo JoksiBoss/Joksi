@@ -10,6 +10,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 74 | MontanaBlack | Monte zeigt sein sexy Auto im #GTA6 Launchday | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1114_s074_montanablack88_p01.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1114_s074_montanablack88_p01.txt) |
+| 🔥 **POST THESE** | 71 | MontanaBlack | Monte testet sein Fahrzeug – plötzliches Durcheinander #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1116_s071_montanablack88_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1116_s071_montanablack88_p02.txt) |
 
 ### 01/12/2026 04:00–05:00 CET
 
