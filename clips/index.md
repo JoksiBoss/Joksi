@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 01 Dec 2026 19:22 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 01 Dec 2026 19:26 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -10,7 +10,8 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 84 | Nick Eh 30 | #GTA6 Helicopter vs. Vice City’s tallest tower! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-1914_s084_nickeh30_p32.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-1914_s084_nickeh30_p32.txt) |
-| 🔥 **POST THESE** | 55 | ohnePixel | #GTA6 Pixel unlocks a vault on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1910_s055_ohnepixel_p23.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1910_s055_ohnepixel_p23.txt) |
+| 🔥 **POST THESE** | 70 | Nick Eh 30 | #GTA6 Tank Mayhem on Launch Day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-1920_s070_nickeh30_p33.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-1920_s070_nickeh30_p33.txt) |
+|  | 55 | ohnePixel | #GTA6 Pixel unlocks a vault on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1910_s055_ohnepixel_p23.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1910_s055_ohnepixel_p23.txt) |
 |  | 52 | ohnePixel | #GTA6 Launch Chaos: Unexpected Shout Catches Pixel Off Guard | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1921_s052_ohnepixel_p24.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1921_s052_ohnepixel_p24.txt) |
 
 ### 01/12/2026 18:00–19:00 CET
