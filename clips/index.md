@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 01 Dec 2026 16:52 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 01 Dec 2026 17:02 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 01/12/2026 17:00–18:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 60 | ohnePixel | #GTA6 Launch Chaos: Pixel’s Epic Rage Moment | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1701_s060_ohnepixel_p08.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1701_s060_ohnepixel_p08.txt) |
 
 ### 01/12/2026 16:00–17:00 CET
 
@@ -1188,20 +1194,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 61 | MontanaBlack | Monte: "Wir schneller tot als wir gucken können" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261126/20261126-1321_s061_montanablack88_p39.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261126/20261126-1321_s061_montanablack88_p39.txt) |
 |  | 58 | MontanaBlack | Monte: "Nee das Torgrader aus kann man nicht nutzen" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261126/20261126-1354_s058_montanablack88_p46.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261126/20261126-1354_s058_montanablack88_p46.txt) |
 |  | 57 | MontanaBlack | Monte: "Jetzt warten wir bis der Morgen einbricht" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261126/20261126-1327_s057_montanablack88_p40.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261126/20261126-1327_s057_montanablack88_p40.txt) |
-
-### 26/11/2026 12:00–13:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 87 | MontanaBlack | Monte: "Wie schießt der Helikopter hier auf mich?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261126/20261126-1240_s087_montanablack88_p31.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261126/20261126-1240_s087_montanablack88_p31.txt) |
-| 🔥 **POST THESE** | 87 | MontanaBlack | Monte nimmt die Abkürzung in GTA 6 #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261126/20261126-1227_s087_montanablack88_p27.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261126/20261126-1227_s087_montanablack88_p27.txt) |
-| 🔥 **POST THESE** | 77 | MontanaBlack | Monte: "Ihr seid solche Trollnasen" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261126/20261126-1247_s077_montanablack88_p32.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261126/20261126-1247_s077_montanablack88_p32.txt) |
-|  | 74 | MontanaBlack | Monte kann es nicht glauben in GTA 6 #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261126/20261126-1220_s074_montanablack88_p28.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261126/20261126-1220_s074_montanablack88_p28.txt) |
-|  | 69 | MontanaBlack | Monte: "Auch lustig wie keiner wegen den Kraki kommt" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261126/20261126-1207_s069_montanablack88_p24.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261126/20261126-1207_s069_montanablack88_p24.txt) |
-|  | 68 | MontanaBlack | Monte: "Kommt wahrscheinlich jetzt noch ne?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261126/20261126-1257_s068_montanablack88_p33.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261126/20261126-1257_s068_montanablack88_p33.txt) |
-|  | 67 | MontanaBlack | Monte und das Geld in GTA 6 #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261126/20261126-1258_s067_montanablack88_p36.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261126/20261126-1258_s067_montanablack88_p36.txt) |
-|  | 64 | MontanaBlack | Monte gegen die Polizei in GTA 6 #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261126/20261126-1231_s064_montanablack88_p29.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261126/20261126-1231_s064_montanablack88_p29.txt) |
-|  | 63 | MontanaBlack | Monte: "Oder muss man den erst finden?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261126/20261126-1257_s063_montanablack88_p34.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261126/20261126-1257_s063_montanablack88_p34.txt) |
-|  | 63 | MontanaBlack | Monte: "Da hat jemand aus einer Lagerhalle geschrien" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261126/20261126-1229_s063_montanablack88_p30.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261126/20261126-1229_s063_montanablack88_p30.txt) |
-|  | 59 | MontanaBlack | Monte: "Nimm doch den Schmuck jetzt bro!" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261126/20261126-1217_s059_montanablack88_p25.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261126/20261126-1217_s059_montanablack88_p25.txt) |
-|  | 58 | MontanaBlack | GTA 6 zerstört Monte #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261126/20261126-1214_s058_montanablack88_p26.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261126/20261126-1214_s058_montanablack88_p26.txt) |
