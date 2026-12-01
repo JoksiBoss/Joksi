@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 01 Dec 2026 18:42 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 01 Dec 2026 18:46 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -14,6 +14,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 65 | ohnePixel | #GTA6 Pixel’s frantic body stash on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1800_s065_ohnepixel_p15.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1800_s065_ohnepixel_p15.txt) |
 |  | 63 | Nick Eh 30 | #GTA6 Launch Day: Nick discovers watches and wardrobe | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-1831_s063_nickeh30_p27.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-1831_s063_nickeh30_p27.txt) |
 |  | 61 | ohnePixel | Pixel's launch day dilemma #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1833_s061_ohnepixel_p20.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1833_s061_ohnepixel_p20.txt) |
+|  | 53 | Nick Eh 30 | #GTA6 Watch Hunt Gone Wrong | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-1838_s053_nickeh30_p28.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-1838_s053_nickeh30_p28.txt) |
 |  | 52 | ohnePixel | #GTA6 Launch Day Chaos: Pixel's Bag Check | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1806_s052_ohnepixel_p16.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1806_s052_ohnepixel_p16.txt) |
 |  | 50 | ohnePixel | Pixel: "That's who just fucking dead bro" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1830_s050_ohnepixel_p18.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1830_s050_ohnepixel_p18.txt) |
 
