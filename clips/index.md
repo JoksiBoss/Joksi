@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 01 Dec 2026 04:41 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 01 Dec 2026 11:21 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 01/12/2026 11:00–12:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 74 | MontanaBlack | Monte zeigt sein sexy Auto im #GTA6 Launchday | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1114_s074_montanablack88_p01.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1114_s074_montanablack88_p01.txt) |
 
 ### 01/12/2026 04:00–05:00 CET
 
@@ -1187,20 +1193,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 62 | ohnePixel | Pixel's Reaction Is Everything #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261125/20261125-2057_s062_ohnepixel_p65.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261125/20261125-2057_s062_ohnepixel_p65.txt) |
 |  | 61 | ohnePixel | Pixel: "Bro my heart rate is racing" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261125/20261125-2050_s061_ohnepixel_p64.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261125/20261125-2050_s061_ohnepixel_p64.txt) |
 |  | 57 | ohnePixel | Pixel: "Stealth on this one maybe?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261125/20261125-2053_s057_ohnepixel_p66.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261125/20261125-2053_s057_ohnepixel_p66.txt) |
-
-### 25/11/2026 19:00–20:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 73 | ohnePixel | Pixel: "I'll take him oh shit fool" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261125/20261125-1912_s073_ohnepixel_p45.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261125/20261125-1912_s073_ohnepixel_p45.txt) |
-| 🔥 **POST THESE** | 69 | ohnePixel | Pixel: "Are those rare?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261125/20261125-1942_s069_ohnepixel_p51.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261125/20261125-1942_s069_ohnepixel_p51.txt) |
-| 🔥 **POST THESE** | 68 | ohnePixel | Pixel: "What the fuck are you doing?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261125/20261125-1917_s068_ohnepixel_p46.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261125/20261125-1917_s068_ohnepixel_p46.txt) |
-|  | 65 | ohnePixel | Pixel: "I think we got both" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261125/20261125-1951_s065_ohnepixel_p53.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261125/20261125-1951_s065_ohnepixel_p53.txt) |
-|  | 65 | ohnePixel | Pixel: "Very big where you going?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261125/20261125-1937_s065_ohnepixel_p49.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261125/20261125-1937_s065_ohnepixel_p49.txt) |
-|  | 64 | ohnePixel | Pixel: "You know what's away bro?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261125/20261125-1929_s064_ohnepixel_p47.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261125/20261125-1929_s064_ohnepixel_p47.txt) |
-|  | 58 | ohnePixel | Pixel: "Nice car no cosmetic damage what?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261125/20261125-1950_s058_ohnepixel_p52.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261125/20261125-1950_s058_ohnepixel_p52.txt) |
-|  | 57 | ohnePixel | Pixel Reacts To This GTA 6 Moment #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261125/20261125-1955_s057_ohnepixel_p54.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261125/20261125-1955_s057_ohnepixel_p54.txt) |
-|  | 57 | ohnePixel | Pixel Was Not Ready #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261125/20261125-1939_s057_ohnepixel_p50.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261125/20261125-1939_s057_ohnepixel_p50.txt) |
-|  | 56 | ohnePixel | Pixel: "A musica boy" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261125/20261125-1924_s056_ohnepixel_p48.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261125/20261125-1924_s056_ohnepixel_p48.txt) |
-|  | 56 | ohnePixel | Pixel: "Oh it's daytime now" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261125/20261125-1902_s056_ohnepixel_p43.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261125/20261125-1902_s056_ohnepixel_p43.txt) |
-|  | 46 | ohnePixel | Pixel: "No why are we taking my shit?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261125/20261125-1905_s046_ohnepixel_p44.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261125/20261125-1905_s046_ohnepixel_p44.txt) |
