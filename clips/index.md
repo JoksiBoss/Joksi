@@ -12,6 +12,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 82 | MontanaBlack | #GTA6: Monte deaktiviert die Musik und sorgt für Probleme | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1304_s082_montanablack88_p21.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1304_s082_montanablack88_p21.txt) |
 | 🔥 **POST THESE** | 74 | MontanaBlack | #GTA6 Monte's fastes Todesmoment beim Ritual | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1318_s074_montanablack88_p23.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1318_s074_montanablack88_p23.txt) |
 | 🔥 **POST THESE** | 73 | MontanaBlack | #GTA6: Monte findet das erste Easter Egg im Fahrzeugtest | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1303_s073_montanablack88_p22.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1303_s073_montanablack88_p22.txt) |
+|  | 65 | MontanaBlack | Monte nascht Pilze im neuen #GTA6 Fahrzeug | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1316_s065_montanablack88_p24.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1316_s065_montanablack88_p24.txt) |
 
 ### 01/12/2026 12:00–13:00 CET
 
