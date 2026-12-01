@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 01 Dec 2026 19:56 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 01 Dec 2026 20:02 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -15,6 +15,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 69 | Nick Eh 30 | #GTA6 Bridge Traffic Jam Experiment | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-1924_s069_nickeh30_p34.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-1924_s069_nickeh30_p34.txt) |
 |  | 68 | ohnePixel | Pixel’s wild hotel moment #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1939_s068_ohnepixel_p27.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1939_s068_ohnepixel_p27.txt) |
 |  | 66 | ohnePixel | #GTA6 Launch Chaos: Pixel reacts to an impossible moment | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1936_s066_ohnepixel_p28.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1936_s066_ohnepixel_p28.txt) |
+|  | 63 | ohnePixel | #GTA6 Bank Heist Tension – Pixel's Decision | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1955_s063_ohnepixel_p30.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1955_s063_ohnepixel_p30.txt) |
 |  | 61 | Nick Eh 30 | #GTA6 Nick's chaotic tank hunt | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-1934_s061_nickeh30_p35.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-1934_s061_nickeh30_p35.txt) |
 |  | 61 | ohnePixel | Pixel's wild back‑room escape #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1928_s061_ohnepixel_p26.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1928_s061_ohnepixel_p26.txt) |
 |  | 61 | ohnePixel | Pixel battles the second lab chaos #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1925_s061_ohnepixel_p25.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1925_s061_ohnepixel_p25.txt) |
