@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 01 Dec 2026 13:50 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 01 Dec 2026 13:51 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -15,6 +15,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 74 | MontanaBlack | Monte entdeckt ein neues Tattoo im #GTA6 Fahrzeug | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1330_s074_montanablack88_p27.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1330_s074_montanablack88_p27.txt) |
 |  | 74 | MontanaBlack | #GTA6 Monte's fastes Todesmoment beim Ritual | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1318_s074_montanablack88_p23.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1318_s074_montanablack88_p23.txt) |
 |  | 73 | MontanaBlack | #GTA6: Monte findet das erste Easter Egg im Fahrzeugtest | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1303_s073_montanablack88_p22.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1303_s073_montanablack88_p22.txt) |
+|  | 71 | MontanaBlack | Monte kämpft mit seinem Test‑Car #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1349_s071_montanablack88_p30.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1349_s071_montanablack88_p30.txt) |
 |  | 66 | MontanaBlack | Monte entdeckt ein Geheimnis off‑stream #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1339_s066_montanablack88_p28.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1339_s066_montanablack88_p28.txt) |
 |  | 65 | MontanaBlack | Monte nascht Pilze im neuen #GTA6 Fahrzeug | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1316_s065_montanablack88_p24.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1316_s065_montanablack88_p24.txt) |
 |  | 62 | MontanaBlack | Monte überlebt Crash im Fahrzeug #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1329_s062_montanablack88_p26.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1329_s062_montanablack88_p26.txt) |
