@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 01 Dec 2026 04:38 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 01 Dec 2026 04:41 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -13,6 +13,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 65 | Nick Eh 30 | #GTA6 Bike Madness Inside a Strip Club? | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0403_s065_nickeh30_p22.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0403_s065_nickeh30_p22.txt) |
 | 🔥 **POST THESE** | 60 | Nick Eh 30 | #GTA6 Launch Day: Nick speeds to the beach | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0420_s060_nickeh30_p24.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0420_s060_nickeh30_p24.txt) |
 |  | 53 | Nick Eh 30 | #GTA6 Nick hunts the Bugatti on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0410_s053_nickeh30_p23.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0410_s053_nickeh30_p23.txt) |
+|  | 43 | Nick Eh 30 | GTA 6 Broke Nick #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0440_s043_nickeh30_p26.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0440_s043_nickeh30_p26.txt) |
 
 ### 01/12/2026 03:00–04:00 CET
 
