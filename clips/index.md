@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 01 Dec 2026 21:36 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 01 Dec 2026 21:44 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -15,6 +15,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 66 | Nick Eh 30 | #GTA6 Nick's smooth stunt leads to bike getaway | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2113_s066_nickeh30_p46.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2113_s066_nickeh30_p46.txt) |
 |  | 63 | Nick Eh 30 | #GTA6 Nick attempts a daring pool dive while evading a helicopter | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2127_s063_nickeh30_p48.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2127_s063_nickeh30_p48.txt) |
 |  | 61 | Nick Eh 30 | #GTA6: Nick's risky pool dive attempt | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2128_s061_nickeh30_p49.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2128_s061_nickeh30_p49.txt) |
+|  | 58 | ohnePixel | Pixel grabs unknown loot in #GTA6 launch chaos | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-2142_s058_ohnepixel_p43.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-2142_s058_ohnepixel_p43.txt) |
 |  | 57 | Nick Eh 30 | #GTA6 Nick lands the perfect bike swap on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2116_s057_nickeh30_p47.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2116_s057_nickeh30_p47.txt) |
 |  | 57 | Nick Eh 30 | Nick's nonstop GTA6 launch marathon #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2104_s057_nickeh30_p45.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2104_s057_nickeh30_p45.txt) |
 |  | 44 | ohnePixel | Pixel's Smoke Rush #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-2122_s044_ohnepixel_p41.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-2122_s044_ohnepixel_p41.txt) |
