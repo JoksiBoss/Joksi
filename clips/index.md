@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 01 Dec 2026 23:36 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 01 Dec 2026 23:46 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -12,6 +12,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 80 | Nick Eh 30 | Nick flips the script with cheat codes #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2323_s080_nickeh30_p60.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2323_s080_nickeh30_p60.txt) |
 | 🔥 **POST THESE** | 68 | Nick Eh 30 | #GTA6 Escape attempt with a dump truck! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2324_s068_nickeh30_p61.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2324_s068_nickeh30_p61.txt) |
 | 🔥 **POST THESE** | 63 | Nick Eh 30 | #GTA6 Nick tests cheat on cops | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2326_s063_nickeh30_p62.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2326_s063_nickeh30_p62.txt) |
+|  | 62 | Nick Eh 30 | #GTA6 Launch Day: Nick's Roadblock Mayhem | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2340_s062_nickeh30_p63.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2340_s062_nickeh30_p63.txt) |
 |  | 62 | Nick Eh 30 | #GTA6 Nick's sneaky baseball takedown on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2307_s062_nickeh30_p59.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2307_s062_nickeh30_p59.txt) |
 
 ### 01/12/2026 22:00–23:00 CET
