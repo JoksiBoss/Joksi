@@ -12,6 +12,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 85 | MontanaBlack | Monte findet etwas Glänzendes im #GTA6 Testlauf | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1205_s085_montanablack88_p11.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1205_s085_montanablack88_p11.txt) |
 | 🔥 **POST THESE** | 78 | MontanaBlack | Monte kämpft mit einem Baum #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1209_s078_montanablack88_p12.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1209_s078_montanablack88_p12.txt) |
 | 🔥 **POST THESE** | 67 | MontanaBlack | Monte kämpft mit einem Baum #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1210_s067_montanablack88_p13.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1210_s067_montanablack88_p13.txt) |
+|  | 60 | MontanaBlack | Monte kämpft gegen den Baum #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1213_s060_montanablack88_p14.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1213_s060_montanablack88_p14.txt) |
 
 ### 01/12/2026 11:00–12:00 CET
 
