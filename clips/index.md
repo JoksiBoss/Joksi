@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 01 Dec 2026 17:52 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 01 Dec 2026 18:02 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -10,8 +10,9 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 79 | ohnePixel | Pixel's wild launch day #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1721_s079_ohnepixel_p11.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1721_s079_ohnepixel_p11.txt) |
+| 🔥 **POST THESE** | 67 | ohnePixel | #GTA6 Launch Chaos: Pixel grabs everyone's attention | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1752_s067_ohnepixel_p14.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1752_s067_ohnepixel_p14.txt) |
 | 🔥 **POST THESE** | 61 | ohnePixel | #GTA6 Launch Day Chaos: Pixel's Wild Drift | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1733_s061_ohnepixel_p12.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1733_s061_ohnepixel_p12.txt) |
-| 🔥 **POST THESE** | 60 | ohnePixel | #GTA6 Launch Chaos: Pixel’s Epic Rage Moment | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1701_s060_ohnepixel_p08.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1701_s060_ohnepixel_p08.txt) |
+|  | 60 | ohnePixel | #GTA6 Launch Chaos: Pixel’s Epic Rage Moment | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1701_s060_ohnepixel_p08.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1701_s060_ohnepixel_p08.txt) |
 |  | 59 | ohnePixel | Pixel confronts rivals on launch day #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1717_s059_ohnepixel_p10.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1717_s059_ohnepixel_p10.txt) |
 |  | 54 | ohnePixel | Pixel's multiplayer hype #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1708_s054_ohnepixel_p09.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1708_s054_ohnepixel_p09.txt) |
 |  | 53 | ohnePixel | Pixel: "Quick as you can't this fucking good" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1745_s053_ohnepixel_p13.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1745_s053_ohnepixel_p13.txt) |
