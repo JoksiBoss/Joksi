@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 01 Dec 2026 20:22 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 01 Dec 2026 20:26 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -9,8 +9,9 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
+| 🔥 **POST THESE** | 79 | Nick Eh 30 | #GTA6 Nick’s turret trial with Lucy | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2020_s079_nickeh30_p40.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2020_s079_nickeh30_p40.txt) |
 | 🔥 **POST THESE** | 62 | ohnePixel | #GTA6 Launch Chaos: Pixel's High-Speed Escape | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-2021_s062_ohnepixel_p32.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-2021_s062_ohnepixel_p32.txt) |
-| 🔥 **POST THESE** | 56 | Nick Eh 30 | #GTA6 Launch Day Mayhem: Nick's Tank Hunt | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2005_s056_nickeh30_p38.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2005_s056_nickeh30_p38.txt) |
+|  | 56 | Nick Eh 30 | #GTA6 Launch Day Mayhem: Nick's Tank Hunt | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2005_s056_nickeh30_p38.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2005_s056_nickeh30_p38.txt) |
 |  | 53 | Nick Eh 30 | #GTA6 Nick's zombie dilemma on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2015_s053_nickeh30_p39.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2015_s053_nickeh30_p39.txt) |
 |  | 48 | ohnePixel | #GTA6 Launch Chaos: Pixel's Shocking Discovery | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-2010_s048_ohnepixel_p31.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-2010_s048_ohnepixel_p31.txt) |
 
