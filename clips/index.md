@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 01 Dec 2026 19:32 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 01 Dec 2026 19:36 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -12,6 +12,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 84 | Nick Eh 30 | #GTA6 Helicopter vs. Vice City’s tallest tower! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-1914_s084_nickeh30_p32.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-1914_s084_nickeh30_p32.txt) |
 | 🔥 **POST THESE** | 70 | Nick Eh 30 | #GTA6 Tank Mayhem on Launch Day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-1920_s070_nickeh30_p33.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-1920_s070_nickeh30_p33.txt) |
 | 🔥 **POST THESE** | 69 | Nick Eh 30 | #GTA6 Bridge Traffic Jam Experiment | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-1924_s069_nickeh30_p34.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-1924_s069_nickeh30_p34.txt) |
+|  | 61 | Nick Eh 30 | #GTA6 Nick's chaotic tank hunt | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-1934_s061_nickeh30_p35.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-1934_s061_nickeh30_p35.txt) |
 |  | 61 | ohnePixel | Pixel's wild back‑room escape #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1928_s061_ohnepixel_p26.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1928_s061_ohnepixel_p26.txt) |
 |  | 61 | ohnePixel | Pixel battles the second lab chaos #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1925_s061_ohnepixel_p25.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1925_s061_ohnepixel_p25.txt) |
 |  | 55 | ohnePixel | #GTA6 Pixel unlocks a vault on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1910_s055_ohnepixel_p23.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1910_s055_ohnepixel_p23.txt) |
