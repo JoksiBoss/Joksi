@@ -10,6 +10,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 79 | MontanaBlack | Monte verliert die Orientierung im #GTA6 Test – Chaos im Fahrzeug | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1506_s079_montanablack88_p44.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1506_s079_montanablack88_p44.txt) |
+| 🔥 **POST THESE** | 73 | MontanaBlack | Monte entdeckt etwas Seltsames im #GTA6 Testauto | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1509_s073_montanablack88_p45.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1509_s073_montanablack88_p45.txt) |
 
 ### 01/12/2026 14:00–15:00 CET
 
