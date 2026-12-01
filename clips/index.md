@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 02 Dec 2026 00:17 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 02 Dec 2026 00:27 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -10,7 +10,8 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 61 | Nick Eh 30 | #GTA6 Mountain Dump Run Tension | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261202-0006_s061_nickeh30_p65.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261202-0006_s061_nickeh30_p65.txt) |
-| 🔥 **POST THESE** | 56 | Nick Eh 30 | #GTA6 Dump Truck Chaos on the Summit | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261202-0008_s056_nickeh30_p66.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261202-0008_s056_nickeh30_p66.txt) |
+| 🔥 **POST THESE** | 59 | Nick Eh 30 | #GTA6 Mountain Dump Truck Descent | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261202-0022_s059_nickeh30_p67.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261202-0022_s059_nickeh30_p67.txt) |
+|  | 56 | Nick Eh 30 | #GTA6 Dump Truck Chaos on the Summit | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261202-0008_s056_nickeh30_p66.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261202-0008_s056_nickeh30_p66.txt) |
 
 ### 01/12/2026 23:00–00:00 CET
 
