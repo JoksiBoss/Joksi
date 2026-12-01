@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 01 Dec 2026 19:46 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 01 Dec 2026 19:52 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -10,8 +10,9 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 84 | Nick Eh 30 | #GTA6 Helicopter vs. Vice City’s tallest tower! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-1914_s084_nickeh30_p32.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-1914_s084_nickeh30_p32.txt) |
+| 🔥 **POST THESE** | 71 | ohnePixel | Pixel finds secret stash #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1946_s071_ohnepixel_p29.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1946_s071_ohnepixel_p29.txt) |
 | 🔥 **POST THESE** | 70 | Nick Eh 30 | #GTA6 Tank Mayhem on Launch Day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-1920_s070_nickeh30_p33.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-1920_s070_nickeh30_p33.txt) |
-| 🔥 **POST THESE** | 69 | Nick Eh 30 | #GTA6 Bridge Traffic Jam Experiment | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-1924_s069_nickeh30_p34.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-1924_s069_nickeh30_p34.txt) |
+|  | 69 | Nick Eh 30 | #GTA6 Bridge Traffic Jam Experiment | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-1924_s069_nickeh30_p34.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-1924_s069_nickeh30_p34.txt) |
 |  | 68 | ohnePixel | Pixel’s wild hotel moment #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1939_s068_ohnepixel_p27.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1939_s068_ohnepixel_p27.txt) |
 |  | 66 | ohnePixel | #GTA6 Launch Chaos: Pixel reacts to an impossible moment | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1936_s066_ohnepixel_p28.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1936_s066_ohnepixel_p28.txt) |
 |  | 61 | Nick Eh 30 | #GTA6 Nick's chaotic tank hunt | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-1934_s061_nickeh30_p35.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-1934_s061_nickeh30_p35.txt) |
