@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 01 Dec 2026 20:36 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 01 Dec 2026 20:42 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -12,6 +12,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 79 | Nick Eh 30 | #GTA6 Nick’s turret trial with Lucy | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2020_s079_nickeh30_p40.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2020_s079_nickeh30_p40.txt) |
 | 🔥 **POST THESE** | 78 | ohnePixel | #GTA6 Launch Chaos: Pixel's Next Decision | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-2030_s078_ohnepixel_p33.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-2030_s078_ohnepixel_p33.txt) |
 | 🔥 **POST THESE** | 69 | ohnePixel | #GTA6 Pixel faces a brutal police raid | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-2027_s069_ohnepixel_p34.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-2027_s069_ohnepixel_p34.txt) |
+|  | 68 | ohnePixel | #GTA6 Pixel’s rooftop dilemma | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-2039_s068_ohnepixel_p35.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-2039_s068_ohnepixel_p35.txt) |
 |  | 62 | ohnePixel | #GTA6 Launch Chaos: Pixel's High-Speed Escape | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-2021_s062_ohnepixel_p32.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-2021_s062_ohnepixel_p32.txt) |
 |  | 60 | Nick Eh 30 | #GTA6 Chaos: Invalid Pickup Spot Mystery | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2018_s060_nickeh30_p41.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2018_s060_nickeh30_p41.txt) |
 |  | 56 | Nick Eh 30 | #GTA6 Launch Day Mayhem: Nick's Tank Hunt | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2005_s056_nickeh30_p38.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-2005_s056_nickeh30_p38.txt) |
