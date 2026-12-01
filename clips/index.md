@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 01 Dec 2026 18:02 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 01 Dec 2026 18:12 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -10,6 +10,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 65 | ohnePixel | #GTA6 Pixel’s frantic body stash on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1800_s065_ohnepixel_p15.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1800_s065_ohnepixel_p15.txt) |
+| 🔥 **POST THESE** | 52 | ohnePixel | #GTA6 Launch Day Chaos: Pixel's Bag Check | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1806_s052_ohnepixel_p16.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1806_s052_ohnepixel_p16.txt) |
 
 ### 01/12/2026 17:00–18:00 CET
 
