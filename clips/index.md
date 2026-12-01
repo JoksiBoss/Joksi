@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 01 Dec 2026 18:52 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 01 Dec 2026 18:56 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -12,6 +12,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 87 | ohnePixel | Pixel's wild reaction on launch day #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1840_s087_ohnepixel_p19.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1840_s087_ohnepixel_p19.txt) |
 | 🔥 **POST THESE** | 70 | ohnePixel | #GTA6 Launch Chaos: Pixel's Hand‑to‑Hand Takedown | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1819_s070_ohnepixel_p17.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1819_s070_ohnepixel_p17.txt) |
 | 🔥 **POST THESE** | 65 | ohnePixel | #GTA6 Pixel’s frantic body stash on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1800_s065_ohnepixel_p15.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1800_s065_ohnepixel_p15.txt) |
+|  | 64 | Nick Eh 30 | #GTA6 Monster Truck Blaze on Launch Day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-1850_s064_nickeh30_p29.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-1850_s064_nickeh30_p29.txt) |
 |  | 63 | Nick Eh 30 | #GTA6 Launch Day: Nick discovers watches and wardrobe | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-1831_s063_nickeh30_p27.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-1831_s063_nickeh30_p27.txt) |
 |  | 61 | ohnePixel | Pixel's launch day dilemma #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1833_s061_ohnepixel_p20.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1833_s061_ohnepixel_p20.txt) |
 |  | 53 | ohnePixel | Pixel: "I have a go not happening again Lucia" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1843_s053_ohnepixel_p21.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261201/20261201-1843_s053_ohnepixel_p21.txt) |
