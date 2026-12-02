@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 02 Dec 2026 21:42 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 02 Dec 2026 21:44 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -13,6 +13,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 57 | ohnePixel | Pixel’s big reveal in GTA 6 #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-2137_s057_ohnepixel_p39.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-2137_s057_ohnepixel_p39.txt) |
 |  | 49 | ohnePixel | Pixel debates GTA 5 vs GTA 6 – #GTA6 Live Talk | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-2131_s049_ohnepixel_p38.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-2131_s049_ohnepixel_p38.txt) |
 |  | 44 | ohnePixel | #GTA6 Pixel's chaotic chase moment | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-2101_s044_ohnepixel_p36.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-2101_s044_ohnepixel_p36.txt) |
+|  | 38 | ohnePixel | Pixel: "Let's hop in 911 exclusive 911 exclusive" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-2143_s038_ohnepixel_p40.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-2143_s038_ohnepixel_p40.txt) |
 
 ### 02/12/2026 20:00–21:00 CET
 
