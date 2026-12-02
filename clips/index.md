@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 02 Dec 2026 20:42 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 02 Dec 2026 20:52 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -9,9 +9,10 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
+| 🔥 **POST THESE** | 74 | ohnePixel | Pixel’s high‑stakes choice #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-2047_s074_ohnepixel_p34.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-2047_s074_ohnepixel_p34.txt) |
 | 🔥 **POST THESE** | 66 | ohnePixel | Pixel's Wild Rescue Attempt #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-2012_s066_ohnepixel_p30.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-2012_s066_ohnepixel_p30.txt) |
 | 🔥 **POST THESE** | 61 | ohnePixel | Pixel pulls off a clutch moment #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-2038_s061_ohnepixel_p33.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-2038_s061_ohnepixel_p33.txt) |
-| 🔥 **POST THESE** | 60 | ohnePixel | #GTA6 Wild Escape at the Station! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-2021_s060_ohnepixel_p31.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-2021_s060_ohnepixel_p31.txt) |
+|  | 60 | ohnePixel | #GTA6 Wild Escape at the Station! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-2021_s060_ohnepixel_p31.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-2021_s060_ohnepixel_p31.txt) |
 |  | 54 | ohnePixel | Pixel’s risky escort mission #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-2006_s054_ohnepixel_p29.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-2006_s054_ohnepixel_p29.txt) |
 |  | 51 | ohnePixel | Pixel: "You got this chasing" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-2030_s051_ohnepixel_p32.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-2030_s051_ohnepixel_p32.txt) |
 
