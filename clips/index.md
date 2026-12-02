@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 02 Dec 2026 13:57 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 02 Dec 2026 14:07 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 02/12/2026 14:00–15:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 87 | MontanaBlack | Monte jagt den NPC im C4‑Bereich #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1400_s087_montanablack88_p29.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1400_s087_montanablack88_p29.txt) |
 
 ### 02/12/2026 13:00–14:00 CET
 
@@ -1136,20 +1142,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 66 | MontanaBlack | Monte kann es nicht glauben in GTA 6 #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1410_s066_montanablack88_p52.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1410_s066_montanablack88_p52.txt) |
 |  | 65 | MontanaBlack | Monte: "Wir wollen einfach nur schwarz!" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1421_s065_montanablack88_p53.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1421_s065_montanablack88_p53.txt) |
 |  | 64 | MontanaBlack | GTA 6 zerstört Monte #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1418_s064_montanablack88_p54.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1418_s064_montanablack88_p54.txt) |
-
-### 27/11/2026 13:00–14:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 76 | MontanaBlack | Monte: "Ja sie hat gesagt okay" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1351_s076_montanablack88_p47.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1351_s076_montanablack88_p47.txt) |
-| 🔥 **POST THESE** | 75 | MontanaBlack | Monte: "Ich schnaufe zu meiner Holy Shit" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1306_s075_montanablack88_p37.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1306_s075_montanablack88_p37.txt) |
-| 🔥 **POST THESE** | 70 | MontanaBlack | GTA 6 zerstört Monte #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1304_s070_montanablack88_p38.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1304_s070_montanablack88_p38.txt) |
-|  | 65 | MontanaBlack | Monte: "Er ist runtergefallen" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1341_s065_montanablack88_p45.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1341_s065_montanablack88_p45.txt) |
-|  | 65 | MontanaBlack | Monte: "Danke dir für die 5 gebten Subs" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1327_s065_montanablack88_p42.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1327_s065_montanablack88_p42.txt) |
-|  | 65 | MontanaBlack | Monte: "Das ist hier der Speicher" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1321_s065_montanablack88_p41.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1321_s065_montanablack88_p41.txt) |
-|  | 58 | MontanaBlack | Monte: "Das muss irgendwo hier sein bro" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1357_s058_montanablack88_p48.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1357_s058_montanablack88_p48.txt) |
-|  | 58 | MontanaBlack | Monte war nicht bereit in GTA 6 #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1336_s058_montanablack88_p43.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1336_s058_montanablack88_p43.txt) |
-|  | 57 | MontanaBlack | Monte kann nicht fahren in GTA 6 #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1346_s057_montanablack88_p46.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1346_s057_montanablack88_p46.txt) |
-|  | 56 | MontanaBlack | Monte: "Aha da ist es ja" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1317_s056_montanablack88_p39.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1317_s056_montanablack88_p39.txt) |
-|  | 56 | MontanaBlack | Monte: "Alter ist alles so dunkel Mann" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1313_s056_montanablack88_p40.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1313_s056_montanablack88_p40.txt) |
-|  | 47 | MontanaBlack | Monte: "Gehen wir die Uhrzeit" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1335_s047_montanablack88_p44.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1335_s047_montanablack88_p44.txt) |
