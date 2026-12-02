@@ -10,7 +10,8 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 86 | Nick Eh 30 | #GTA6: Nick uncovers a hidden detail during the dump truck chaos | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261202-0116_s086_nickeh30_p72.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261202-0116_s086_nickeh30_p72.txt) |
-| 🔥 **POST THESE** | 54 | Nick Eh 30 | #GTA6 Mountain Dump Run Gets Crazy | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261202-0105_s054_nickeh30_p71.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261202-0105_s054_nickeh30_p71.txt) |
+| 🔥 **POST THESE** | 78 | Nick Eh 30 | #GTA6 Dump Truck Chaos: Nick's Silent Body Hide | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261202-0115_s078_nickeh30_p73.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261202-0115_s078_nickeh30_p73.txt) |
+|  | 54 | Nick Eh 30 | #GTA6 Mountain Dump Run Gets Crazy | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261202-0105_s054_nickeh30_p71.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261202-0105_s054_nickeh30_p71.txt) |
 
 ### 02/12/2026 00:00–01:00 CET
 
