@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 02 Dec 2026 00:57 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 02 Dec 2026 01:07 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 02/12/2026 01:00–02:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 54 | Nick Eh 30 | #GTA6 Mountain Dump Run Gets Crazy | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261202-0105_s054_nickeh30_p71.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261202-0105_s054_nickeh30_p71.txt) |
 
 ### 02/12/2026 00:00–01:00 CET
 
@@ -1168,21 +1174,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 52 | ohnePixel | Pixel: "Let's get him in the makeup" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2112_s052_ohnepixel_p68.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2112_s052_ohnepixel_p68.txt) |
 |  | 48 | ohnePixel | Pixel: "Some book jacket looking shit" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2121_s048_ohnepixel_p70.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2121_s048_ohnepixel_p70.txt) |
 |  | 47 | ohnePixel | Pixel's Craziest Crash Yet #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2101_s047_ohnepixel_p66.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2101_s047_ohnepixel_p66.txt) |
-
-### 26/11/2026 20:00–21:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 72 | ohnePixel | Pixel: "I know he's okay" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2042_s072_ohnepixel_p61.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2042_s072_ohnepixel_p61.txt) |
-| 🔥 **POST THESE** | 64 | ohnePixel | Pixel: "I can fuck them up" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2037_s064_ohnepixel_p58.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2037_s064_ohnepixel_p58.txt) |
-| 🔥 **POST THESE** | 62 | ohnePixel | Pixel: "Oh this shit is y'all" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2054_s062_ohnepixel_p63.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2054_s062_ohnepixel_p63.txt) |
-|  | 62 | ohnePixel | Pixel: "No no no!" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2009_s062_ohnepixel_p54.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2009_s062_ohnepixel_p54.txt) |
-|  | 61 | ohnePixel | Pixel: "Watch this I'm a big on support" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2024_s061_ohnepixel_p56.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2024_s061_ohnepixel_p56.txt) |
-|  | 58 | ohnePixel | Pixel: "Get your girl back to the chill" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2036_s058_ohnepixel_p59.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2036_s058_ohnepixel_p59.txt) |
-|  | 58 | ohnePixel | Pixel: "She sounds like a good friend" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2028_s058_ohnepixel_p57.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2028_s058_ohnepixel_p57.txt) |
-|  | 56 | ohnePixel | Pixel: "No fuck the money a fuck you rap!" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2052_s056_ohnepixel_p64.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2052_s056_ohnepixel_p64.txt) |
-|  | 56 | ohnePixel | Pixel's Craziest Crash Yet #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2003_s056_ohnepixel_p52.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2003_s056_ohnepixel_p52.txt) |
-|  | 54 | ohnePixel | Pixel: "Fuck you dumbass!" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2014_s054_ohnepixel_p55.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2014_s054_ohnepixel_p55.txt) |
-|  | 53 | ohnePixel | Pixel: "Chad what's his addy?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2049_s053_ohnepixel_p62.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2049_s053_ohnepixel_p62.txt) |
-|  | 51 | ohnePixel | Pixel: "I didn't think they were in secular" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2039_s051_ohnepixel_p60.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2039_s051_ohnepixel_p60.txt) |
-|  | 45 | ohnePixel | Pixel: "I'm taking this one" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2004_s045_ohnepixel_p53.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2004_s045_ohnepixel_p53.txt) |
