@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 02 Dec 2026 02:02 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 02 Dec 2026 10:14 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 02/12/2026 10:00–11:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 77 | MontanaBlack | #GTA6: Monte findet Schatz – nur 20k Cash! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1010_s077_montanablack88_p01.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1010_s077_montanablack88_p01.txt) |
 
 ### 02/12/2026 02:00–03:00 CET
 
@@ -1156,17 +1162,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 60 | MontanaBlack | Monte nimmt die Abkürzung in GTA 6 #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1057_s060_montanablack88_p12.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1057_s060_montanablack88_p12.txt) |
 |  | 58 | MontanaBlack | Monte war nicht bereit in GTA 6 #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1000_s058_montanablack88_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1000_s058_montanablack88_p02.txt) |
 |  | 46 | MontanaBlack | Monte: "Sie einmal die Augen bitte schließen" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1018_s046_montanablack88_p04.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1018_s046_montanablack88_p04.txt) |
-
-### 26/11/2026 22:00–23:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 82 | ohnePixel | Pixel: "These guys have a lit masks" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2208_s082_ohnepixel_p77.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2208_s082_ohnepixel_p77.txt) |
-| 🔥 **POST THESE** | 74 | ohnePixel | Pixel: "Where are you going?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2228_s074_ohnepixel_p81.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2228_s074_ohnepixel_p81.txt) |
-| 🔥 **POST THESE** | 71 | ohnePixel | Pixel Lost It In GTA 6 #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2215_s071_ohnepixel_p79.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2215_s071_ohnepixel_p79.txt) |
-|  | 62 | ohnePixel | Pixel: "Oh my god" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2221_s062_ohnepixel_p82.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2221_s062_ohnepixel_p82.txt) |
-|  | 62 | ohnePixel | Pixel: "Can you not need me?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2216_s062_ohnepixel_p80.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2216_s062_ohnepixel_p80.txt) |
-|  | 60 | ohnePixel | Pixel: "Yes all right" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2233_s060_ohnepixel_p83.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2233_s060_ohnepixel_p83.txt) |
-|  | 57 | ohnePixel | Pixel: "Then the heels are too much though no?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2210_s057_ohnepixel_p78.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2210_s057_ohnepixel_p78.txt) |
-|  | 50 | ohnePixel | Pixel: "This is Florida" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2231_s050_ohnepixel_p84.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2231_s050_ohnepixel_p84.txt) |
-|  | 31 | ohnePixel | Pixel: "I got places to be man bro" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2241_s031_ohnepixel_p85.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261126/20261126-2241_s031_ohnepixel_p85.txt) |
