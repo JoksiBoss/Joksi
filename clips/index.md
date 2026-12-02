@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 02 Dec 2026 18:02 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 02 Dec 2026 18:12 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 02/12/2026 18:00–19:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 70 | ohnePixel | #GTA6 Unexpected swimwear showdown | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-1804_s070_ohnepixel_p13.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-1804_s070_ohnepixel_p13.txt) |
 
 ### 02/12/2026 17:00–18:00 CET
 
@@ -1117,34 +1123,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 50 | Nick Eh 30 | Nick: "Yeah too many bullets" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2225_s050_nickeh30_p17.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2225_s050_nickeh30_p17.txt) |
 |  | 47 | Nick Eh 30 | Nick: "Body armor wow through the door" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2224_s047_nickeh30_p18.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2224_s047_nickeh30_p18.txt) |
 |  | 46 | Nick Eh 30 | Nick: "Look at all these bodies bro" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2246_s046_nickeh30_p20.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2246_s046_nickeh30_p20.txt) |
-
-### 27/11/2026 21:00–22:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 88 | Kai Cenat | Kai: "I'm checking out money right now speed" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261127/20261127-2107_s088_kaicenat_p12.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261127/20261127-2107_s088_kaicenat_p12.txt) |
-| 🔥 **POST THESE** | 85 | Kai Cenat | Kai: "Fucking go I'm a fucking butt" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261127/20261127-2108_s085_kaicenat_p14.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261127/20261127-2108_s085_kaicenat_p14.txt) |
-| 🔥 **POST THESE** | 80 | Kai Cenat | Kai: "No there's money in the money up" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261127/20261127-2108_s080_kaicenat_p13.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261127/20261127-2108_s080_kaicenat_p13.txt) |
-|  | 80 | Kai Cenat | Kai: "Oh yeah hello seal" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261127/20261127-2105_s080_kaicenat_p10.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261127/20261127-2105_s080_kaicenat_p10.txt) |
-|  | 78 | Kai Cenat | Kai: "Did I go to a whole another one?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261127/20261127-2109_s078_kaicenat_p15.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261127/20261127-2109_s078_kaicenat_p15.txt) |
-|  | 77 | Kai Cenat | Kai: "It is a river like oh" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261127/20261127-2106_s077_kaicenat_p11.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261127/20261127-2106_s077_kaicenat_p11.txt) |
-|  | 75 | Kai Cenat | Kai: "Are you ready bro?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261127/20261127-2102_s075_kaicenat_p06.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261127/20261127-2102_s075_kaicenat_p06.txt) |
-|  | 74 | Nick Eh 30 | Nick: "Are you out?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2146_s074_nickeh30_p09.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2146_s074_nickeh30_p09.txt) |
-|  | 70 | Kai Cenat | Kai: "We need the overlay" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261127/20261127-2104_s070_kaicenat_p08.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261127/20261127-2104_s070_kaicenat_p08.txt) |
-|  | 69 | Kai Cenat | Kai: "Would you be" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261127/20261127-2104_s069_kaicenat_p09.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261127/20261127-2104_s069_kaicenat_p09.txt) |
-|  | 61 | Kai Cenat | Kai: "That's the fucking guy car bro" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261127/20261127-2103_s061_kaicenat_p07.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261127/20261127-2103_s061_kaicenat_p07.txt) |
-|  | 60 | Nick Eh 30 | Nick: "Yes we're doing the van" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2142_s060_nickeh30_p10.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2142_s060_nickeh30_p10.txt) |
-|  | 59 | Nick Eh 30 | Nick: "I mean how many photos we need?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2130_s059_nickeh30_p07.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2130_s059_nickeh30_p07.txt) |
-|  | 58 | Kai Cenat | Kai: "Oh I don't have cash" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261127/20261127-2102_s058_kaicenat_p05.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261127/20261127-2102_s058_kaicenat_p05.txt) |
-|  | 58 | Kai Cenat | Kai: "No I'm excited" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261127/20261127-2101_s058_kaicenat_p04.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261127/20261127-2101_s058_kaicenat_p04.txt) |
-|  | 58 | Kai Cenat | Kai: "Yo he's literally cheating" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261127/20261127-2100_s058_kaicenat_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261127/20261127-2100_s058_kaicenat_p02.txt) |
-|  | 57 | Nick Eh 30 | Nick: "How many chapters is it five or six?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2109_s057_nickeh30_p03.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2109_s057_nickeh30_p03.txt) |
-|  | 55 | Nick Eh 30 | Nick Was Not Ready For This Mission #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2146_s055_nickeh30_p11.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2146_s055_nickeh30_p11.txt) |
-|  | 55 | Kai Cenat | Kai: "Years ago we did what was needed" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261127/20261127-2101_s055_kaicenat_p03.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261127/20261127-2101_s055_kaicenat_p03.txt) |
-|  | 54 | Nick Eh 30 | Nick: "Wow that was insane" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2151_s054_nickeh30_p12.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2151_s054_nickeh30_p12.txt) |
-|  | 54 | Nick Eh 30 | Nick Lost It In GTA 6 #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2100_s054_nickeh30_p01.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2100_s054_nickeh30_p01.txt) |
-|  | 53 | Nick Eh 30 | Nick: "And you'll see" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2120_s053_nickeh30_p05.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2120_s053_nickeh30_p05.txt) |
-|  | 52 | Nick Eh 30 | Nick: "I don't think I can" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2117_s052_nickeh30_p06.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2117_s052_nickeh30_p06.txt) |
-|  | 52 | Nick Eh 30 | Nick: "Southwest Lennox County" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2116_s052_nickeh30_p04.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2116_s052_nickeh30_p04.txt) |
-|  | 52 | Nick Eh 30 | Nick: "I don't want to go in the hotel" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2104_s052_nickeh30_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2104_s052_nickeh30_p02.txt) |
-|  | 50 | Nick Eh 30 | Nick: "A little surprising when they get back" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2132_s050_nickeh30_p08.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2132_s050_nickeh30_p08.txt) |
