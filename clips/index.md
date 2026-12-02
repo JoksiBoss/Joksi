@@ -10,6 +10,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 52 | ohnePixel | #GTA6 Pixel's confused reaction to a weird year label | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-1601_s052_ohnepixel_p06.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-1601_s052_ohnepixel_p06.txt) |
+| 🔥 **POST THESE** | 34 | ohnePixel | Pixel's radio surprise #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-1602_s034_ohnepixel_p07.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-1602_s034_ohnepixel_p07.txt) |
 
 ### 02/12/2026 15:00–16:00 CET
 
