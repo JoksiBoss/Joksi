@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 02 Dec 2026 10:23 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 02 Dec 2026 10:24 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -10,8 +10,9 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 77 | MontanaBlack | #GTA6: Monte findet Schatz – nur 20k Cash! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1010_s077_montanablack88_p01.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1010_s077_montanablack88_p01.txt) |
+| 🔥 **POST THESE** | 63 | MontanaBlack | Monte testet Motorräder #GTA6 – Spaß trotz leerer Tasche | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1021_s063_montanablack88_p04.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1021_s063_montanablack88_p04.txt) |
 | 🔥 **POST THESE** | 63 | MontanaBlack | #GTA6 Monte jagt das nächste Cash – Spannung pur! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1015_s063_montanablack88_p03.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1015_s063_montanablack88_p03.txt) |
-| 🔥 **POST THESE** | 63 | MontanaBlack | #GTA6: Monte erklärt die Masken‑Taktik | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1003_s063_montanablack88_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1003_s063_montanablack88_p02.txt) |
+|  | 63 | MontanaBlack | #GTA6: Monte erklärt die Masken‑Taktik | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1003_s063_montanablack88_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1003_s063_montanablack88_p02.txt) |
 
 ### 02/12/2026 02:00–03:00 CET
 
