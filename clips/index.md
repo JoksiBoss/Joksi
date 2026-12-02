@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 02 Dec 2026 18:53 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 02 Dec 2026 19:02 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 02/12/2026 19:00–20:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 69 | ohnePixel | Pixel's wild door blast #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-1900_s069_ohnepixel_p21.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-1900_s069_ohnepixel_p21.txt) |
 
 ### 02/12/2026 18:00–19:00 CET
 
@@ -1114,19 +1120,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 58 | Nick Eh 30 | Nick's Reaction Is Everything #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2324_s058_nickeh30_p25.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2324_s058_nickeh30_p25.txt) |
 |  | 55 | Nick Eh 30 | Nick: "Jason is now irredeemable" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2329_s055_nickeh30_p27.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2329_s055_nickeh30_p27.txt) |
 |  | 51 | Nick Eh 30 | Nick: "There we go oh oh oh oh" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2345_s051_nickeh30_p28.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2345_s051_nickeh30_p28.txt) |
-
-### 27/11/2026 22:00–23:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 66 | Nick Eh 30 | Nick: "We can just scroll not mad" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2208_s066_nickeh30_p15.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2208_s066_nickeh30_p15.txt) |
-| 🔥 **POST THESE** | 62 | Nick Eh 30 | Nick: "We need a better AR guys" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2253_s062_nickeh30_p21.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2253_s062_nickeh30_p21.txt) |
-| 🔥 **POST THESE** | 60 | Nick Eh 30 | Nick: "Take me to jail take me to jail" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2251_s060_nickeh30_p22.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2251_s060_nickeh30_p22.txt) |
-|  | 59 | Nick Eh 30 | Nick: "I'm so sorry" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2228_s059_nickeh30_p19.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2228_s059_nickeh30_p19.txt) |
-|  | 59 | Nick Eh 30 | GTA 6 Broke Nick #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2214_s059_nickeh30_p16.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2214_s059_nickeh30_p16.txt) |
-|  | 55 | Nick Eh 30 | Nick: "Where could we go where's there another" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2201_s055_nickeh30_p13.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2201_s055_nickeh30_p13.txt) |
-|  | 54 | Nick Eh 30 | Nick: "You get a beating" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2259_s054_nickeh30_p23.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2259_s054_nickeh30_p23.txt) |
-|  | 52 | Nick Eh 30 | Nick: "I feel like there's always some" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2206_s052_nickeh30_p14.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2206_s052_nickeh30_p14.txt) |
-|  | 50 | Nick Eh 30 | Nick: "Yeah too many bullets" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2225_s050_nickeh30_p17.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2225_s050_nickeh30_p17.txt) |
-|  | 47 | Nick Eh 30 | Nick: "Body armor wow through the door" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2224_s047_nickeh30_p18.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2224_s047_nickeh30_p18.txt) |
-|  | 46 | Nick Eh 30 | Nick: "Look at all these bodies bro" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2246_s046_nickeh30_p20.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261127/20261127-2246_s046_nickeh30_p20.txt) |
