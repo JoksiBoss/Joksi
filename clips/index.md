@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 02 Dec 2026 13:47 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 02 Dec 2026 13:57 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -16,6 +16,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 74 | MontanaBlack | #GTA6 Überraschung: NPC fliegt hoch! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1327_s074_montanablack88_p25.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1327_s074_montanablack88_p25.txt) |
 |  | 70 | MontanaBlack | Monte jagt den unsichtbaren NPC – Chaos in #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1332_s070_montanablack88_p24.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1332_s070_montanablack88_p24.txt) |
 |  | 69 | MontanaBlack | Monte findet einen mysteriösen NPC #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1343_s069_montanablack88_p26.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1343_s069_montanablack88_p26.txt) |
+|  | 64 | MontanaBlack | Monte jagt den NPC – #GTA6 Live-Stream Chaos | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1351_s064_montanablack88_p27.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1351_s064_montanablack88_p27.txt) |
 |  | 60 | MontanaBlack | 200 € Gewinnspiel im GTA‑6 Stream #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1318_s060_montanablack88_p23.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1318_s060_montanablack88_p23.txt) |
 
 ### 02/12/2026 12:00–13:00 CET
