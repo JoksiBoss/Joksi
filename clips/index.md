@@ -13,6 +13,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 78 | MontanaBlack | #GTA6: Monte pausiert für das Abendessen! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1105_s078_montanablack88_p13.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1105_s078_montanablack88_p13.txt) |
 | 🔥 **POST THESE** | 66 | MontanaBlack | Monte will Essen – #GTA6 Live-Stream Moment | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1112_s066_montanablack88_p14.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1112_s066_montanablack88_p14.txt) |
 |  | 63 | MontanaBlack | #GTA6: Monte fragt nach Zimt beim großen Plan | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1122_s063_montanablack88_p15.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1122_s063_montanablack88_p15.txt) |
+|  | 63 | MontanaBlack | Monte bewertet Jason & Lucja #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1120_s063_montanablack88_p16.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1120_s063_montanablack88_p16.txt) |
 
 ### 02/12/2026 10:00–11:00 CET
 
