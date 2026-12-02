@@ -10,6 +10,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 70 | ohnePixel | #GTA6 Unexpected swimwear showdown | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-1804_s070_ohnepixel_p13.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-1804_s070_ohnepixel_p13.txt) |
+| 🔥 **POST THESE** | 68 | ohnePixel | #GTA6 Glitchy Outfit Madness in Pixel's First Mission | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-1806_s068_ohnepixel_p14.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-1806_s068_ohnepixel_p14.txt) |
 
 ### 02/12/2026 17:00–18:00 CET
 
