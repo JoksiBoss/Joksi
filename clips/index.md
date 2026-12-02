@@ -15,6 +15,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
+| 🔥 **POST THESE** | 61 | MontanaBlack | #GTA6 Monte auf der Jagd nach dem fehlenden NPC | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1258_s061_montanablack88_p19.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1258_s061_montanablack88_p19.txt) |
 | 🔥 **POST THESE** | 60 | MontanaBlack | #GTA6 Monte jagt den mysteriösen NPC – Launch Day Chaos | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1252_s060_montanablack88_p17.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1252_s060_montanablack88_p17.txt) |
 
 ### 02/12/2026 11:00–12:00 CET
