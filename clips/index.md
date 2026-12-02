@@ -10,6 +10,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 72 | ohnePixel | #GTA6 Pixel’s weird house flashback | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-1730_s072_ohnepixel_p08.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-1730_s072_ohnepixel_p08.txt) |
+| 🔥 **POST THESE** | 68 | ohnePixel | Pixel's loot quest blows up #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-1723_s068_ohnepixel_p09.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-1723_s068_ohnepixel_p09.txt) |
 
 ### 02/12/2026 16:00–17:00 CET
 
