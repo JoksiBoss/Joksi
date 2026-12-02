@@ -10,6 +10,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 77 | MontanaBlack | #GTA6: Monte findet Schatz – nur 20k Cash! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1010_s077_montanablack88_p01.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1010_s077_montanablack88_p01.txt) |
+| 🔥 **POST THESE** | 63 | MontanaBlack | #GTA6: Monte erklärt die Masken‑Taktik | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1003_s063_montanablack88_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1003_s063_montanablack88_p02.txt) |
 
 ### 02/12/2026 02:00–03:00 CET
 
