@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 02 Dec 2026 15:53 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 02 Dec 2026 16:02 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 02/12/2026 16:00–17:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 52 | ohnePixel | #GTA6 Pixel's confused reaction to a weird year label | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-1601_s052_ohnepixel_p06.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-1601_s052_ohnepixel_p06.txt) |
 
 ### 02/12/2026 15:00–16:00 CET
 
@@ -1137,20 +1143,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 44 | Kai Cenat | Kai: "We got some club going up on Tuesday" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261127/20261127-2059_s044_kaicenat_p01.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/kaicenat-20261127/20261127-2059_s044_kaicenat_p01.txt) |
-
-### 27/11/2026 15:00–16:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 86 | MontanaBlack | Monte: "Was würdet ihr machen?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1501_s086_montanablack88_p61.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1501_s086_montanablack88_p61.txt) |
-| 🔥 **POST THESE** | 84 | MontanaBlack | Monte auf Raubzug in GTA 6 #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1506_s084_montanablack88_p62.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1506_s084_montanablack88_p62.txt) |
-| 🔥 **POST THESE** | 83 | MontanaBlack | Monte: "Aber also man kommt hier auf jeden Fall" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1542_s083_montanablack88_p69.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1542_s083_montanablack88_p69.txt) |
-|  | 78 | MontanaBlack | Monte: "Könnte man das auch überfahren?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1511_s078_montanablack88_p63.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1511_s078_montanablack88_p63.txt) |
-|  | 76 | MontanaBlack | Monte am Steuer in GTA 6 #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1542_s076_montanablack88_p71.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1542_s076_montanablack88_p71.txt) |
-|  | 76 | MontanaBlack | Monte: "Der Trempf vorne ein bisschen" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1534_s076_montanablack88_p70.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1534_s076_montanablack88_p70.txt) |
-|  | 70 | MontanaBlack | Monte: "Morgen bin ich nicht live ich bin aber" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1546_s070_montanablack88_p72.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1546_s070_montanablack88_p72.txt) |
-|  | 67 | MontanaBlack | Monte: "Beste Laden aller Zeiten Digger" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1525_s067_montanablack88_p67.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1525_s067_montanablack88_p67.txt) |
-|  | 67 | MontanaBlack | Monte: "Frage wo ist eine große Bank?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1509_s067_montanablack88_p64.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1509_s067_montanablack88_p64.txt) |
-|  | 61 | MontanaBlack | Monte: "Ich bin noch hier nur in Frieden gekommen" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1530_s061_montanablack88_p68.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1530_s061_montanablack88_p68.txt) |
-|  | 58 | MontanaBlack | Monte: "Oder weil ich war wegen der Waffe" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1519_s058_montanablack88_p65.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1519_s058_montanablack88_p65.txt) |
-|  | 47 | MontanaBlack | Monte: "Also der macht 10 von 10 Spaß" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1518_s047_montanablack88_p66.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1518_s047_montanablack88_p66.txt) |
