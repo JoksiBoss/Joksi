@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 02 Dec 2026 11:26 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 02 Dec 2026 12:57 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 02/12/2026 12:00–13:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 60 | MontanaBlack | #GTA6 Monte jagt den mysteriösen NPC – Launch Day Chaos | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1252_s060_montanablack88_p17.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1252_s060_montanablack88_p17.txt) |
 
 ### 02/12/2026 11:00–12:00 CET
 
@@ -1148,20 +1154,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 61 | MontanaBlack | Monte: "Da kannst du da auch nicht viel machen" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1237_s061_montanablack88_p32.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1237_s061_montanablack88_p32.txt) |
 |  | 61 | MontanaBlack | Monte: "Oh mein Gott" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1222_s061_montanablack88_p29.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1222_s061_montanablack88_p29.txt) |
 |  | 61 | MontanaBlack | Monte: "Das hier ist übergewichtig oder ist dick?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1219_s061_montanablack88_p30.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1219_s061_montanablack88_p30.txt) |
-
-### 27/11/2026 11:00–12:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 87 | MontanaBlack | Monte: "Und wir werden ihn richtig schick machen" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1138_s087_montanablack88_p19.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1138_s087_montanablack88_p19.txt) |
-| 🔥 **POST THESE** | 84 | MontanaBlack | Monte: "Würde ich behalten?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1131_s084_montanablack88_p20.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1131_s084_montanablack88_p20.txt) |
-| 🔥 **POST THESE** | 79 | MontanaBlack | Monte: "Hinten die Flambe bro" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1151_s079_montanablack88_p23.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1151_s079_montanablack88_p23.txt) |
-|  | 77 | MontanaBlack | Monte: "Ich glaube das war's" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1125_s077_montanablack88_p17.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1125_s077_montanablack88_p17.txt) |
-|  | 71 | MontanaBlack | GTA 6 zerstört Monte #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1143_s071_montanablack88_p21.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1143_s071_montanablack88_p21.txt) |
-|  | 69 | MontanaBlack | Monte: "Sobald es offen ist eintragen" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1157_s069_montanablack88_p24.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1157_s069_montanablack88_p24.txt) |
-|  | 69 | MontanaBlack | Monte: "Ja egal scheiß drauf" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1123_s069_montanablack88_p18.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1123_s069_montanablack88_p18.txt) |
-|  | 67 | MontanaBlack | Monte: "Das war klin das war perfect timing Digger" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1101_s067_montanablack88_p13.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1101_s067_montanablack88_p13.txt) |
-|  | 65 | MontanaBlack | Monte: "Hier sind noch deutlich deutlich mehr bro" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1114_s065_montanablack88_p15.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1114_s065_montanablack88_p15.txt) |
-|  | 64 | MontanaBlack | Monte: "Äh wo ist der denn nochmal im Moment?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1138_s064_montanablack88_p22.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1138_s064_montanablack88_p22.txt) |
-|  | 64 | MontanaBlack | Monte: "Wir wollen da alles klar machen" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1113_s064_montanablack88_p16.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1113_s064_montanablack88_p16.txt) |
-|  | 61 | MontanaBlack | Monte: "Okay da müssen wir jetzt so Mr" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1104_s061_montanablack88_p14.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1104_s061_montanablack88_p14.txt) |
