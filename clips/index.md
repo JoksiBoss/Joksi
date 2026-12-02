@@ -13,6 +13,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 87 | MontanaBlack | Monte jagt ein superschnelles Bike #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1305_s087_montanablack88_p18.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1305_s087_montanablack88_p18.txt) |
 | 🔥 **POST THESE** | 79 | MontanaBlack | Monte macht ein 200€ Giveaway #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1315_s079_montanablack88_p21.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1315_s079_montanablack88_p21.txt) |
 |  | 78 | MontanaBlack | Monte klärt das Casino‑Mysterium #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1325_s078_montanablack88_p22.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1325_s078_montanablack88_p22.txt) |
+|  | 60 | MontanaBlack | 200 € Gewinnspiel im GTA‑6 Stream #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1318_s060_montanablack88_p23.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1318_s060_montanablack88_p23.txt) |
 
 ### 02/12/2026 12:00–13:00 CET
 
