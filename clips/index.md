@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 02 Dec 2026 12:57 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 02 Dec 2026 13:07 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 02/12/2026 13:00–14:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 87 | MontanaBlack | Monte jagt ein superschnelles Bike #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1305_s087_montanablack88_p18.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261202/20261202-1305_s087_montanablack88_p18.txt) |
 
 ### 02/12/2026 12:00–13:00 CET
 
@@ -1137,20 +1143,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 56 | MontanaBlack | Monte: "Aha da ist es ja" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1317_s056_montanablack88_p39.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1317_s056_montanablack88_p39.txt) |
 |  | 56 | MontanaBlack | Monte: "Alter ist alles so dunkel Mann" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1313_s056_montanablack88_p40.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1313_s056_montanablack88_p40.txt) |
 |  | 47 | MontanaBlack | Monte: "Gehen wir die Uhrzeit" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1335_s047_montanablack88_p44.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1335_s047_montanablack88_p44.txt) |
-
-### 27/11/2026 12:00–13:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 74 | MontanaBlack | Monte: "Wir müssen nur auf Straßenabschwerungen" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1252_s074_montanablack88_p35.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1252_s074_montanablack88_p35.txt) |
-| 🔥 **POST THESE** | 74 | MontanaBlack | Monte: "Sind wir wegen dem Motorrad hier?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1246_s074_montanablack88_p33.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1246_s074_montanablack88_p33.txt) |
-| 🔥 **POST THESE** | 69 | MontanaBlack | Monte: "Hey hey hey hey" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1256_s069_montanablack88_p36.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1256_s069_montanablack88_p36.txt) |
-|  | 68 | MontanaBlack | Monte am Steuer in GTA 6 #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1205_s068_montanablack88_p25.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1205_s068_montanablack88_p25.txt) |
-|  | 67 | MontanaBlack | Monte: "Okay wir kommen hier nicht aufs Dach" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1244_s067_montanablack88_p34.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1244_s067_montanablack88_p34.txt) |
-|  | 67 | MontanaBlack | Monte: "Nee das muss er irgendwie anders gehen zett" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1233_s067_montanablack88_p31.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1233_s067_montanablack88_p31.txt) |
-|  | 67 | MontanaBlack | Monte: "Er stecken geblieben" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1212_s067_montanablack88_p27.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1212_s067_montanablack88_p27.txt) |
-|  | 65 | MontanaBlack | Monte: "Alter ist der aber am Rausbohlen ne?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1213_s065_montanablack88_p28.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1213_s065_montanablack88_p28.txt) |
-|  | 63 | MontanaBlack | Monte: "Oh Gott das will ich" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1203_s063_montanablack88_p26.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1203_s063_montanablack88_p26.txt) |
-|  | 61 | MontanaBlack | Monte: "Da kannst du da auch nicht viel machen" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1237_s061_montanablack88_p32.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1237_s061_montanablack88_p32.txt) |
-|  | 61 | MontanaBlack | Monte: "Oh mein Gott" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1222_s061_montanablack88_p29.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1222_s061_montanablack88_p29.txt) |
-|  | 61 | MontanaBlack | Monte: "Das hier ist übergewichtig oder ist dick?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1219_s061_montanablack88_p30.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261127/20261127-1219_s061_montanablack88_p30.txt) |
