@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 02 Dec 2026 01:57 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 02 Dec 2026 01:58 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -12,6 +12,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 86 | Nick Eh 30 | #GTA6: Nick uncovers a hidden detail during the dump truck chaos | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261202-0116_s086_nickeh30_p72.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261202-0116_s086_nickeh30_p72.txt) |
 | 🔥 **POST THESE** | 78 | Nick Eh 30 | #GTA6 Dump Truck Chaos: Nick's Silent Body Hide | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261202-0115_s078_nickeh30_p73.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261202-0115_s078_nickeh30_p73.txt) |
 | 🔥 **POST THESE** | 61 | Nick Eh 30 | #GTA6 Nighttime body dump chaos | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261202-0151_s061_nickeh30_p77.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261202-0151_s061_nickeh30_p77.txt) |
+|  | 60 | Nick Eh 30 | #GTA6 Mountain Dump Chaos | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261202-0148_s060_nickeh30_p78.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261202-0148_s060_nickeh30_p78.txt) |
 |  | 58 | Nick Eh 30 | Steep mountain run hits a surprise pedestrian #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261202-0131_s058_nickeh30_p75.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261202-0131_s058_nickeh30_p75.txt) |
 |  | 57 | Nick Eh 30 | Nick Did Not Survive This #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261202-0146_s057_nickeh30_p76.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261202-0146_s057_nickeh30_p76.txt) |
 |  | 54 | Nick Eh 30 | #GTA6 Mountain Dump Run Gets Crazy | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261202-0105_s054_nickeh30_p71.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261202-0105_s054_nickeh30_p71.txt) |
