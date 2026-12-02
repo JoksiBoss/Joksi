@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 02 Dec 2026 19:12 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 02 Dec 2026 19:22 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -9,8 +9,9 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
+| 🔥 **POST THESE** | 73 | ohnePixel | Pixel's risky safe blast #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-1920_s073_ohnepixel_p23.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-1920_s073_ohnepixel_p23.txt) |
 | 🔥 **POST THESE** | 69 | ohnePixel | Pixel's wild door blast #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-1900_s069_ohnepixel_p21.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-1900_s069_ohnepixel_p21.txt) |
-| 🔥 **POST THESE** | 56 | ohnePixel | Pixel’s close call #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-1910_s056_ohnepixel_p22.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-1910_s056_ohnepixel_p22.txt) |
+|  | 56 | ohnePixel | Pixel’s close call #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-1910_s056_ohnepixel_p22.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261202/20261202-1910_s056_ohnepixel_p22.txt) |
 
 ### 02/12/2026 18:00–19:00 CET
 
