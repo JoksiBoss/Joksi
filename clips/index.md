@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 03 Dec 2026 14:34 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 03 Dec 2026 14:44 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -12,6 +12,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 74 | MontanaBlack | #GTA6 Monte versucht es nochmal – Chaos unter Wasser | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1418_s074_montanablack88_p15.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1418_s074_montanablack88_p15.txt) |
 | 🔥 **POST THESE** | 71 | MontanaBlack | Monte kämpft mit der Tauchrüstung #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1410_s071_montanablack88_p13.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1410_s071_montanablack88_p13.txt) |
 | 🔥 **POST THESE** | 65 | MontanaBlack | #GTA6: Monte kämpft gegen plötzlich auftauchende Gegner! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1400_s065_montanablack88_p11.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1400_s065_montanablack88_p11.txt) |
+|  | 62 | MontanaBlack | Monte findet eine mysteriöse Garage #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1437_s062_montanablack88_p18.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1437_s062_montanablack88_p18.txt) |
 |  | 61 | MontanaBlack | Unterwasser‑Adrenalin in #GTA6 – Monte fragt nach den Sternen | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1429_s061_montanablack88_p17.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1429_s061_montanablack88_p17.txt) |
 |  | 60 | MontanaBlack | Monte überlebt doppelten Sparta‑Kick #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1421_s060_montanablack88_p16.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1421_s060_montanablack88_p16.txt) |
 |  | 56 | MontanaBlack | Monte verliert die Kontrolle – Check‑Cock-Drama #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1413_s056_montanablack88_p14.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1413_s056_montanablack88_p14.txt) |
