@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 03 Dec 2026 15:14 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 03 Dec 2026 15:15 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -11,6 +11,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 82 | MontanaBlack | Monte ist baff – #GTA6 Moment! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1501_s082_montanablack88_p21.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1501_s082_montanablack88_p21.txt) |
 | 🔥 **POST THESE** | 78 | MontanaBlack | Monte über die beste Mission #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1505_s078_montanablack88_p23.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1505_s078_montanablack88_p23.txt) |
+| 🔥 **POST THESE** | 73 | MontanaBlack | Monte's Steuerungs-Chaos #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1513_s073_montanablack88_p24.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1513_s073_montanablack88_p24.txt) |
 
 ### 03/12/2026 14:00–15:00 CET
 
