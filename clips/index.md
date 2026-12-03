@@ -13,6 +13,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 78 | MontanaBlack | Monte über die beste Mission #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1505_s078_montanablack88_p23.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1505_s078_montanablack88_p23.txt) |
 | 🔥 **POST THESE** | 76 | MontanaBlack | Monte kämpft mit einer Wiederholung – #GTA6 Chaos | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1519_s076_montanablack88_p25.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1519_s076_montanablack88_p25.txt) |
 |  | 73 | MontanaBlack | Monte's Steuerungs-Chaos #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1513_s073_montanablack88_p24.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1513_s073_montanablack88_p24.txt) |
+|  | 71 | MontanaBlack | #GTA6 Monte kämpft mit dem Neustart – Launch Day Chaos | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1518_s071_montanablack88_p26.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1518_s071_montanablack88_p26.txt) |
 
 ### 03/12/2026 14:00–15:00 CET
 
