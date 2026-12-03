@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 03 Dec 2026 13:05 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 03 Dec 2026 13:14 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -9,6 +9,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
+| 🔥 **POST THESE** | 72 | MontanaBlack | #GTA6 Monte lädt den gestrigen Spielstand – was kommt als Nächstes? | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1304_s072_montanablack88_p03.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1304_s072_montanablack88_p03.txt) |
 | 🔥 **POST THESE** | 66 | MontanaBlack | Monte testet Unbesiegbarkeit mit 6 Sternen #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1303_s066_montanablack88_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1303_s066_montanablack88_p02.txt) |
 
 ### 03/12/2026 12:00–13:00 CET
