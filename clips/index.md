@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 03 Dec 2026 14:55 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 03 Dec 2026 15:04 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 03/12/2026 15:00–16:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 82 | MontanaBlack | Monte ist baff – #GTA6 Moment! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1501_s082_montanablack88_p21.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1501_s082_montanablack88_p21.txt) |
 
 ### 03/12/2026 14:00–15:00 CET
 
@@ -1045,38 +1051,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 54 | ohnePixel | Pixel: "You think we needed him?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1713_s054_ohnepixel_p28.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1713_s054_ohnepixel_p28.txt) |
 |  | 49 | ohnePixel | Pixel: "Jacob Hansen what that means guys?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1731_s049_ohnepixel_p30.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1731_s049_ohnepixel_p30.txt) |
 |  | 38 | Nick Eh 30 | Nick: "But this goes even further" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1705_s038_nickeh30_p29.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1705_s038_nickeh30_p29.txt) |
-
-### 28/11/2026 16:00–17:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 88 | ohnePixel | #GTA6 Pixel's rooftop showdown | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1656_s088_ohnepixel_p30.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1656_s088_ohnepixel_p30.txt) |
-| 🔥 **POST THESE** | 88 | ohnePixel | Roof surprise erupts #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1656_s088_ohnepixel_p31.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1656_s088_ohnepixel_p31.txt) |
-| 🔥 **POST THESE** | 88 | Nick Eh 30 | Nick: "I'm like this story a lot more now" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1652_s088_nickeh30_p26.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1652_s088_nickeh30_p26.txt) |
-|  | 88 | ohnePixel | Pixel's tower tumble #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1646_s088_ohnepixel_p28.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1646_s088_ohnepixel_p28.txt) |
-|  | 88 | ohnePixel | #GTA6 Launch Day Panic: The Missing Third | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1646_s088_ohnepixel_p29.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1646_s088_ohnepixel_p29.txt) |
-|  | 88 | Nick Eh 30 | Nick: "All right it's time" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1645_s088_nickeh30_p25.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1645_s088_nickeh30_p25.txt) |
-|  | 88 | Nick Eh 30 | Nick: "Coot Root T?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1643_s088_nickeh30_p24.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1643_s088_nickeh30_p24.txt) |
-|  | 88 | Nick Eh 30 | Nick Lost It In GTA 6 #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1639_s088_nickeh30_p23.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1639_s088_nickeh30_p23.txt) |
-|  | 88 | ohnePixel | #GTA6 Launch Day Tension – Pixel’s Quiet Warning | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1636_s088_ohnepixel_p26.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1636_s088_ohnepixel_p26.txt) |
-|  | 88 | Nick Eh 30 | Nick: "Do you mind already be good to go?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1628_s088_nickeh30_p21.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1628_s088_nickeh30_p21.txt) |
-|  | 88 | ohnePixel | #GTA6 Launch Day Panic: Near Miss! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1627_s088_ohnepixel_p24.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1627_s088_ohnepixel_p24.txt) |
-|  | 86 | ohnePixel | Pixel's crazy car moment #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1626_s086_ohnepixel_p22.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1626_s086_ohnepixel_p22.txt) |
-|  | 85 | Nick Eh 30 | Nick: "We're doing good" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1606_s085_nickeh30_p18.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1606_s085_nickeh30_p18.txt) |
-|  | 84 | ohnePixel | #GTA6 Launch Day Mystery Unfolds | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1627_s084_ohnepixel_p23.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1627_s084_ohnepixel_p23.txt) |
-|  | 82 | Nick Eh 30 | Nick: "It's going down" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1654_s082_nickeh30_p27.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1654_s082_nickeh30_p27.txt) |
-|  | 79 | ohnePixel | #GTA6 Launch Day: Pixel’s risky safe heist | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1628_s079_ohnepixel_p25.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1628_s079_ohnepixel_p25.txt) |
-|  | 77 | Nick Eh 30 | Nick: "Oh he's on him" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1659_s077_nickeh30_p28.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1659_s077_nickeh30_p28.txt) |
-|  | 75 | Nick Eh 30 | Nick: "Dress get dressed get dressed" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1633_s075_nickeh30_p22.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1633_s075_nickeh30_p22.txt) |
-|  | 74 | ohnePixel | Pixel: "Because I crashed the van?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1639_s074_ohnepixel_p23.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1639_s074_ohnepixel_p23.txt) |
-|  | 74 | Nick Eh 30 | Nick: "Free drinks he's famous" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1605_s074_nickeh30_p19.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1605_s074_nickeh30_p19.txt) |
-|  | 72 | ohnePixel | Pixel's tower dilemma on launch day #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1636_s072_ohnepixel_p27.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1636_s072_ohnepixel_p27.txt) |
-|  | 67 | ohnePixel | Pixel Can'T Believe What Just Happened #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1646_s067_ohnepixel_p25.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1646_s067_ohnepixel_p25.txt) |
-|  | 66 | ohnePixel | Pixel: "No way Rostov!" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1650_s066_ohnepixel_p26.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1650_s066_ohnepixel_p26.txt) |
-|  | 65 | ohnePixel | Pixel: "I'm driving good no?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1629_s065_ohnepixel_p22.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1629_s065_ohnepixel_p22.txt) |
-|  | 64 | ohnePixel | Pixel: "Or a West shit video?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1603_s064_ohnepixel_p19.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1603_s064_ohnepixel_p19.txt) |
-|  | 63 | ohnePixel | Pixel: "For like 10 seconds" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1620_s063_ohnepixel_p21.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1620_s063_ohnepixel_p21.txt) |
-|  | 62 | ohnePixel | Pixel: "Oh no oh no oh no" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1643_s062_ohnepixel_p24.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1643_s062_ohnepixel_p24.txt) |
-|  | 61 | ohnePixel | GTA 6 Broke Pixel #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1657_s061_ohnepixel_p27.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1657_s061_ohnepixel_p27.txt) |
-|  | 53 | ohnePixel | Pixel: "What's what's what's what's I'm dead" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1610_s053_ohnepixel_p20.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1610_s053_ohnepixel_p20.txt) |
-|  | 50 | Nick Eh 30 | Nick Lost It In GTA 6 #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1623_s050_nickeh30_p20.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1623_s050_nickeh30_p20.txt) |
