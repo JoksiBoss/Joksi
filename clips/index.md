@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 03 Dec 2026 13:24 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 03 Dec 2026 13:34 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -10,8 +10,9 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 72 | MontanaBlack | #GTA6 Monte lädt den gestrigen Spielstand – was kommt als Nächstes? | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1304_s072_montanablack88_p03.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1304_s072_montanablack88_p03.txt) |
+| 🔥 **POST THESE** | 71 | MontanaBlack | #GTA6 Überraschung in der Unterwasserstation! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1327_s071_montanablack88_p07.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1327_s071_montanablack88_p07.txt) |
 | 🔥 **POST THESE** | 69 | MontanaBlack | Unterwasser‑Plan in Vice City #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1318_s069_montanablack88_p05.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1318_s069_montanablack88_p05.txt) |
-| 🔥 **POST THESE** | 66 | MontanaBlack | Monte testet Unbesiegbarkeit mit 6 Sternen #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1303_s066_montanablack88_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1303_s066_montanablack88_p02.txt) |
+|  | 66 | MontanaBlack | Monte testet Unbesiegbarkeit mit 6 Sternen #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1303_s066_montanablack88_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1303_s066_montanablack88_p02.txt) |
 |  | 63 | MontanaBlack | #GTA6: Monte findet 67k versteckt – Was jetzt? | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1316_s063_montanablack88_p06.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1316_s063_montanablack88_p06.txt) |
 |  | 61 | MontanaBlack | Monte versucht das Tempo zu knacken #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1312_s061_montanablack88_p04.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1312_s061_montanablack88_p04.txt) |
 
