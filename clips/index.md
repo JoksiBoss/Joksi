@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 03 Dec 2026 13:34 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 03 Dec 2026 13:44 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -15,6 +15,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 66 | MontanaBlack | #GTA6: Monte kämpft mit überfüllten Booten | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1328_s066_montanablack88_p08.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1328_s066_montanablack88_p08.txt) |
 |  | 66 | MontanaBlack | Monte testet Unbesiegbarkeit mit 6 Sternen #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1303_s066_montanablack88_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1303_s066_montanablack88_p02.txt) |
 |  | 63 | MontanaBlack | #GTA6: Monte findet 67k versteckt – Was jetzt? | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1316_s063_montanablack88_p06.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1316_s063_montanablack88_p06.txt) |
+|  | 61 | MontanaBlack | #GTA6: Monte findet die perfekte Tauchausrüstung | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1336_s061_montanablack88_p09.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1336_s061_montanablack88_p09.txt) |
 |  | 61 | MontanaBlack | Monte versucht das Tempo zu knacken #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1312_s061_montanablack88_p04.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1312_s061_montanablack88_p04.txt) |
 
 ### 03/12/2026 12:00–13:00 CET
