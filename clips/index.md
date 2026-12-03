@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 03 Dec 2026 13:54 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 03 Dec 2026 14:04 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 03/12/2026 14:00–15:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 65 | MontanaBlack | #GTA6: Monte kämpft gegen plötzlich auftauchende Gegner! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1400_s065_montanablack88_p11.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261203/20261203-1400_s065_montanablack88_p11.txt) |
 
 ### 03/12/2026 13:00–14:00 CET
 
@@ -1065,11 +1071,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 61 | ohnePixel | GTA 6 Broke Pixel #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1657_s061_ohnepixel_p27.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1657_s061_ohnepixel_p27.txt) |
 |  | 53 | ohnePixel | Pixel: "What's what's what's what's I'm dead" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1610_s053_ohnepixel_p20.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1610_s053_ohnepixel_p20.txt) |
 |  | 50 | Nick Eh 30 | Nick Lost It In GTA 6 #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1623_s050_nickeh30_p20.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1623_s050_nickeh30_p20.txt) |
-
-### 28/11/2026 15:00–16:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 52 | Nick Eh 30 | Nick: "What's that supposed to mean?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1559_s052_nickeh30_p17.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1559_s052_nickeh30_p17.txt) |
-| 🔥 **POST THESE** | 47 | Nick Eh 30 | Nick: "I had liners" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1550_s047_nickeh30_p16.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1550_s047_nickeh30_p16.txt) |
-|  | 47 | ohnePixel | Pixel: "Pro seven million subs 48 million views" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1549_s047_ohnepixel_p18.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1549_s047_ohnepixel_p18.txt) |
