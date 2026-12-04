@@ -13,6 +13,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 72 | MontanaBlack | Monte erlebt einen unerwarteten Twist #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1234_s072_montanablack88_p30.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1234_s072_montanablack88_p30.txt) |
 | 🔥 **POST THESE** | 71 | MontanaBlack | #GTA6 Monte überlebt das Chaos – ein wilder Moment! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1200_s071_montanablack88_p27.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1200_s071_montanablack88_p27.txt) |
 |  | 66 | MontanaBlack | Monte testet den Elektro‑Shocker im Kofferraum #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1207_s066_montanablack88_p28.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1207_s066_montanablack88_p28.txt) |
+|  | 63 | MontanaBlack | Monte ist happy am ersten Tag #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1232_s063_montanablack88_p31.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1232_s063_montanablack88_p31.txt) |
 
 ### 04/12/2026 11:00–12:00 CET
 
