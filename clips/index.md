@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 04 Dec 2026 10:30 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 04 Dec 2026 10:39 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -9,9 +9,10 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
+| 🔥 **POST THESE** | 87 | MontanaBlack | #GTA6 Monte entdeckt das Krankenhaus‑Chaos | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1036_s087_montanablack88_p09.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1036_s087_montanablack88_p09.txt) |
 | 🔥 **POST THESE** | 87 | MontanaBlack | Monte checkt ein Auto nach dem Chaos #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1023_s087_montanablack88_p07.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1023_s087_montanablack88_p07.txt) |
 | 🔥 **POST THESE** | 87 | MontanaBlack | Monte kämpft mit einem hartnäckigen Hund #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1014_s087_montanablack88_p05.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1014_s087_montanablack88_p05.txt) |
-| 🔥 **POST THESE** | 77 | MontanaBlack | #GTA6: Monte kämpft mit der Pistole – endlich Erfolg! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1017_s077_montanablack88_p06.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1017_s077_montanablack88_p06.txt) |
+|  | 77 | MontanaBlack | #GTA6: Monte kämpft mit der Pistole – endlich Erfolg! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1017_s077_montanablack88_p06.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1017_s077_montanablack88_p06.txt) |
 |  | 70 | MontanaBlack | Monte erkundet das Hochhaus‑Krankenhaus in #GTA6 – Chaos garantiert | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1028_s070_montanablack88_p08.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1028_s070_montanablack88_p08.txt) |
 |  | 66 | MontanaBlack | Monte liefert Autos aus – Chaos in #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1008_s066_montanablack88_p03.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1008_s066_montanablack88_p03.txt) |
 |  | 63 | MontanaBlack | #GTA6: Monte entdeckt gesperrte Mission in Schauber | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1002_s063_montanablack88_p04.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1002_s063_montanablack88_p04.txt) |
