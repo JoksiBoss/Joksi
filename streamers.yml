@@ -177,7 +177,7 @@ creators:
     game: "GTA 6"
     language: de
     hashtags: ["#MontanaBlack", "#GTA6Deutsch"]
-    # facecam: removed 04.12 - Monte moved his camera (now bottom-left); re-measure from an old-layout clip
+    facecam: [0.62, 0.58, 0.92, 1.0]   # Monte cutout bottom-right (Santa hat), re-measured 04.12
 
   # GTA 6 Account 3 (Aspirine Vice City). English streamer.
   - id: nickeh30
