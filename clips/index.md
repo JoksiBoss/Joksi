@@ -10,8 +10,9 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 87 | MontanaBlack | Monte kämpft mit einem hartnäckigen Hund #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1014_s087_montanablack88_p05.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1014_s087_montanablack88_p05.txt) |
+| 🔥 **POST THESE** | 77 | MontanaBlack | #GTA6: Monte kämpft mit der Pistole – endlich Erfolg! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1017_s077_montanablack88_p06.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1017_s077_montanablack88_p06.txt) |
 | 🔥 **POST THESE** | 66 | MontanaBlack | Monte liefert Autos aus – Chaos in #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1008_s066_montanablack88_p03.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1008_s066_montanablack88_p03.txt) |
-| 🔥 **POST THESE** | 63 | MontanaBlack | #GTA6: Monte entdeckt gesperrte Mission in Schauber | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1002_s063_montanablack88_p04.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1002_s063_montanablack88_p04.txt) |
+|  | 63 | MontanaBlack | #GTA6: Monte entdeckt gesperrte Mission in Schauber | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1002_s063_montanablack88_p04.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1002_s063_montanablack88_p04.txt) |
 
 ### 04/12/2026 09:00–10:00 CET
 
