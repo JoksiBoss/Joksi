@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 04 Dec 2026 11:30 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 04 Dec 2026 11:39 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -9,9 +9,10 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
+| 🔥 **POST THESE** | 80 | MontanaBlack | Monte plant den zweiten Ladenüberfall #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1135_s080_montanablack88_p21.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1135_s080_montanablack88_p21.txt) |
 | 🔥 **POST THESE** | 71 | MontanaBlack | #GTA6 Monte überrascht im Laden – was passiert jetzt? | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1128_s071_montanablack88_p19.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1128_s071_montanablack88_p19.txt) |
 | 🔥 **POST THESE** | 70 | MontanaBlack | Monte über YouTube‑Upload? #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1119_s070_montanablack88_p20.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1119_s070_montanablack88_p20.txt) |
-| 🔥 **POST THESE** | 69 | MontanaBlack | Monte stößt im Krankenhaus auf etwas Neues #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1112_s069_montanablack88_p17.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1112_s069_montanablack88_p17.txt) |
+|  | 69 | MontanaBlack | Monte stößt im Krankenhaus auf etwas Neues #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1112_s069_montanablack88_p17.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1112_s069_montanablack88_p17.txt) |
 |  | 67 | MontanaBlack | #GTA6 Chaos im Krankenhaus – Monte entdeckt die Mala! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1117_s067_montanablack88_p18.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1117_s067_montanablack88_p18.txt) |
 |  | 66 | MontanaBlack | Monte findet ein mysteriöses Objekt im Krankenhaus #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1104_s066_montanablack88_p15.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1104_s066_montanablack88_p15.txt) |
 |  | 61 | MontanaBlack | Monte versucht mit dem Bagger durch den Leichenberg #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1101_s061_montanablack88_p16.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1101_s061_montanablack88_p16.txt) |
