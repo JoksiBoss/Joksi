@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 04 Dec 2026 13:53 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 04 Dec 2026 14:03 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 04/12/2026 14:00–15:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 57 | MontanaBlack | Monte rätselt über den "Taker" im #GTA6 Stream | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1401_s057_montanablack88_p43.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1401_s057_montanablack88_p43.txt) |
 
 ### 04/12/2026 13:00–14:00 CET
 
@@ -993,14 +999,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 61 | Nick Eh 30 | Nick's Mall Mishap #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2345_s061_nickeh30_p73.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2345_s061_nickeh30_p73.txt) |
 |  | 59 | Nick Eh 30 | Nick's wild traffic jam #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2326_s059_nickeh30_p71.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2326_s059_nickeh30_p71.txt) |
 |  | 53 | Nick Eh 30 | #GTA6 Firehouse Chaos on Launch Day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2305_s053_nickeh30_p69.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2305_s053_nickeh30_p69.txt) |
-
-### 28/11/2026 22:00–23:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 64 | Nick Eh 30 | Nick discovers a strange clue west of Lumix County #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2259_s064_nickeh30_p68.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2259_s064_nickeh30_p68.txt) |
-| 🔥 **POST THESE** | 58 | Nick Eh 30 | #GTA6 Unexpected Blaze on Launch Day! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2250_s058_nickeh30_p67.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2250_s058_nickeh30_p67.txt) |
-|  | 58 | Nick Eh 30 | #GTA6 Launch Day: Nick's Explosive Loot Question | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2227_s058_nickeh30_p65.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2227_s058_nickeh30_p65.txt) |
-|  | 56 | Nick Eh 30 | #GTA6 Nick's risky drive to Burger Bro! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2243_s056_nickeh30_p66.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2243_s056_nickeh30_p66.txt) |
-|  | 54 | Nick Eh 30 | #GTA6 Nick's perimeter run with the C‑Due | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2219_s054_nickeh30_p64.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2219_s054_nickeh30_p64.txt) |
-|  | 48 | Nick Eh 30 | Nick discovers a possible wall portal in GTA6 #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2209_s048_nickeh30_p63.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2209_s048_nickeh30_p63.txt) |
