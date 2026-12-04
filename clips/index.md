@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 04 Dec 2026 14:43 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 04 Dec 2026 14:50 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -9,9 +9,10 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
+| 🔥 **POST THESE** | 75 | MontanaBlack | Monte fliegt schief – Chaos in Vice City #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1445_s075_montanablack88_p50.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1445_s075_montanablack88_p50.txt) |
 | 🔥 **POST THESE** | 72 | MontanaBlack | Monte entdeckt das Dunkel in #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1429_s072_montanablack88_p46.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1429_s072_montanablack88_p46.txt) |
 | 🔥 **POST THESE** | 70 | MontanaBlack | Monte verliert die Geduld beim kostenlosen Klettern #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1427_s070_montanablack88_p47.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1427_s070_montanablack88_p47.txt) |
-| 🔥 **POST THESE** | 69 | MontanaBlack | Monte staunt über ein riesiges Sportauto #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1404_s069_montanablack88_p44.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1404_s069_montanablack88_p44.txt) |
+|  | 69 | MontanaBlack | Monte staunt über ein riesiges Sportauto #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1404_s069_montanablack88_p44.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1404_s069_montanablack88_p44.txt) |
 |  | 66 | MontanaBlack | Monte plant kurze Streams #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1438_s066_montanablack88_p49.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1438_s066_montanablack88_p49.txt) |
 |  | 66 | MontanaBlack | Monte überlegt beim Motorrad-Check #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1435_s066_montanablack88_p48.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1435_s066_montanablack88_p48.txt) |
 |  | 66 | MontanaBlack | #GTA6 Monte über das knifflige Gefängnis‑Problem | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1418_s066_montanablack88_p45.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1418_s066_montanablack88_p45.txt) |
