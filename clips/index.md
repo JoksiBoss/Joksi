@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 04 Dec 2026 10:59 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 04 Dec 2026 11:00 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -20,6 +20,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 66 | MontanaBlack | Monte liefert Autos aus – Chaos in #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1008_s066_montanablack88_p03.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1008_s066_montanablack88_p03.txt) |
 |  | 63 | MontanaBlack | #GTA6 Chaos im Krankenhaus – Monte reagiert! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1039_s063_montanablack88_p12.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1039_s063_montanablack88_p12.txt) |
 |  | 63 | MontanaBlack | #GTA6: Monte entdeckt gesperrte Mission in Schauber | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1002_s063_montanablack88_p04.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1002_s063_montanablack88_p04.txt) |
+|  | 60 | MontanaBlack | Monte entdeckt seltsames Bauwerk aus Leichen #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1052_s060_montanablack88_p14.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1052_s060_montanablack88_p14.txt) |
 
 ### 04/12/2026 09:00–10:00 CET
 
