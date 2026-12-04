@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 04 Dec 2026 11:00 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 04 Dec 2026 11:09 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 04/12/2026 11:00–12:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 66 | MontanaBlack | Monte findet ein mysteriöses Objekt im Krankenhaus #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1104_s066_montanablack88_p15.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1104_s066_montanablack88_p15.txt) |
 
 ### 04/12/2026 10:00–11:00 CET
 
@@ -1003,19 +1009,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 49 | Nick Eh 30 | #GTA6 Launch Day: Nick's Bulldozer Plan | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2029_s049_nickeh30_p51.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2029_s049_nickeh30_p51.txt) |
 |  | 49 | Nick Eh 30 | Nick's bulldozer quest #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2014_s049_nickeh30_p49.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2014_s049_nickeh30_p49.txt) |
 |  | 45 | Nick Eh 30 | #GTA6 Nick's risky car steal goes south | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2021_s045_nickeh30_p50.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2021_s045_nickeh30_p50.txt) |
-
-### 28/11/2026 19:00–20:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 76 | Nick Eh 30 | #GTA6 Van Wait Turns Into a Kitty Claps Save Glitch | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1951_s076_nickeh30_p47.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1951_s076_nickeh30_p47.txt) |
-| 🔥 **POST THESE** | 71 | Nick Eh 30 | #GTA6 Nick’s daring contest tow attempt | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1927_s071_nickeh30_p44.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1927_s071_nickeh30_p44.txt) |
-| 🔥 **POST THESE** | 67 | ohnePixel | Pixel celebrates arrival at corner 701 #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1946_s067_ohnepixel_p64.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1946_s067_ohnepixel_p64.txt) |
-|  | 66 | Nick Eh 30 | #GTA6 Nick's wild outfit swap and tow trick | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1926_s066_nickeh30_p45.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1926_s066_nickeh30_p45.txt) |
-|  | 63 | ohnePixel | Pixel uncovers a secret home #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1914_s063_ohnepixel_p60.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1914_s063_ohnepixel_p60.txt) |
-|  | 62 | ohnePixel | Pixel’s weird discovery in #GTA6 launch stream | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1915_s062_ohnepixel_p61.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1915_s062_ohnepixel_p61.txt) |
-|  | 61 | ohnePixel | #GTA6 Launch Chaos: Pixel's Restaurant Rendezvous | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1932_s061_ohnepixel_p62.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1932_s061_ohnepixel_p62.txt) |
-|  | 59 | Nick Eh 30 | Nick's post‑heist mishap! #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1939_s059_nickeh30_p46.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1939_s059_nickeh30_p46.txt) |
-|  | 57 | ohnePixel | Pixel: "Dayum I love her" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1942_s057_ohnepixel_p63.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261128/20261128-1942_s057_ohnepixel_p63.txt) |
-|  | 56 | Nick Eh 30 | #GTA6 Launch Day Chase: Lucia obeys traffic! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1918_s056_nickeh30_p43.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1918_s056_nickeh30_p43.txt) |
-|  | 55 | Nick Eh 30 | #GTA6 Nick pulls off a perfect gun restore on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1913_s055_nickeh30_p42.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-1913_s055_nickeh30_p42.txt) |
