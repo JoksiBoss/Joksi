@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 04 Dec 2026 14:50 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 04 Dec 2026 14:51 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -16,6 +16,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 66 | MontanaBlack | Monte plant kurze Streams #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1438_s066_montanablack88_p49.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1438_s066_montanablack88_p49.txt) |
 |  | 66 | MontanaBlack | Monte überlegt beim Motorrad-Check #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1435_s066_montanablack88_p48.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1435_s066_montanablack88_p48.txt) |
 |  | 66 | MontanaBlack | #GTA6 Monte über das knifflige Gefängnis‑Problem | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1418_s066_montanablack88_p45.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1418_s066_montanablack88_p45.txt) |
+|  | 64 | MontanaBlack | Monte fragt nach Brandmolition‑Modus #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1444_s064_montanablack88_p51.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1444_s064_montanablack88_p51.txt) |
 |  | 57 | MontanaBlack | Monte rätselt über den "Taker" im #GTA6 Stream | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1401_s057_montanablack88_p43.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261204/20261204-1401_s057_montanablack88_p43.txt) |
 
 ### 04/12/2026 13:00–14:00 CET
