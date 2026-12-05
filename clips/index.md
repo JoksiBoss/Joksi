@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 05 Dec 2026 09:51 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 05 Dec 2026 10:01 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -9,8 +9,9 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
+| 🔥 **POST THESE** | 65 | MontanaBlack | Monte testet den Nacktbark in #GTA6 – Chaos garantiert! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-0953_s065_montanablack88_p03.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-0953_s065_montanablack88_p03.txt) |
 | 🔥 **POST THESE** | 60 | MontanaBlack | Monte träumt von Politik #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-0931_s060_montanablack88_p01.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-0931_s060_montanablack88_p01.txt) |
-| 🔥 **POST THESE** | 56 | MontanaBlack | Monte baut Team‑Technik im #GTA6‑Stream – Schnell & Clever | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-0945_s056_montanablack88_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-0945_s056_montanablack88_p02.txt) |
+|  | 56 | MontanaBlack | Monte baut Team‑Technik im #GTA6‑Stream – Schnell & Clever | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-0945_s056_montanablack88_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-0945_s056_montanablack88_p02.txt) |
 
 ### 04/12/2026 14:00–15:00 CET
 
