@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 05 Dec 2026 12:52 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 05 Dec 2026 13:01 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -11,7 +11,8 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 87 | MontanaBlack | Monte findet das seltsame Feinigel – #GTA6 Live-Stream Moment | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1201_s087_montanablack88_p26.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1201_s087_montanablack88_p26.txt) |
 | 🔥 **POST THESE** | 74 | MontanaBlack | Monte entdeckt ein schickes Haus #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1223_s074_montanablack88_p30.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1223_s074_montanablack88_p30.txt) |
-| 🔥 **POST THESE** | 71 | MontanaBlack | Monte räumt Chaos ein #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1224_s071_montanablack88_p31.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1224_s071_montanablack88_p31.txt) |
+| 🔥 **POST THESE** | 71 | MontanaBlack | #GTA6: Monte verlangt ein Krokodil – Chaos im Spiel | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1253_s071_montanablack88_p36.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1253_s071_montanablack88_p36.txt) |
+|  | 71 | MontanaBlack | Monte räumt Chaos ein #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1224_s071_montanablack88_p31.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1224_s071_montanablack88_p31.txt) |
 |  | 68 | MontanaBlack | Monte scheitert beim Sozialexperiment #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1249_s068_montanablack88_p34.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1249_s068_montanablack88_p34.txt) |
 |  | 68 | MontanaBlack | #GTA6 Monte muss schnell pissen – Entschuldigung an Chad | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1219_s068_montanablack88_p28.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1219_s068_montanablack88_p28.txt) |
 |  | 67 | MontanaBlack | Monte muss dringend pissen #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1217_s067_montanablack88_p29.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1217_s067_montanablack88_p29.txt) |
