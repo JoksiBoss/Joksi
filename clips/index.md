@@ -11,7 +11,8 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 87 | MontanaBlack | Monte findet das seltsame Feinigel – #GTA6 Live-Stream Moment | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1201_s087_montanablack88_p26.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1201_s087_montanablack88_p26.txt) |
 | 🔥 **POST THESE** | 68 | MontanaBlack | #GTA6 Monte muss schnell pissen – Entschuldigung an Chad | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1219_s068_montanablack88_p28.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1219_s068_montanablack88_p28.txt) |
-| 🔥 **POST THESE** | 66 | MontanaBlack | Monte erlebt den verrückten Stich #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1205_s066_montanablack88_p27.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1205_s066_montanablack88_p27.txt) |
+| 🔥 **POST THESE** | 67 | MontanaBlack | Monte muss dringend pissen #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1217_s067_montanablack88_p29.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1217_s067_montanablack88_p29.txt) |
+|  | 66 | MontanaBlack | Monte erlebt den verrückten Stich #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1205_s066_montanablack88_p27.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1205_s066_montanablack88_p27.txt) |
 
 ### 05/12/2026 11:00–12:00 CET
 
