@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 05 Dec 2026 11:02 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 05 Dec 2026 11:11 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 05/12/2026 11:00–12:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 82 | MontanaBlack | Monte findet Geldtransporter – #GTA6 Chaos | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1105_s082_montanablack88_p14.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1105_s082_montanablack88_p14.txt) |
 
 ### 05/12/2026 10:00–11:00 CET
 
@@ -998,13 +1004,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 56 | MontanaBlack | #GTA6: Monte enthüllt das überraschende Alibi von Sebastian | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1010_s056_montanablack88_p07.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1010_s056_montanablack88_p07.txt) |
 | 🔥 **POST THESE** | 55 | MontanaBlack | #GTA6: Unheimliche Geschichte einer verschwundenen Medizinstudentin | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1003_s055_montanablack88_p06.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1003_s055_montanablack88_p06.txt) |
 |  | 39 | MontanaBlack | #GTA6 Live: Monte enthüllt neue Prozess‑Twist! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1019_s039_montanablack88_p08.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1019_s039_montanablack88_p08.txt) |
-
-### 29/11/2026 09:00–10:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 69 | MontanaBlack | Monte bedankt sich für die Spenden #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-0925_s069_montanablack88_p01.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-0925_s069_montanablack88_p01.txt) |
-| 🔥 **POST THESE** | 65 | MontanaBlack | Monte startet frisch ins #GTA6‑Live – Begrüßung & Stimmung | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-0955_s065_montanablack88_p05.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-0955_s065_montanablack88_p05.txt) |
-| 🔥 **POST THESE** | 64 | MontanaBlack | Monte zeigt, warum ein Profi nicht auf Provokationen reagiert #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-0921_s064_montanablack88_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-0921_s064_montanablack88_p02.txt) |
-|  | 61 | MontanaBlack | Monte's Toiletten-Notfall im #GTA6 Live-Stream | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-0938_s061_montanablack88_p03.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-0938_s061_montanablack88_p03.txt) |
-|  | 54 | MontanaBlack | Monte rastet aus in GTA 6 #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-0944_s054_montanablack88_p04.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-0944_s054_montanablack88_p04.txt) |
