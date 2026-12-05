@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 05 Dec 2026 13:01 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 05 Dec 2026 13:11 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 05/12/2026 13:00–14:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 70 | MontanaBlack | Monte testet das neue Fahrzeug – Chaos garantiert #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1302_s070_montanablack88_p38.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1302_s070_montanablack88_p38.txt) |
 
 ### 05/12/2026 12:00–13:00 CET
 
@@ -1011,16 +1017,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 69 | MontanaBlack | Monte findet Peminismus im #GTA6 Launch-Stream | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1255_s069_montanablack88_p26.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1255_s069_montanablack88_p26.txt) |
 |  | 69 | MontanaBlack | Monte verwirrt in #GTA6 – Was geht hier ab? | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1233_s069_montanablack88_p21.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1233_s069_montanablack88_p21.txt) |
 |  | 64 | MontanaBlack | #GTA6: Monte fragt nach dem ersten Banküberfall | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1230_s064_montanablack88_p22.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1230_s064_montanablack88_p22.txt) |
-
-### 29/11/2026 11:00–12:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 80 | MontanaBlack | Monte steckt fest bei 40% Fortschritt – #GTA6 Chaos | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1157_s080_montanablack88_p15.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1157_s080_montanablack88_p15.txt) |
-| 🔥 **POST THESE** | 74 | MontanaBlack | #GTA6 Gewinnspiel: 200 € für einen Follow! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1132_s074_montanablack88_p09.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1132_s074_montanablack88_p09.txt) |
-| 🔥 **POST THESE** | 72 | MontanaBlack | Monte entdeckt UV-Leer Mystery #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1126_s072_montanablack88_p10.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1126_s072_montanablack88_p10.txt) |
-|  | 70 | MontanaBlack | Monte snackt im Chaos #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1152_s070_montanablack88_p13.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1152_s070_montanablack88_p13.txt) |
-|  | 69 | MontanaBlack | Monte entdeckt fehlende Easter Eggs #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1159_s069_montanablack88_p16.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1159_s069_montanablack88_p16.txt) |
-|  | 69 | MontanaBlack | Monte und das mysteriöse Outfit #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1153_s069_montanablack88_p14.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1153_s069_montanablack88_p14.txt) |
-|  | 67 | MontanaBlack | #GTA6 Gewinnspiel endet, Polizei kommt nicht – Monte bleibt cool | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1141_s067_montanablack88_p11.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1141_s067_montanablack88_p11.txt) |
-|  | 62 | MontanaBlack | #GTA6 Chaos: Monte wird grundlos beschossen! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1138_s062_montanablack88_p12.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1138_s062_montanablack88_p12.txt) |
