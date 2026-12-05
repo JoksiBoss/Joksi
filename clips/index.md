@@ -19,6 +19,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 63 | MontanaBlack | #GTA6 Launch: Monte im brennenden Fahrzeug sucht den nächsten Auftrag | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1322_s063_montanablack88_p43.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1322_s063_montanablack88_p43.txt) |
 |  | 63 | MontanaBlack | Monte testet ein wildes Fahrzeug #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1318_s063_montanablack88_p41.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1318_s063_montanablack88_p41.txt) |
 |  | 63 | MontanaBlack | #GTA6 Monte testet das Stromhaus – alte Mission im Rückblick | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1305_s063_montanablack88_p39.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1305_s063_montanablack88_p39.txt) |
+|  | 62 | MontanaBlack | Erster Raub ohne Polizeieinsatz #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1354_s062_montanablack88_p48.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1354_s062_montanablack88_p48.txt) |
 
 ### 05/12/2026 12:00–13:00 CET
 
