@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 05 Dec 2026 12:32 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 05 Dec 2026 12:41 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -15,6 +15,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 68 | MontanaBlack | #GTA6 Monte muss schnell pissen – Entschuldigung an Chad | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1219_s068_montanablack88_p28.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1219_s068_montanablack88_p28.txt) |
 |  | 67 | MontanaBlack | Monte muss dringend pissen #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1217_s067_montanablack88_p29.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1217_s067_montanablack88_p29.txt) |
 |  | 66 | MontanaBlack | Monte erlebt den verrückten Stich #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1205_s066_montanablack88_p27.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1205_s066_montanablack88_p27.txt) |
+|  | 63 | MontanaBlack | Monte überlebt die Blendgranate #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1235_s063_montanablack88_p32.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1235_s063_montanablack88_p32.txt) |
 
 ### 05/12/2026 11:00–12:00 CET
 
