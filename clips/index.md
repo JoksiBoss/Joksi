@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 05 Dec 2026 12:02 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 05 Dec 2026 12:11 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 05/12/2026 12:00–13:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 87 | MontanaBlack | Monte findet das seltsame Feinigel – #GTA6 Live-Stream Moment | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1201_s087_montanablack88_p26.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1201_s087_montanablack88_p26.txt) |
 
 ### 05/12/2026 11:00–12:00 CET
 
@@ -1007,11 +1013,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 69 | MontanaBlack | Monte und das mysteriöse Outfit #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1153_s069_montanablack88_p14.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1153_s069_montanablack88_p14.txt) |
 |  | 67 | MontanaBlack | #GTA6 Gewinnspiel endet, Polizei kommt nicht – Monte bleibt cool | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1141_s067_montanablack88_p11.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1141_s067_montanablack88_p11.txt) |
 |  | 62 | MontanaBlack | #GTA6 Chaos: Monte wird grundlos beschossen! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1138_s062_montanablack88_p12.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1138_s062_montanablack88_p12.txt) |
-
-### 29/11/2026 10:00–11:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 56 | MontanaBlack | #GTA6: Monte enthüllt das überraschende Alibi von Sebastian | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1010_s056_montanablack88_p07.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1010_s056_montanablack88_p07.txt) |
-| 🔥 **POST THESE** | 55 | MontanaBlack | #GTA6: Unheimliche Geschichte einer verschwundenen Medizinstudentin | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1003_s055_montanablack88_p06.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1003_s055_montanablack88_p06.txt) |
-|  | 39 | MontanaBlack | #GTA6 Live: Monte enthüllt neue Prozess‑Twist! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1019_s039_montanablack88_p08.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1019_s039_montanablack88_p08.txt) |
