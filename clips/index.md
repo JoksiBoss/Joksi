@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 05 Dec 2026 10:01 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 05 Dec 2026 10:11 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 05/12/2026 10:00–11:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 76 | MontanaBlack | #GTA6: Monte über das mysteriöse Fahrzeug | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1006_s076_montanablack88_p04.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1006_s076_montanablack88_p04.txt) |
 
 ### 05/12/2026 09:00–10:00 CET
 
@@ -993,14 +999,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 64 | MontanaBlack | Monte zeigt, warum ein Profi nicht auf Provokationen reagiert #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-0921_s064_montanablack88_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-0921_s064_montanablack88_p02.txt) |
 |  | 61 | MontanaBlack | Monte's Toiletten-Notfall im #GTA6 Live-Stream | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-0938_s061_montanablack88_p03.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-0938_s061_montanablack88_p03.txt) |
 |  | 54 | MontanaBlack | Monte rastet aus in GTA 6 #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-0944_s054_montanablack88_p04.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-0944_s054_montanablack88_p04.txt) |
-
-### 29/11/2026 00:00–01:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 85 | Nick Eh 30 | #GTA6 Launch Day: Nick’s First Dive into Vice City | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261129-0016_s085_nickeh30_p76.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261129-0016_s085_nickeh30_p76.txt) |
-| 🔥 **POST THESE** | 79 | Nick Eh 30 | #GTA6 Stream Prep: Green Screen & Mic Test | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261129-0015_s079_nickeh30_p77.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261129-0015_s079_nickeh30_p77.txt) |
-| 🔥 **POST THESE** | 73 | Nick Eh 30 | #GTA6 Nick's quirky combo test | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261129-0033_s073_nickeh30_p79.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261129-0033_s073_nickeh30_p79.txt) |
-|  | 61 | Nick Eh 30 | #GTA6 Basketball Steal Challenge! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261129-0027_s061_nickeh30_p80.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261129-0027_s061_nickeh30_p80.txt) |
-|  | 48 | Nick Eh 30 | #GTA6 Pre‑Game Webcam Setup & Basketball Warm‑Up | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261129-0018_s048_nickeh30_p78.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261129-0018_s048_nickeh30_p78.txt) |
-|  | 47 | Nick Eh 30 | #GTA6 Epic Tall Skateboard Build | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261129-0000_s047_nickeh30_p75.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261129-0000_s047_nickeh30_p75.txt) |
