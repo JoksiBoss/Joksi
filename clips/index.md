@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 04 Dec 2026 14:51 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 05 Dec 2026 09:41 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 05/12/2026 09:00–10:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 60 | MontanaBlack | Monte träumt von Politik #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-0931_s060_montanablack88_p01.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-0931_s060_montanablack88_p01.txt) |
 
 ### 04/12/2026 14:00–15:00 CET
 
@@ -996,14 +1002,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 61 | Nick Eh 30 | #GTA6 Basketball Steal Challenge! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261129-0027_s061_nickeh30_p80.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261129-0027_s061_nickeh30_p80.txt) |
 |  | 48 | Nick Eh 30 | #GTA6 Pre‑Game Webcam Setup & Basketball Warm‑Up | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261129-0018_s048_nickeh30_p78.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261129-0018_s048_nickeh30_p78.txt) |
 |  | 47 | Nick Eh 30 | #GTA6 Epic Tall Skateboard Build | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261129-0000_s047_nickeh30_p75.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261129-0000_s047_nickeh30_p75.txt) |
-
-### 28/11/2026 23:00–00:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 73 | Nick Eh 30 | Nick's crazy GTA6 moment #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2353_s073_nickeh30_p74.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2353_s073_nickeh30_p74.txt) |
-| 🔥 **POST THESE** | 65 | Nick Eh 30 | Nick discovers a breathtaking canyon #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2335_s065_nickeh30_p72.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2335_s065_nickeh30_p72.txt) |
-| 🔥 **POST THESE** | 62 | Nick Eh 30 | #GTA6 Easter Egg Find on the Runway! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2315_s062_nickeh30_p70.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2315_s062_nickeh30_p70.txt) |
-|  | 61 | Nick Eh 30 | Nick's Mall Mishap #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2345_s061_nickeh30_p73.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2345_s061_nickeh30_p73.txt) |
-|  | 59 | Nick Eh 30 | Nick's wild traffic jam #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2326_s059_nickeh30_p71.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2326_s059_nickeh30_p71.txt) |
-|  | 53 | Nick Eh 30 | #GTA6 Firehouse Chaos on Launch Day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2305_s053_nickeh30_p69.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261128/20261128-2305_s053_nickeh30_p69.txt) |
