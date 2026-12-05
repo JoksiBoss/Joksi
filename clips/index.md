@@ -12,6 +12,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 82 | MontanaBlack | Monte findet Geldtransporter – #GTA6 Chaos | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1105_s082_montanablack88_p14.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1105_s082_montanablack88_p14.txt) |
 | 🔥 **POST THESE** | 69 | MontanaBlack | Monte kocht im #GTA6 Chaos – Überraschendes Rezept! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1114_s069_montanablack88_p16.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1114_s069_montanablack88_p16.txt) |
 | 🔥 **POST THESE** | 69 | MontanaBlack | Monte kämpft gegen Müdigkeit #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1101_s069_montanablack88_p15.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1101_s069_montanablack88_p15.txt) |
+|  | 65 | MontanaBlack | Monte versucht einen Bankraub #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1112_s065_montanablack88_p17.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1112_s065_montanablack88_p17.txt) |
 
 ### 05/12/2026 10:00–11:00 CET
 
