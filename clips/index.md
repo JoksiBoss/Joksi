@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 05 Dec 2026 13:21 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 05 Dec 2026 13:31 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -9,9 +9,10 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
+| 🔥 **POST THESE** | 79 | MontanaBlack | Monte macht eine Pause – #GTA6 Chaos weiter | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1324_s079_montanablack88_p42.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1324_s079_montanablack88_p42.txt) |
 | 🔥 **POST THESE** | 70 | MontanaBlack | Monte testet das neue Fahrzeug – Chaos garantiert #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1302_s070_montanablack88_p38.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1302_s070_montanablack88_p38.txt) |
 | 🔥 **POST THESE** | 66 | MontanaBlack | #GTA6 Chaos in Vice City – Monte im Polizeikampf! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1320_s066_montanablack88_p40.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1320_s066_montanablack88_p40.txt) |
-| 🔥 **POST THESE** | 63 | MontanaBlack | Monte testet ein wildes Fahrzeug #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1318_s063_montanablack88_p41.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1318_s063_montanablack88_p41.txt) |
+|  | 63 | MontanaBlack | Monte testet ein wildes Fahrzeug #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1318_s063_montanablack88_p41.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1318_s063_montanablack88_p41.txt) |
 |  | 63 | MontanaBlack | #GTA6 Monte testet das Stromhaus – alte Mission im Rückblick | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1305_s063_montanablack88_p39.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1305_s063_montanablack88_p39.txt) |
 
 ### 05/12/2026 12:00–13:00 CET
