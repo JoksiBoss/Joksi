@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 05 Dec 2026 11:41 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 05 Dec 2026 11:42 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -15,6 +15,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 69 | MontanaBlack | Monte kocht im #GTA6 Chaos – Überraschendes Rezept! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1114_s069_montanablack88_p16.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1114_s069_montanablack88_p16.txt) |
 |  | 69 | MontanaBlack | Monte kämpft gegen Müdigkeit #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1101_s069_montanablack88_p15.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1101_s069_montanablack88_p15.txt) |
 |  | 68 | MontanaBlack | #GTA6: Monte dankt dem Raid mit 1000 Zuschauern | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1126_s068_montanablack88_p19.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1126_s068_montanablack88_p19.txt) |
+|  | 66 | MontanaBlack | Monte erkundet ein Gebäude vor dem Raub #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1136_s066_montanablack88_p21.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1136_s066_montanablack88_p21.txt) |
 |  | 65 | MontanaBlack | Monte versucht einen Bankraub #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1112_s065_montanablack88_p17.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1112_s065_montanablack88_p17.txt) |
 
 ### 05/12/2026 10:00–11:00 CET
