@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 05 Dec 2026 12:51 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 05 Dec 2026 12:52 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -15,6 +15,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 68 | MontanaBlack | Monte scheitert beim Sozialexperiment #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1249_s068_montanablack88_p34.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1249_s068_montanablack88_p34.txt) |
 |  | 68 | MontanaBlack | #GTA6 Monte muss schnell pissen – Entschuldigung an Chad | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1219_s068_montanablack88_p28.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1219_s068_montanablack88_p28.txt) |
 |  | 67 | MontanaBlack | Monte muss dringend pissen #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1217_s067_montanablack88_p29.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1217_s067_montanablack88_p29.txt) |
+|  | 66 | MontanaBlack | Monte's verrückter Moment im #GTA6 Live-Stream | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1250_s066_montanablack88_p35.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1250_s066_montanablack88_p35.txt) |
 |  | 66 | MontanaBlack | Monte erlebt den verrückten Stich #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1205_s066_montanablack88_p27.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1205_s066_montanablack88_p27.txt) |
 |  | 63 | MontanaBlack | Monte überlebt die Blendgranate #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1235_s063_montanablack88_p32.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1235_s063_montanablack88_p32.txt) |
 |  | 62 | MontanaBlack | #GTA6 Chaos: Monte testet Tuzzis Lauffähigkeit | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1240_s062_montanablack88_p33.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261205/20261205-1240_s062_montanablack88_p33.txt) |
