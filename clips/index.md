@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 07 Dec 2026 13:50 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 07 Dec 2026 13:51 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -15,6 +15,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 71 | MontanaBlack | Monte knackt den Bunker – #GTA6 Launch-Drama | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1310_s071_montanablack88_p39.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1310_s071_montanablack88_p39.txt) |
 |  | 67 | MontanaBlack | Monte zählt runter und feiert den Sieg im Clone‑Bunker #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1330_s067_montanablack88_p43.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1330_s067_montanablack88_p43.txt) |
 |  | 66 | MontanaBlack | Monte testet den Clone‑Bunker: Alien‑Feuer & Scar‑Face‑Exxon #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1322_s066_montanablack88_p40.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1322_s066_montanablack88_p40.txt) |
+|  | 65 | MontanaBlack | Monte lässt den Hund im Clone‑Bunker los! #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1348_s065_montanablack88_p45.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1348_s065_montanablack88_p45.txt) |
 |  | 61 | MontanaBlack | Geheimer Clone‑Bunker entdeckt #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1321_s061_montanablack88_p41.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1321_s061_montanablack88_p41.txt) |
 |  | 60 | MontanaBlack | Monte entdeckt ein mysteriöses Tuch #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1303_s060_montanablack88_p37.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1303_s060_montanablack88_p37.txt) |
 |  | 60 | MontanaBlack | Monte fragt nach Snacks im Waffenladen #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1301_s060_montanablack88_p36.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1301_s060_montanablack88_p36.txt) |
