@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 07 Dec 2026 11:31 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 07 Dec 2026 11:40 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -10,8 +10,9 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 82 | MontanaBlack | Monte's Chaos: Das Auto bleibt liegen! #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1100_s082_montanablack88_p15.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1100_s082_montanablack88_p15.txt) |
+| 🔥 **POST THESE** | 74 | MontanaBlack | Monte verliert die Kontrolle im Eingangsbereich #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1133_s074_montanablack88_p21.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1133_s074_montanablack88_p21.txt) |
 | 🔥 **POST THESE** | 73 | MontanaBlack | Monte kämpft mit Bugs im neuen #GTA6 Launch | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1119_s073_montanablack88_p17.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1119_s073_montanablack88_p17.txt) |
-| 🔥 **POST THESE** | 68 | MontanaBlack | #GTA6 Alarm ausgelöst – Monte verliert die Kontrolle | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1117_s068_montanablack88_p18.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1117_s068_montanablack88_p18.txt) |
+|  | 68 | MontanaBlack | #GTA6 Alarm ausgelöst – Monte verliert die Kontrolle | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1117_s068_montanablack88_p18.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1117_s068_montanablack88_p18.txt) |
 |  | 68 | MontanaBlack | #GTA6 Chaos: Monte verfehlt beim ersten Schuss | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1101_s068_montanablack88_p16.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1101_s068_montanablack88_p16.txt) |
 |  | 64 | MontanaBlack | #GTA6 Launch Chaos – Monte verliert die Oberhand! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1123_s064_montanablack88_p20.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1123_s064_montanablack88_p20.txt) |
 |  | 60 | MontanaBlack | #GTA6 Chaos im Eingang – Monte überlegt die Granate | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1127_s060_montanablack88_p19.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1127_s060_montanablack88_p19.txt) |
