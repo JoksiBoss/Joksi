@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 07 Dec 2026 12:01 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 07 Dec 2026 12:11 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 07/12/2026 12:00–13:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 87 | MontanaBlack | Monte verliert den Bunker – #GTA6 Chaos live | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1206_s087_montanablack88_p26.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1206_s087_montanablack88_p26.txt) |
 
 ### 07/12/2026 11:00–12:00 CET
 
@@ -967,24 +973,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 51 | ohnePixel | Pixel Was Not Ready #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1838_s051_ohnepixel_p29.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1838_s051_ohnepixel_p29.txt) |
 |  | 50 | Nick Eh 30 | Nick Chooses Lucia Over Bugatti in GTA6 Chaos #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1828_s050_nickeh30_p17.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1828_s050_nickeh30_p17.txt) |
 |  | 49 | Nick Eh 30 | #GTA6 Unexpected zombie mayhem on Nick's first experiment | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1823_s049_nickeh30_p16.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1823_s049_nickeh30_p16.txt) |
-
-### 29/11/2026 17:00–18:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 79 | ohnePixel | #GTA6 Unexpected chat moment | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1720_s079_ohnepixel_p19.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1720_s079_ohnepixel_p19.txt) |
-| 🔥 **POST THESE** | 67 | ohnePixel | Pixel goes full spender #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1712_s067_ohnepixel_p17.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1712_s067_ohnepixel_p17.txt) |
-| 🔥 **POST THESE** | 66 | ohnePixel | Stealing the Mamba GT on launch day #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1740_s066_ohnepixel_p22.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1740_s066_ohnepixel_p22.txt) |
-|  | 66 | ohnePixel | #GTA6 Launch Chaos: Talk or Die? | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1728_s066_ohnepixel_p21.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1728_s066_ohnepixel_p21.txt) |
-|  | 65 | ohnePixel | Pixel's wild shout in #GTA6 launch stream | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1730_s065_ohnepixel_p20.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1730_s065_ohnepixel_p20.txt) |
-|  | 63 | ohnePixel | Pixel goes supersonic on launch day #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1713_s063_ohnepixel_p18.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1713_s063_ohnepixel_p18.txt) |
-|  | 63 | ohnePixel | #GTA6 Pixel confronts a creepy rock on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1703_s063_ohnepixel_p16.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1703_s063_ohnepixel_p16.txt) |
-|  | 61 | ohnePixel | Pixel chases cash with a sexy car #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1759_s061_ohnepixel_p24.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1759_s061_ohnepixel_p24.txt) |
-|  | 60 | Nick Eh 30 | #GTA6 Nick vs. Crypto Scammer Chaos | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1700_s060_nickeh30_p08.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1700_s060_nickeh30_p08.txt) |
-|  | 55 | ohnePixel | Pixel: "What up fuck Jason" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1756_s055_ohnepixel_p23.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1756_s055_ohnepixel_p23.txt) |
-|  | 54 | Nick Eh 30 | #GTA6 Crazy Road Chaos on Launch Day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1759_s054_nickeh30_p14.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1759_s054_nickeh30_p14.txt) |
-|  | 49 | Nick Eh 30 | Nick's deadly car stunt #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1722_s049_nickeh30_p10.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1722_s049_nickeh30_p10.txt) |
-|  | 45 | Nick Eh 30 | Nick brings F1 legends to #GTA6 Vice City! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1744_s045_nickeh30_p12.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1744_s045_nickeh30_p12.txt) |
-|  | 44 | Nick Eh 30 | Nick: "We're totally crying" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1751_s044_nickeh30_p13.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1751_s044_nickeh30_p13.txt) |
-|  | 39 | Nick Eh 30 | #GTA6 Nick lands a plane and heads for Times Square! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1712_s039_nickeh30_p09.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1712_s039_nickeh30_p09.txt) |
-|  | 35 | Nick Eh 30 | Nick: "I love Monica" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1734_s035_nickeh30_p11.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1734_s035_nickeh30_p11.txt) |
