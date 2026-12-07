@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 07 Dec 2026 10:51 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 07 Dec 2026 11:01 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -13,6 +13,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 73 | MontanaBlack | #GTA6 Monte sieht plötzlich einen toten NPC – was geht hier ab? | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1048_s073_montanablack88_p11.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1048_s073_montanablack88_p11.txt) |
 | 🔥 **POST THESE** | 71 | MontanaBlack | Monte verliert die Fassung #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1011_s071_montanablack88_p05.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1011_s071_montanablack88_p05.txt) |
 |  | 68 | MontanaBlack | Monte erlebt ein verrücktes NPC-Event #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1045_s068_montanablack88_p12.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1045_s068_montanablack88_p12.txt) |
+|  | 67 | MontanaBlack | #GTA6 Monte kämpft mit fehlenden Leben – Chaos beginnt | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1055_s067_montanablack88_p13.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1055_s067_montanablack88_p13.txt) |
 |  | 66 | MontanaBlack | #GTA6 Motorschaden im Start-Stream – Monte bleibt stecken | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1021_s066_montanablack88_p07.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1021_s066_montanablack88_p07.txt) |
 |  | 65 | MontanaBlack | Monte kämpft mit Kofferraum‑Problem #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1039_s065_montanablack88_p09.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1039_s065_montanablack88_p09.txt) |
 |  | 65 | MontanaBlack | Monte verliert seine Waffen – #GTA6 Chaos | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1028_s065_montanablack88_p08.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1028_s065_montanablack88_p08.txt) |
