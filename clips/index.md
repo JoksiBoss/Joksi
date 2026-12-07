@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 07 Dec 2026 14:06 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 07 Dec 2026 14:07 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 07/12/2026 14:00–15:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 73 | MontanaBlack | Monte entdeckt das Manhand‑Easter‑Egg #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1405_s073_montanablack88_p49.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1405_s073_montanablack88_p49.txt) |
 
 ### 07/12/2026 13:00–14:00 CET
 
@@ -964,22 +970,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 54 | Nick Eh 30 | #GTA6 Chaos: Nick forced to restart from scratch | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2023_s054_nickeh30_p28.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2023_s054_nickeh30_p28.txt) |
 |  | 50 | Nick Eh 30 | Nick: "Wow that's a beautiful place" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2041_s050_nickeh30_p30.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2041_s050_nickeh30_p30.txt) |
 |  | 48 | ohnePixel | Pixel loves GTA 6’s carefree vibe #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-2013_s048_ohnepixel_p40.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-2013_s048_ohnepixel_p40.txt) |
-
-### 29/11/2026 19:00–20:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 69 | ohnePixel | Pixel’s Character Pick Challenge #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1945_s069_ohnepixel_p35.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1945_s069_ohnepixel_p35.txt) |
-| 🔥 **POST THESE** | 64 | ohnePixel | Pixel’s Launch Day Chaos #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1942_s064_ohnepixel_p36.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1942_s064_ohnepixel_p36.txt) |
-| 🔥 **POST THESE** | 63 | ohnePixel | Pixel's chaotic chat moment #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1935_s063_ohnepixel_p34.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1935_s063_ohnepixel_p34.txt) |
-|  | 62 | Nick Eh 30 | Nick's near‑death lockout #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1959_s062_nickeh30_p26.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1959_s062_nickeh30_p26.txt) |
-|  | 61 | ohnePixel | Pixel Chooses the Ride Side #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1952_s061_ohnepixel_p37.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1952_s061_ohnepixel_p37.txt) |
-|  | 61 | Nick Eh 30 | #GTA6 Glitchy Boat Walk - Nick's First Experiment | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1923_s061_nickeh30_p22.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1923_s061_nickeh30_p22.txt) |
-|  | 60 | Nick Eh 30 | #GTA6 Nick hits a roadblock trying to leave town | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1946_s060_nickeh30_p25.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1946_s060_nickeh30_p25.txt) |
-|  | 59 | Nick Eh 30 | #GTA6 Wild Chase Gone Wrong | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1940_s059_nickeh30_p24.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1940_s059_nickeh30_p24.txt) |
-|  | 59 | ohnePixel | Pixel’s grind session explodes #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1926_s059_ohnepixel_p33.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1926_s059_ohnepixel_p33.txt) |
-|  | 57 | ohnePixel | Pixel's hiring spree #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1901_s057_ohnepixel_p31.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1901_s057_ohnepixel_p31.txt) |
-|  | 55 | Nick Eh 30 | #GTA6 Nick faces a risky rooftop promotion | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1933_s055_nickeh30_p23.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1933_s055_nickeh30_p23.txt) |
-|  | 54 | ohnePixel | Pixel's final push #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1908_s054_ohnepixel_p32.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1908_s054_ohnepixel_p32.txt) |
-|  | 48 | Nick Eh 30 | #GTA6 Bridge Lift Experiment Gone Wild | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1908_s048_nickeh30_p21.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1908_s048_nickeh30_p21.txt) |
-|  | 38 | ohnePixel | Pixel's Craziest Crash Yet #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1958_s038_ohnepixel_p38.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1958_s038_ohnepixel_p38.txt) |
