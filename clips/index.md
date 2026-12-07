@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 07 Dec 2026 13:41 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 07 Dec 2026 13:50 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -11,7 +11,8 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 79 | MontanaBlack | Monte testet, ob 6 Sterne noch weggehen #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1312_s079_montanablack88_p38.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1312_s079_montanablack88_p38.txt) |
 | 🔥 **POST THESE** | 73 | MontanaBlack | Monte jagt die Polizei im Clone‑Bunker #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1335_s073_montanablack88_p42.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1335_s073_montanablack88_p42.txt) |
-| 🔥 **POST THESE** | 71 | MontanaBlack | Monte knackt den Bunker – #GTA6 Launch-Drama | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1310_s071_montanablack88_p39.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1310_s071_montanablack88_p39.txt) |
+| 🔥 **POST THESE** | 71 | MontanaBlack | #GTA6: Monte geht los im sauerwiese Eck | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1346_s071_montanablack88_p44.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1346_s071_montanablack88_p44.txt) |
+|  | 71 | MontanaBlack | Monte knackt den Bunker – #GTA6 Launch-Drama | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1310_s071_montanablack88_p39.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1310_s071_montanablack88_p39.txt) |
 |  | 67 | MontanaBlack | Monte zählt runter und feiert den Sieg im Clone‑Bunker #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1330_s067_montanablack88_p43.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1330_s067_montanablack88_p43.txt) |
 |  | 66 | MontanaBlack | Monte testet den Clone‑Bunker: Alien‑Feuer & Scar‑Face‑Exxon #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1322_s066_montanablack88_p40.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1322_s066_montanablack88_p40.txt) |
 |  | 61 | MontanaBlack | Geheimer Clone‑Bunker entdeckt #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1321_s061_montanablack88_p41.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1321_s061_montanablack88_p41.txt) |
