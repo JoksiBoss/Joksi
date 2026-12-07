@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 07 Dec 2026 10:01 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 07 Dec 2026 10:10 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 07/12/2026 10:00–11:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 78 | MontanaBlack | Monte fragt die Community: Wer ist der echte Poolpisser? #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1006_s078_montanablack88_p04.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1006_s078_montanablack88_p04.txt) |
 
 ### 07/12/2026 09:00–10:00 CET
 
@@ -973,28 +979,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 48 | Nick Eh 30 | Nick finds a beach meme goldmine #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1623_s048_nickeh30_p04.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1623_s048_nickeh30_p04.txt) |
 |  | 47 | MontanaBlack | Monte genießt den Sonntag im #GTA6 Stream | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1606_s047_montanablack88_p62.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1606_s047_montanablack88_p62.txt) |
 |  | 41 | ohnePixel | #GTA6 Pixel's busted Porsche quest | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1622_s041_ohnepixel_p12.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1622_s041_ohnepixel_p12.txt) |
-
-### 29/11/2026 15:00–16:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 78 | MontanaBlack | Monte fragt nach echten Autonamen #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1545_s078_montanablack88_p56.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1545_s078_montanablack88_p56.txt) |
-| 🔥 **POST THESE** | 76 | MontanaBlack | Monte entdeckt ein Rätsel – #GTA6 Live-Stream Moment | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1557_s076_montanablack88_p60.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1557_s076_montanablack88_p60.txt) |
-| 🔥 **POST THESE** | 74 | MontanaBlack | Monte liebt das grüne Gefährt #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1536_s074_montanablack88_p57.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1536_s074_montanablack88_p57.txt) |
-|  | 73 | MontanaBlack | #GTA6: Monte sucht nach Raketenwerfern – Chaos im Vice City | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1520_s073_montanablack88_p52.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1520_s073_montanablack88_p52.txt) |
-|  | 71 | MontanaBlack | Monte entdeckt versteckte Items in engen Gängen #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1508_s071_montanablack88_p50.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1508_s071_montanablack88_p50.txt) |
-|  | 69 | MontanaBlack | Monte verliert seinen Truck – Chaos in Vice City #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1528_s069_montanablack88_p54.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1528_s069_montanablack88_p54.txt) |
-|  | 69 | MontanaBlack | Monte’s verrückter Moment im Launch von #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1513_s069_montanablack88_p51.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1513_s069_montanablack88_p51.txt) |
-|  | 69 | ohnePixel | #GTA6 Pixel's spoiler dilemma on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1501_s069_ohnepixel_p04.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1501_s069_ohnepixel_p04.txt) |
-|  | 68 | MontanaBlack | Monte entdeckt eine coole Mission #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1549_s068_montanablack88_p58.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1549_s068_montanablack88_p58.txt) |
-|  | 68 | MontanaBlack | Monte erlebt die lustigste Mission #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1548_s068_montanablack88_p59.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1548_s068_montanablack88_p59.txt) |
-|  | 67 | MontanaBlack | Monte findet Dinks' Garage im #GTA6 Stream | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1559_s067_montanablack88_p61.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1559_s067_montanablack88_p61.txt) |
-|  | 67 | ohnePixel | #GTA6 glitch chaos on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1545_s067_ohnepixel_p08.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1545_s067_ohnepixel_p08.txt) |
-|  | 67 | MontanaBlack | Monte knackt ein Rätsel wie ein MLG-Pro #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1534_s067_montanablack88_p55.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1534_s067_montanablack88_p55.txt) |
-|  | 66 | MontanaBlack | Monte lässt das gegnerische Auto fliehen #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1518_s066_montanablack88_p53.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261129/20261129-1518_s066_montanablack88_p53.txt) |
-|  | 64 | ohnePixel | #GTA6 Pixel's downtown dash goes wild! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1521_s064_ohnepixel_p06.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1521_s064_ohnepixel_p06.txt) |
-|  | 57 | Nick Eh 30 | #GTA6 Explosion Test Goes Wrong – Chain Reaction? | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1549_s057_nickeh30_p01.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1549_s057_nickeh30_p01.txt) |
-|  | 56 | ohnePixel | #GTA6 Door Drama: Pixel's Intense Confrontation | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1535_s056_ohnepixel_p07.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1535_s056_ohnepixel_p07.txt) |
-|  | 56 | ohnePixel | #GTA6 Pixel's downtown getaway on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1516_s056_ohnepixel_p05.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1516_s056_ohnepixel_p05.txt) |
-|  | 51 | ohnePixel | Pixel: "Got him in the helmet" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1550_s051_ohnepixel_p09.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-1550_s051_ohnepixel_p09.txt) |
-|  | 50 | Nick Eh 30 | Nick discovers a secret spot on launch day #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1558_s050_nickeh30_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-1558_s050_nickeh30_p02.txt) |
