@@ -10,6 +10,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 87 | MontanaBlack | Monte verliert den Bunker – #GTA6 Chaos live | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1206_s087_montanablack88_p26.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1206_s087_montanablack88_p26.txt) |
+| 🔥 **POST THESE** | 65 | MontanaBlack | Monte kämpft mit dem Bunker – #GTA6 Chaos live | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1209_s065_montanablack88_p27.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1209_s065_montanablack88_p27.txt) |
 
 ### 07/12/2026 11:00–12:00 CET
 
