@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 07 Dec 2026 10:31 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 07 Dec 2026 10:40 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -12,6 +12,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 78 | MontanaBlack | Monte fragt die Community: Wer ist der echte Poolpisser? #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1006_s078_montanablack88_p04.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1006_s078_montanablack88_p04.txt) |
 | 🔥 **POST THESE** | 71 | MontanaBlack | Monte verliert die Fassung #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1011_s071_montanablack88_p05.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1011_s071_montanablack88_p05.txt) |
 | 🔥 **POST THESE** | 66 | MontanaBlack | #GTA6 Motorschaden im Start-Stream – Monte bleibt stecken | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1021_s066_montanablack88_p07.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1021_s066_montanablack88_p07.txt) |
+|  | 65 | MontanaBlack | Monte kämpft mit Kofferraum‑Problem #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1039_s065_montanablack88_p09.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1039_s065_montanablack88_p09.txt) |
 |  | 65 | MontanaBlack | Monte verliert seine Waffen – #GTA6 Chaos | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1028_s065_montanablack88_p08.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1028_s065_montanablack88_p08.txt) |
 |  | 62 | MontanaBlack | Monte findet den Waffenladen? #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1015_s062_montanablack88_p06.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1015_s062_montanablack88_p06.txt) |
 
