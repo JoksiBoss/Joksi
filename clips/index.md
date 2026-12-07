@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 07 Dec 2026 09:50 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 07 Dec 2026 10:00 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -9,6 +9,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
+| 🔥 **POST THESE** | 69 | MontanaBlack | #GTA6 Monte spricht über Sicherheit ohne Waffen – Launch Day Talk | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-0950_s069_montanablack88_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-0950_s069_montanablack88_p02.txt) |
 | 🔥 **POST THESE** | 54 | MontanaBlack | Monte fragt nach Sicherheit ohne Waffen #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-0948_s054_montanablack88_p01.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-0948_s054_montanablack88_p01.txt) |
 
 ### 06/12/2026 09:00–10:00 CET
