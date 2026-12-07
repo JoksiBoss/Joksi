@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 07 Dec 2026 12:50 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 07 Dec 2026 13:00 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -17,6 +17,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 65 | MontanaBlack | Monte kämpft mit dem Bunker – #GTA6 Chaos live | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1209_s065_montanablack88_p27.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1209_s065_montanablack88_p27.txt) |
 |  | 63 | MontanaBlack | #GTA6 Chaos: Gegner stürzen sich auf den Hubschrauber | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1236_s063_montanablack88_p32.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1236_s063_montanablack88_p32.txt) |
 |  | 62 | MontanaBlack | Monte plant Nudeln & ein Hamburg-Event #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1234_s062_montanablack88_p33.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1234_s062_montanablack88_p33.txt) |
+|  | 59 | MontanaBlack | Monte: "Sie ist dickköpfige und wär es im Recht" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1253_s059_montanablack88_p35.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1253_s059_montanablack88_p35.txt) |
 |  | 55 | MontanaBlack | Monte kann es nicht glauben in GTA 6 #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1212_s055_montanablack88_p29.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1212_s055_montanablack88_p29.txt) |
 
 ### 07/12/2026 11:00–12:00 CET
