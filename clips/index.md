@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 07 Dec 2026 11:10 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 07 Dec 2026 11:11 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -10,6 +10,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 82 | MontanaBlack | Monte's Chaos: Das Auto bleibt liegen! #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1100_s082_montanablack88_p15.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1100_s082_montanablack88_p15.txt) |
+| 🔥 **POST THESE** | 68 | MontanaBlack | #GTA6 Chaos: Monte verfehlt beim ersten Schuss | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1101_s068_montanablack88_p16.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261207/20261207-1101_s068_montanablack88_p16.txt) |
 
 ### 07/12/2026 10:00–11:00 CET
 
