@@ -286,7 +286,7 @@ class Clipper:
                     log(f"[ai] lead-in transcription failed: {e!r}")
             lead_text = self.session.lead_text(clip_t0 - CONTEXT_S, clip_t0)
             clip_text = " ".join(s["text"] for s in segs)
-            res = ai.generate(self.c["short"], story.day_number(), clip_text, lead_text,
+            res = ai.generate(self.c["short"] + (f" ({self.c['pronouns']})" if self.c.get("pronouns") else ""), story.day_number(), clip_text, lead_text,
                               self.session.summaries(), self.session.storyline, language=self.c.get("language", ""))
             self.session.ai_used(t_wall)
             self.session.save()

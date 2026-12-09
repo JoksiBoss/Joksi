@@ -49,6 +49,20 @@ creators:
     hashtags: ["#ohnePixel"]
     facecam: [0.08, 0.62, 0.33, 1.0]   # stacked layout: facecam box (x0, y0, x1, y1 as fractions of the stream), checked 27.11
 
+  - id: missmikkaa
+    name: MissMikkaa
+    short: Mikkaa
+    pronouns: "she/her"               # female streamer — AI must write she/her
+    platform: twitch
+    channel: missmikkaa
+    permission: "direct"              # Teodor has permission (09.12)
+    sponsored: false
+    enabled: true                     # clip live when she streams GTA 6
+    account: 1                        # GTA 6 Account 1 = Metricool brand "Vice City Clipz"
+    game: "GTA 6"
+    hashtags: ["#MissMikkaa"]
+    # facecam: TODO — find position from the first clip
+
   - id: ishowspeed
     name: IShowSpeed
     short: Speed
