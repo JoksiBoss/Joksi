@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 09 Dec 2026 21:56 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 09 Dec 2026 21:57 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -11,7 +11,8 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 88 | Adriana Chechik | Nighttime construction mystery #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2156_s088_adrianachechik_p16.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2156_s088_adrianachechik_p16.txt) |
 | 🔥 **POST THESE** | 88 | Adriana Chechik | #GTA6 Launch Day: Adriana's Unexpected Pizza Twist | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2156_s088_adrianachechik_p17.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2156_s088_adrianachechik_p17.txt) |
-| 🔥 **POST THESE** | 88 | Adriana Chechik | #GTA6 New ride, bank mission start | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2155_s088_adrianachechik_p15.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2155_s088_adrianachechik_p15.txt) |
+| 🔥 **POST THESE** | 88 | Adriana Chechik | #GTA6 Beach chaos erupts with a surprise furry! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2156_s088_adrianachechik_p18.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2156_s088_adrianachechik_p18.txt) |
+|  | 88 | Adriana Chechik | #GTA6 New ride, bank mission start | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2155_s088_adrianachechik_p15.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2155_s088_adrianachechik_p15.txt) |
 |  | 88 | Adriana Chechik | #GTA6 chaotic chase and choking surprise | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2154_s088_adrianachechik_p11.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2154_s088_adrianachechik_p11.txt) |
 |  | 88 | Adriana Chechik | #GTA6 Ocean View Hotel reveals crazy sights | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2154_s088_adrianachechik_p12.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2154_s088_adrianachechik_p12.txt) |
 |  | 88 | Adriana Chechik | #GTA6 Beach encounter goes off‑script | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2154_s088_adrianachechik_p13.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2154_s088_adrianachechik_p13.txt) |
