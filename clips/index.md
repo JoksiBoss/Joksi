@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 09 Dec 2026 23:48 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 09 Dec 2026 23:58 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -18,6 +18,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 63 | MissMikkaa | #GTA6 Glitch Talk in the Green House! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2310_s063_missmikkaa_p08.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2310_s063_missmikkaa_p08.txt) |
 |  | 62 | MissMikkaa | #GTA6 Glitchy Talk in the Green House | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2345_s062_missmikkaa_p15.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2345_s062_missmikkaa_p15.txt) |
 |  | 62 | MissMikkaa | #GTA6 Green House Iron Hunt | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2315_s062_missmikkaa_p09.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2315_s062_missmikkaa_p09.txt) |
+|  | 60 | MissMikkaa | #GTA6 Mystery: Mikkaa grills Brenda on her wild record | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2348_s060_missmikkaa_p16.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2348_s060_missmikkaa_p16.txt) |
 |  | 60 | MissMikkaa | #GTA6 Glitchy Green House Talk! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2306_s060_missmikkaa_p07.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2306_s060_missmikkaa_p07.txt) |
 
 ### 09/12/2026 22:00–23:00 CET
