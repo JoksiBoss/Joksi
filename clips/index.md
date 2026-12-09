@@ -22,6 +22,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 88 | Adriana Chechik | Unexpected glitch surprise #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2150_s088_adrianachechik_p04.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2150_s088_adrianachechik_p04.txt) |
 |  | 88 | Adriana Chechik | #GTA6 Stream Start: Adriana’s camera check gets praised | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2149_s088_adrianachechik_p01.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2149_s088_adrianachechik_p01.txt) |
 |  | 83 | Adriana Chechik | #GTA6 Launch Day Shock: Unexpected Glitch! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2149_s083_adrianachechik_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2149_s083_adrianachechik_p02.txt) |
+|  | 72 | Adriana Chechik | #GTA6 Hotel promo reveals budget submarine stage | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2155_s072_adrianachechik_p14.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2155_s072_adrianachechik_p14.txt) |
 
 ### 07/12/2026 14:00–15:00 CET
 
