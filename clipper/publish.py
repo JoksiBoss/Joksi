@@ -50,7 +50,8 @@ def get_or_create_release(tag, title, body=""):
                                                        "target_commitish": os.environ.get("GITHUB_SHA") or "main"})
     if r.status_code == 422:  # created concurrently
         return gh("GET", f"/repos/{repo()}/releases/tags/{tag}").json()
-    r.raise_for_status()
+    if r.status_code >= 300:
+        raise RuntimeError(f"create release {tag} failed {r.status_code}: {r.text[:400]}")
     log(f"[publish] created release {tag}")
     return r.json()
 
