@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 10 Dec 2026 00:08 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 10 Dec 2026 00:12 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 10/12/2026 00:00–01:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 56 | MissMikkaa | Award Talk: Crimson Desert vs GTA6 #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261210-0011_s056_missmikkaa_p18.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261210-0011_s056_missmikkaa_p18.txt) |
 
 ### 09/12/2026 23:00–00:00 CET
 
@@ -993,18 +999,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 61 | Nick Eh 30 | #GTA6: Relationship Drama Halts Mission Progress | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0028_s061_nickeh30_p59.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0028_s061_nickeh30_p59.txt) |
 |  | 61 | Nick Eh 30 | #GTA6 Tattoo Trouble Live! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0011_s061_nickeh30_p56.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0011_s061_nickeh30_p56.txt) |
 |  | 60 | Nick Eh 30 | Missing bandana mystery #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0014_s060_nickeh30_p57.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0014_s060_nickeh30_p57.txt) |
-
-### 29/11/2026 23:00–00:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 79 | Nick Eh 30 | Ice Cream Power‑Up! #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2305_s079_nickeh30_p49.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2305_s079_nickeh30_p49.txt) |
-| 🔥 **POST THESE** | 66 | ohnePixel | #GTA6 Pixel’s angle test on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-2308_s066_ohnepixel_p62.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-2308_s066_ohnepixel_p62.txt) |
-| 🔥 **POST THESE** | 64 | Nick Eh 30 | #GTA6 Fire Pit Chaos | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2358_s064_nickeh30_p55.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2358_s064_nickeh30_p55.txt) |
-|  | 63 | Nick Eh 30 | #GTA6 Gun frenzy while awaiting Abe's call | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2342_s063_nickeh30_p53.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2342_s063_nickeh30_p53.txt) |
-|  | 62 | ohnePixel | Pixel's near‑wall mishap #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-2318_s062_ohnepixel_p63.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-2318_s062_ohnepixel_p63.txt) |
-|  | 61 | Nick Eh 30 | #GTA6 Outfit Glitch Chaos | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2321_s061_nickeh30_p51.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2321_s061_nickeh30_p51.txt) |
-|  | 55 | Nick Eh 30 | Nick's outfit dilemma #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2330_s055_nickeh30_p52.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2330_s055_nickeh30_p52.txt) |
-|  | 53 | Nick Eh 30 | Nick: "Should I go crazy with it?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2355_s053_nickeh30_p54.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2355_s053_nickeh30_p54.txt) |
-|  | 52 | Nick Eh 30 | #GTA6 Nick's chaotic house hunt | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2314_s052_nickeh30_p50.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261129-2314_s052_nickeh30_p50.txt) |
-|  | 46 | ohnePixel | Pixel's strip club spawn shock #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-2322_s046_ohnepixel_p64.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261129/20261129-2322_s046_ohnepixel_p64.txt) |
