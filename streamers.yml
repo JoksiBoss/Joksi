@@ -207,3 +207,18 @@ creators:
     language: en
     hashtags: ["#NickEh30"]
     facecam: [0.0, 0.14, 0.24, 0.62]   # stacked layout: facecam box (x0, y0, x1, y1 as fractions of the stream), checked 27.11
+
+  # GTA 6 Account 2 (Grand Vice Sity). English streamer, female (she/her). Added 09.12 by Teodor.
+  - id: adrianachechik
+    name: Adriana Chechik
+    short: Adriana
+    platform: twitch
+    channel: adrianachechik_
+    permission: "Teodor added 09.12 (confirm permission before posting)"
+    sponsored: false
+    enabled: true             # clip live when she streams GTA 6
+    account: 2
+    game: "GTA 6"
+    language: en
+    pronouns: "she/her"               # female streamer — AI must write she/her
+    hashtags: ["#AdrianaChechik"]

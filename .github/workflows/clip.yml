@@ -74,6 +74,8 @@ jobs:
     outputs:
       matrix: ${{ steps.m.outputs.matrix }}
       any: ${{ steps.m.outputs.any }}
+      src: ${{ steps.m.outputs.src }}
+      maxm: ${{ steps.m.outputs.maxm }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
@@ -85,7 +87,11 @@ jobs:
           CH="${{ inputs.channel }}"
           # push-started run (Claude edits .github/run-now.txt): only the creator named on its first word
           if [ "${{ github.event_name }}" = "push" ]; then CH=$(awk 'NR==1{print $1}' .github/run-now.txt); fi
-          python scripts/matrix.py "$CH" "${{ inputs.source_url }}"
+          SRC="${{ inputs.source_url }}"; MAXM="${{ inputs.max_minutes }}"
+          # run-now.txt: "<creator> [vod-url] [max-minutes]" -> clip that VOD instead of the live stream
+          if [ "${{ github.event_name }}" = "push" ]; then SRC=$(awk 'NR==1{print $2}' .github/run-now.txt); MAXM=$(awk 'NR==1{print $3}' .github/run-now.txt); fi
+          echo "src=$SRC" >> "$GITHUB_OUTPUT"; echo "maxm=$MAXM" >> "$GITHUB_OUTPUT"
+          python scripts/matrix.py "$CH" "$SRC"
 
   clip:
     needs: setup
@@ -98,7 +104,7 @@ jobs:
       matrix:
         creator: ${{ fromJSON(needs.setup.outputs.matrix) }}
     concurrency:
-      group: clip-${{ matrix.creator }}${{ inputs.source_url != '' && '-test' || '' }}
+      group: clip-${{ matrix.creator }}${{ needs.setup.outputs.src != '' && '-test' || '' }}
       cancel-in-progress: false
     steps:
       - uses: actions/checkout@v5
@@ -114,7 +120,7 @@ jobs:
         run: pip install -q -U -r requirements-light.txt
       - name: Live on GTA VI?
         id: live
-        run: python -m clipper check --creator "${{ matrix.creator }}" --source-url "${{ inputs.source_url }}"
+        run: python -m clipper check --creator "${{ matrix.creator }}" --source-url "${{ needs.setup.outputs.src }}"
       - name: Install ffmpeg + faster-whisper
         if: steps.live.outputs.go == 'true'
         run: |
@@ -131,4 +137,4 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           START_AT: ${{ inputs.start_at }}
-        run: python -m clipper run --creator "${{ matrix.creator }}" --source-url "${{ inputs.source_url }}" --max-minutes "${{ inputs.max_minutes || '10' }}"
+        run: python -m clipper run --creator "${{ matrix.creator }}" --source-url "${{ needs.setup.outputs.src }}" --max-minutes "${{ needs.setup.outputs.maxm || '10' }}"
