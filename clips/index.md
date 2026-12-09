@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 09 Dec 2026 22:12 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 09 Dec 2026 22:38 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -39,6 +39,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 83 | Adriana Chechik | Adriana hides from the cops in GTA 6 #GTA6 #GTA6Leak #GTA6Release | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2206_s083_adrianachechik_p42.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2206_s083_adrianachechik_p42.txt) |
 |  | 83 | Adriana Chechik | GTA 6 Driving Shooting Glitch Causes Chaos #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2205_s083_adrianachechik_p39.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2205_s083_adrianachechik_p39.txt) |
 |  | 83 | Adriana Chechik | GTA 6: Robbery in Heavy Traffic #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2204_s083_adrianachechik_p36.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2204_s083_adrianachechik_p36.txt) |
+|  | 59 | MissMikkaa | Exploring the Greenhouse House at Night #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2231_s059_missmikkaa_p01.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2231_s059_missmikkaa_p01.txt) |
 
 ### 09/12/2026 21:00–22:00 CET
 
