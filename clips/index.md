@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 09 Dec 2026 22:05 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 09 Dec 2026 22:06 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -9,9 +9,10 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
+| 🔥 **POST THESE** | 88 | Adriana Chechik | Adriana checks the payout after a chaotic approach #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2206_s088_adrianachechik_p40.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2206_s088_adrianachechik_p40.txt) |
 | 🔥 **POST THESE** | 88 | Adriana Chechik | Adriana Can't Shoot Her Way Out Of This GTA 6 Robbery #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2205_s088_adrianachechik_p37.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2205_s088_adrianachechik_p37.txt) |
 | 🔥 **POST THESE** | 88 | Adriana Chechik | Adriana's Loot Dilemma in GTA 6 / #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2205_s088_adrianachechik_p38.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2205_s088_adrianachechik_p38.txt) |
-| 🔥 **POST THESE** | 88 | Adriana Chechik | GTA 6: The Laundry Queen's Getaway Prep #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2204_s088_adrianachechik_p35.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2204_s088_adrianachechik_p35.txt) |
+|  | 88 | Adriana Chechik | GTA 6: The Laundry Queen's Getaway Prep #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2204_s088_adrianachechik_p35.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2204_s088_adrianachechik_p35.txt) |
 |  | 88 | Adriana Chechik | Adriana's Heart Rate Spikes #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2203_s088_adrianachechik_p33.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2203_s088_adrianachechik_p33.txt) |
 |  | 88 | Adriana Chechik | Adriana's healing trip goes totally wrong in GTA 6 #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2203_s088_adrianachechik_p34.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2203_s088_adrianachechik_p34.txt) |
 |  | 88 | Adriana Chechik | Adriana explains her new monitor setup for GTA 6 #GTA6 #GTA6Launch #GamingSetup | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2202_s088_adrianachechik_p30.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2202_s088_adrianachechik_p30.txt) |
