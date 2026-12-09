@@ -9,6 +9,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
+| 🔥 **POST THESE** | 88 | Adriana Chechik | Adriana Survives the Bat on a Bike #GTA6 #GTAViceCity #LaunchDay | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2201_s088_adrianachechik_p28.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2201_s088_adrianachechik_p28.txt) |
 | 🔥 **POST THESE** | 88 | Adriana Chechik | #GTA6 Launch Day Chaos: Finding Jason | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2200_s088_adrianachechik_p26.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2200_s088_adrianachechik_p26.txt) |
 | 🔥 **POST THESE** | 88 | Adriana Chechik | Adriana reacts to chat surprise #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2200_s088_adrianachechik_p27.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2200_s088_adrianachechik_p27.txt) |
 
