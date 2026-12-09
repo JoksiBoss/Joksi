@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 09 Dec 2026 21:58 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 09 Dec 2026 21:59 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -9,9 +9,10 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
+| 🔥 **POST THESE** | 88 | Adriana Chechik | Adriana discovers a massive pool #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2158_s088_adrianachechik_p22.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2158_s088_adrianachechik_p22.txt) |
 | 🔥 **POST THESE** | 88 | Adriana Chechik | Crazy tree blocks Adriana in #GTA6 launch | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2157_s088_adrianachechik_p19.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2157_s088_adrianachechik_p19.txt) |
 | 🔥 **POST THESE** | 88 | Adriana Chechik | #GTA6 Furry Chaos Hits Vice City! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2157_s088_adrianachechik_p20.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2157_s088_adrianachechik_p20.txt) |
-| 🔥 **POST THESE** | 88 | Adriana Chechik | Nighttime construction mystery #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2156_s088_adrianachechik_p16.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2156_s088_adrianachechik_p16.txt) |
+|  | 88 | Adriana Chechik | Nighttime construction mystery #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2156_s088_adrianachechik_p16.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2156_s088_adrianachechik_p16.txt) |
 |  | 88 | Adriana Chechik | #GTA6 Launch Day: Adriana's Unexpected Pizza Twist | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2156_s088_adrianachechik_p17.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2156_s088_adrianachechik_p17.txt) |
 |  | 88 | Adriana Chechik | #GTA6 Beach chaos erupts with a surprise furry! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2156_s088_adrianachechik_p18.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2156_s088_adrianachechik_p18.txt) |
 |  | 88 | Adriana Chechik | #GTA6 New ride, bank mission start | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2155_s088_adrianachechik_p15.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2155_s088_adrianachechik_p15.txt) |
