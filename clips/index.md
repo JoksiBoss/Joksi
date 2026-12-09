@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 09 Dec 2026 22:08 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 09 Dec 2026 22:09 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -11,7 +11,8 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 88 | Adriana Chechik | Adriana's First Car Heist? #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2208_s088_adrianachechik_p45.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2208_s088_adrianachechik_p45.txt) |
 | 🔥 **POST THESE** | 88 | Adriana Chechik | Adriana's Weapon Glitch Chaos in GTA 6 / #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2208_s088_adrianachechik_p46.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2208_s088_adrianachechik_p46.txt) |
-| 🔥 **POST THESE** | 88 | Adriana Chechik | Adriana's Climbing Fail in GTA 6 #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2207_s088_adrianachechik_p43.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2207_s088_adrianachechik_p43.txt) |
+| 🔥 **POST THESE** | 88 | Adriana Chechik | Adriana's Gun Store Panic: Weapon Locker Glitch? #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2208_s088_adrianachechik_p47.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2208_s088_adrianachechik_p47.txt) |
+|  | 88 | Adriana Chechik | Adriana's Climbing Fail in GTA 6 #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2207_s088_adrianachechik_p43.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2207_s088_adrianachechik_p43.txt) |
 |  | 88 | Adriana Chechik | Adriana Protects Her Cash From Cops in GTA 6 #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2207_s088_adrianachechik_p44.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2207_s088_adrianachechik_p44.txt) |
 |  | 88 | Adriana Chechik | Adriana checks the payout after a chaotic approach #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2206_s088_adrianachechik_p40.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2206_s088_adrianachechik_p40.txt) |
 |  | 88 | Adriana Chechik | Adriana plans a walk during GTA 6 chaos #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2206_s088_adrianachechik_p41.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2206_s088_adrianachechik_p41.txt) |
