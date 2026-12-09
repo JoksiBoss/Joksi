@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 09 Dec 2026 23:18 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 09 Dec 2026 23:19 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -11,7 +11,8 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 66 | MissMikkaa | Mikkaa’s wild return #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2301_s066_missmikkaa_p06.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2301_s066_missmikkaa_p06.txt) |
 | 🔥 **POST THESE** | 63 | MissMikkaa | #GTA6 Glitch Talk in the Green House! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2310_s063_missmikkaa_p08.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2310_s063_missmikkaa_p08.txt) |
-| 🔥 **POST THESE** | 60 | MissMikkaa | #GTA6 Glitchy Green House Talk! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2306_s060_missmikkaa_p07.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2306_s060_missmikkaa_p07.txt) |
+| 🔥 **POST THESE** | 62 | MissMikkaa | #GTA6 Green House Iron Hunt | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2315_s062_missmikkaa_p09.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2315_s062_missmikkaa_p09.txt) |
+|  | 60 | MissMikkaa | #GTA6 Glitchy Green House Talk! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2306_s060_missmikkaa_p07.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2306_s060_missmikkaa_p07.txt) |
 
 ### 09/12/2026 22:00–23:00 CET
 
