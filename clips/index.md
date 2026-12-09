@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 09 Dec 2026 21:53 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 09 Dec 2026 21:54 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -9,9 +9,10 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
+| 🔥 **POST THESE** | 88 | Adriana Chechik | #GTA6 chaotic chase and choking surprise | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2154_s088_adrianachechik_p11.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2154_s088_adrianachechik_p11.txt) |
 | 🔥 **POST THESE** | 88 | Adriana Chechik | #GTA6 Beach Hunt on Day 1 Stream Kickoff | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2153_s088_adrianachechik_p09.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2153_s088_adrianachechik_p09.txt) |
 | 🔥 **POST THESE** | 88 | Adriana Chechik | #GTA6: Burnt Beast Dilemma in Vice City | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2153_s088_adrianachechik_p10.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2153_s088_adrianachechik_p10.txt) |
-| 🔥 **POST THESE** | 88 | Adriana Chechik | #GTA6 Hotel Heist Plans Unfold | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2152_s088_adrianachechik_p07.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2152_s088_adrianachechik_p07.txt) |
+|  | 88 | Adriana Chechik | #GTA6 Hotel Heist Plans Unfold | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2152_s088_adrianachechik_p07.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2152_s088_adrianachechik_p07.txt) |
 |  | 88 | Adriana Chechik | #GTA6 Hungry moments at the hotel garage | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2152_s088_adrianachechik_p08.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2152_s088_adrianachechik_p08.txt) |
 |  | 88 | Adriana Chechik | #GTA6 Glitch Madness & Audio Test | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2151_s088_adrianachechik_p05.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2151_s088_adrianachechik_p05.txt) |
 |  | 88 | Adriana Chechik | Adriana's Fashion Fail in GTA 6 Launch #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2151_s088_adrianachechik_p06.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261209/20261209-2151_s088_adrianachechik_p06.txt) |
