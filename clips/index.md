@@ -10,6 +10,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 66 | MissMikkaa | Mikkaa’s wild return #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2301_s066_missmikkaa_p06.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2301_s066_missmikkaa_p06.txt) |
+| 🔥 **POST THESE** | 60 | MissMikkaa | #GTA6 Glitchy Green House Talk! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2306_s060_missmikkaa_p07.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2306_s060_missmikkaa_p07.txt) |
 
 ### 09/12/2026 22:00–23:00 CET
 
