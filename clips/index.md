@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 09 Dec 2026 23:38 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 09 Dec 2026 23:48 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -10,8 +10,9 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 84 | MissMikkaa | Cheesy tattoo reveal in glitchy house #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2324_s084_missmikkaa_p10.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2324_s084_missmikkaa_p10.txt) |
+| 🔥 **POST THESE** | 77 | MissMikkaa | #GTA6 Surprise Guest in the Glitchy Green House | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2347_s077_missmikkaa_p14.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2347_s077_missmikkaa_p14.txt) |
 | 🔥 **POST THESE** | 68 | MissMikkaa | #GTA6 Green House Glitch: Arrest Rumor? | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2326_s068_missmikkaa_p11.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2326_s068_missmikkaa_p11.txt) |
-| 🔥 **POST THESE** | 66 | MissMikkaa | #GTA6 Puppy Encounter in the Green House | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2331_s066_missmikkaa_p12.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2331_s066_missmikkaa_p12.txt) |
+|  | 66 | MissMikkaa | #GTA6 Puppy Encounter in the Green House | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2331_s066_missmikkaa_p12.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2331_s066_missmikkaa_p12.txt) |
 |  | 66 | MissMikkaa | Mikkaa’s wild return #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2301_s066_missmikkaa_p06.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2301_s066_missmikkaa_p06.txt) |
 |  | 63 | MissMikkaa | #GTA6 Music Surprise Leaves Mikkaa Stunned | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2329_s063_missmikkaa_p13.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2329_s063_missmikkaa_p13.txt) |
 |  | 63 | MissMikkaa | #GTA6 Glitch Talk in the Green House! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2310_s063_missmikkaa_p08.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/missmikkaa-20261209/20261209-2310_s063_missmikkaa_p08.txt) |
