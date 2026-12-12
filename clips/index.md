@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 12 Dec 2026 06:00 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 12 Dec 2026 06:10 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 12/12/2026 06:00–07:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 69 | Adriana Chechik | #GTA6: ATM to Aliens in Vice City | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0601_s069_adrianachechik_p12.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0601_s069_adrianachechik_p12.txt) |
 
 ### 12/12/2026 05:00–06:00 CET
 
@@ -991,14 +997,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 52 | Nick Eh 30 | Mendez's Unexpected Switch #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0223_s052_nickeh30_p72.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0223_s052_nickeh30_p72.txt) |
 |  | 48 | Nick Eh 30 | Nick Can'T Believe What Just Happened #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0227_s048_nickeh30_p73.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0227_s048_nickeh30_p73.txt) |
 |  | 44 | Nick Eh 30 | #GTA6 Launch Day Celebration: Thank You Fans! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-0233_s044_nickeh30_p01.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-0233_s044_nickeh30_p01.txt) |
-
-### 30/11/2026 01:00–02:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 62 | Nick Eh 30 | #GTA6 Live: Nick faces a tense showdown | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0147_s062_nickeh30_p68.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0147_s062_nickeh30_p68.txt) |
-| 🔥 **POST THESE** | 61 | Nick Eh 30 | #GTA6 Escape Panic – Jailbreak Mayhem | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0114_s061_nickeh30_p64.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0114_s061_nickeh30_p64.txt) |
-| 🔥 **POST THESE** | 60 | Nick Eh 30 | #GTA6 Unexpected boring ending reaction | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0149_s060_nickeh30_p69.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0149_s060_nickeh30_p69.txt) |
-|  | 48 | Nick Eh 30 | #GTA6 Parachute Drop Replay Shocks Nick | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0144_s048_nickeh30_p67.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0144_s048_nickeh30_p67.txt) |
-|  | 48 | Nick Eh 30 | #GTA6 Parachute Chaos – Who's Got a Plan? | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0125_s048_nickeh30_p65.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0125_s048_nickeh30_p65.txt) |
-|  | 45 | Nick Eh 30 | #GTA6 frantic rescue attempt! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0134_s045_nickeh30_p66.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0134_s045_nickeh30_p66.txt) |
