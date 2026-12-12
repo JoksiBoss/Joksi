@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 10 Dec 2026 00:12 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 12 Dec 2026 05:10 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 12/12/2026 05:00–06:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 62 | Adriana Chechik | Adriana's first GTA6 launch day reaction #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0500_s062_adrianachechik_p01.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0500_s062_adrianachechik_p01.txt) |
 
 ### 10/12/2026 00:00–01:00 CET
 
@@ -986,16 +992,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 48 | Nick Eh 30 | #GTA6 Parachute Drop Replay Shocks Nick | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0144_s048_nickeh30_p67.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0144_s048_nickeh30_p67.txt) |
 |  | 48 | Nick Eh 30 | #GTA6 Parachute Chaos – Who's Got a Plan? | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0125_s048_nickeh30_p65.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0125_s048_nickeh30_p65.txt) |
 |  | 45 | Nick Eh 30 | #GTA6 frantic rescue attempt! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0134_s045_nickeh30_p66.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0134_s045_nickeh30_p66.txt) |
-
-### 30/11/2026 00:00–01:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 74 | Nick Eh 30 | #GTA6: Mission halted by weird relationship requirement | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0026_s074_nickeh30_p58.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0026_s074_nickeh30_p58.txt) |
-| 🔥 **POST THESE** | 69 | Nick Eh 30 | #GTA6 Unexpected backup during tense showdown | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0053_s069_nickeh30_p62.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0053_s069_nickeh30_p62.txt) |
-| 🔥 **POST THESE** | 66 | Nick Eh 30 | #GTA6: Prisoner Saves the Day as Prosecutor Arrives | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0044_s066_nickeh30_p60.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0044_s066_nickeh30_p60.txt) |
-|  | 61 | Nick Eh 30 | #GTA6 Handcuff Hustle – Nick's Wild Escort Turn | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0058_s061_nickeh30_p63.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0058_s061_nickeh30_p63.txt) |
-|  | 61 | Nick Eh 30 | #GTA6: Nick questions Mendez’s motives | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0046_s061_nickeh30_p61.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0046_s061_nickeh30_p61.txt) |
-|  | 61 | Nick Eh 30 | #GTA6: Relationship Drama Halts Mission Progress | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0028_s061_nickeh30_p59.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0028_s061_nickeh30_p59.txt) |
-|  | 61 | Nick Eh 30 | #GTA6 Tattoo Trouble Live! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0011_s061_nickeh30_p56.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0011_s061_nickeh30_p56.txt) |
-|  | 60 | Nick Eh 30 | Missing bandana mystery #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0014_s060_nickeh30_p57.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0014_s060_nickeh30_p57.txt) |
