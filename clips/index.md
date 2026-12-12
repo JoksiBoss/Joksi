@@ -10,6 +10,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 69 | Adriana Chechik | #GTA6 Launch Day: Adriana dives in live | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0514_s069_adrianachechik_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0514_s069_adrianachechik_p02.txt) |
+| 🔥 **POST THESE** | 64 | Adriana Chechik | #GTA6 Launch Day: Adriana’s PS5 shoutout | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0517_s064_adrianachechik_p03.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0517_s064_adrianachechik_p03.txt) |
 | 🔥 **POST THESE** | 62 | Adriana Chechik | Adriana's first GTA6 launch day reaction #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0500_s062_adrianachechik_p01.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0500_s062_adrianachechik_p01.txt) |
 
 ### 10/12/2026 00:00–01:00 CET
