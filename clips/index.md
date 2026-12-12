@@ -11,7 +11,8 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 69 | Adriana Chechik | #GTA6: ATM to Aliens in Vice City | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0601_s069_adrianachechik_p12.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0601_s069_adrianachechik_p12.txt) |
 | 🔥 **POST THESE** | 67 | Adriana Chechik | Adriana’s alien chase in #GTA6 launch day chaos | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0617_s067_adrianachechik_p14.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0617_s067_adrianachechik_p14.txt) |
-| 🔥 **POST THESE** | 60 | Adriana Chechik | #GTA6 La Perla ATM snack surprise | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0604_s060_adrianachechik_p13.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0604_s060_adrianachechik_p13.txt) |
+| 🔥 **POST THESE** | 65 | Adriana Chechik | #GTA6 Launch Day Panic Moment | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0613_s065_adrianachechik_p15.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0613_s065_adrianachechik_p15.txt) |
+|  | 60 | Adriana Chechik | #GTA6 La Perla ATM snack surprise | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0604_s060_adrianachechik_p13.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0604_s060_adrianachechik_p13.txt) |
 
 ### 12/12/2026 05:00–06:00 CET
 
