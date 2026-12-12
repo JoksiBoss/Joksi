@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 12 Dec 2026 07:00 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 12 Dec 2026 07:10 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 12/12/2026 07:00–08:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 70 | Adriana Chechik | #GTA6 Launch Day: Chimps Gone Wild | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0704_s070_adrianachechik_p24.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0704_s070_adrianachechik_p24.txt) |
 
 ### 12/12/2026 06:00–07:00 CET
 
@@ -998,13 +1004,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 67 | ohnePixel | #GTA6 Pixel’s hidden area surprise call | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1548_s067_ohnepixel_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1548_s067_ohnepixel_p02.txt) |
 | 🔥 **POST THESE** | 67 | ohnePixel | Pixel discovers a secret near the resort #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1546_s067_ohnepixel_p01.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1546_s067_ohnepixel_p01.txt) |
 | 🔥 **POST THESE** | 60 | ohnePixel | Pixel’s mysterious phone call hints at a moon mission #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1557_s060_ohnepixel_p03.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1557_s060_ohnepixel_p03.txt) |
-
-### 30/11/2026 02:00–03:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 68 | Nick Eh 30 | #GTA6 Parachute Drop Check – Are they all good? | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0212_s068_nickeh30_p71.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0212_s068_nickeh30_p71.txt) |
-| 🔥 **POST THESE** | 63 | Nick Eh 30 | #GTA6 Bad ending surprise! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0201_s063_nickeh30_p70.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0201_s063_nickeh30_p70.txt) |
-|  | 52 | Nick Eh 30 | Mendez's Unexpected Switch #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0223_s052_nickeh30_p72.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0223_s052_nickeh30_p72.txt) |
-|  | 48 | Nick Eh 30 | Nick Can'T Believe What Just Happened #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0227_s048_nickeh30_p73.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261129/20261130-0227_s048_nickeh30_p73.txt) |
-|  | 44 | Nick Eh 30 | #GTA6 Launch Day Celebration: Thank You Fans! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-0233_s044_nickeh30_p01.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-0233_s044_nickeh30_p01.txt) |
