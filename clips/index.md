@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 12 Dec 2026 07:10 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 12 Dec 2026 07:18 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -10,7 +10,8 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 70 | Adriana Chechik | #GTA6 Launch Day: Chimps Gone Wild | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0704_s070_adrianachechik_p24.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0704_s070_adrianachechik_p24.txt) |
-| 🔥 **POST THESE** | 59 | Adriana Chechik | #GTA6 Launch Day Chaos: Forklift vs. Chimp Rescue | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0708_s059_adrianachechik_p25.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0708_s059_adrianachechik_p25.txt) |
+| 🔥 **POST THESE** | 64 | Adriana Chechik | #GTA6 Launch Day Chaos: Dental Woes & Nausea | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0713_s064_adrianachechik_p26.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0713_s064_adrianachechik_p26.txt) |
+|  | 59 | Adriana Chechik | #GTA6 Launch Day Chaos: Forklift vs. Chimp Rescue | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0708_s059_adrianachechik_p25.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0708_s059_adrianachechik_p25.txt) |
 
 ### 12/12/2026 06:00–07:00 CET
 
