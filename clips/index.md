@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 12 Dec 2026 05:30 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 12 Dec 2026 05:40 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -10,8 +10,9 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 69 | Adriana Chechik | #GTA6 Launch Day: Adriana dives in live | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0514_s069_adrianachechik_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0514_s069_adrianachechik_p02.txt) |
+| 🔥 **POST THESE** | 64 | Adriana Chechik | Adriana’s art‑style wonder on #GTA6 launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0536_s064_adrianachechik_p06.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0536_s064_adrianachechik_p06.txt) |
 | 🔥 **POST THESE** | 64 | Adriana Chechik | #GTA6 Release buzz explodes on stream! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0521_s064_adrianachechik_p04.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0521_s064_adrianachechik_p04.txt) |
-| 🔥 **POST THESE** | 64 | Adriana Chechik | #GTA6 Launch Day: Adriana’s PS5 shoutout | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0517_s064_adrianachechik_p03.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0517_s064_adrianachechik_p03.txt) |
+|  | 64 | Adriana Chechik | #GTA6 Launch Day: Adriana’s PS5 shoutout | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0517_s064_adrianachechik_p03.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0517_s064_adrianachechik_p03.txt) |
 |  | 62 | Adriana Chechik | Adriana's first GTA6 launch day reaction #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0500_s062_adrianachechik_p01.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0500_s062_adrianachechik_p01.txt) |
 |  | 55 | Adriana Chechik | Adriana: "Oh okay that makes sense Nixia" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0523_s055_adrianachechik_p05.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0523_s055_adrianachechik_p05.txt) |
 
