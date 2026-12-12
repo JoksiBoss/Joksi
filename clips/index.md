@@ -10,6 +10,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 70 | Adriana Chechik | #GTA6 Launch Day: Chimps Gone Wild | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0704_s070_adrianachechik_p24.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0704_s070_adrianachechik_p24.txt) |
+| 🔥 **POST THESE** | 59 | Adriana Chechik | #GTA6 Launch Day Chaos: Forklift vs. Chimp Rescue | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0708_s059_adrianachechik_p25.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0708_s059_adrianachechik_p25.txt) |
 
 ### 12/12/2026 06:00–07:00 CET
 
