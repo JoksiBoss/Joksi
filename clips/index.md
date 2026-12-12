@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 12 Dec 2026 05:50 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 12 Dec 2026 06:00 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -11,7 +11,8 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 76 | Adriana Chechik | #GTA6 Launch Day Glitch: Controller Won’t Connect! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0541_s076_adrianachechik_p08.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0541_s076_adrianachechik_p08.txt) |
 | 🔥 **POST THESE** | 75 | Adriana Chechik | #GTA6 Launch Day: Adriana's Visual Verdict | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0546_s075_adrianachechik_p09.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0546_s075_adrianachechik_p09.txt) |
-| 🔥 **POST THESE** | 69 | Adriana Chechik | #GTA6 Launch Day: Adriana dives in live | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0514_s069_adrianachechik_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0514_s069_adrianachechik_p02.txt) |
+| 🔥 **POST THESE** | 69 | Adriana Chechik | #GTA6 Launch Day Drama: Adriana's Angry Apartment Rant | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0559_s069_adrianachechik_p10.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0559_s069_adrianachechik_p10.txt) |
+|  | 69 | Adriana Chechik | #GTA6 Launch Day: Adriana dives in live | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0514_s069_adrianachechik_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0514_s069_adrianachechik_p02.txt) |
 |  | 64 | Adriana Chechik | Adriana’s art‑style wonder on #GTA6 launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0536_s064_adrianachechik_p06.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0536_s064_adrianachechik_p06.txt) |
 |  | 64 | Adriana Chechik | #GTA6 Release buzz explodes on stream! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0521_s064_adrianachechik_p04.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0521_s064_adrianachechik_p04.txt) |
 |  | 64 | Adriana Chechik | #GTA6 Launch Day: Adriana’s PS5 shoutout | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0517_s064_adrianachechik_p03.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261212/20261212-0517_s064_adrianachechik_p03.txt) |
