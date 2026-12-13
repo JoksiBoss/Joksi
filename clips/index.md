@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 13 Dec 2026 07:26 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 13 Dec 2026 07:36 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -9,9 +9,10 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
+| 🔥 **POST THESE** | 72 | Adriana Chechik | #GTA6 Launch Day Chaos: Gun Fight at the Aquarium | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0731_s072_adrianachechik_p20.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0731_s072_adrianachechik_p20.txt) |
 | 🔥 **POST THESE** | 69 | Adriana Chechik | #GTA6 Launch Day Madness: Aquarium Chaos | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0725_s069_adrianachechik_p19.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0725_s069_adrianachechik_p19.txt) |
 | 🔥 **POST THESE** | 69 | Adriana Chechik | #GTA6 Launch Day: Aquarium Antics! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0719_s069_adrianachechik_p18.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0719_s069_adrianachechik_p18.txt) |
-| 🔥 **POST THESE** | 69 | Adriana Chechik | #GTA6 Launch Day: Sweet Talk Leads to a Ship Robbery | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0712_s069_adrianachechik_p17.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0712_s069_adrianachechik_p17.txt) |
+|  | 69 | Adriana Chechik | #GTA6 Launch Day: Sweet Talk Leads to a Ship Robbery | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0712_s069_adrianachechik_p17.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0712_s069_adrianachechik_p17.txt) |
 |  | 59 | Adriana Chechik | Launch Day Mayhem #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0703_s059_adrianachechik_p15.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0703_s059_adrianachechik_p15.txt) |
 
 ### 13/12/2026 06:00–07:00 CET
