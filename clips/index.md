@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 13 Dec 2026 07:46 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 13 Dec 2026 07:56 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -13,6 +13,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 69 | Adriana Chechik | #GTA6 Launch Day Madness: Aquarium Chaos | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0725_s069_adrianachechik_p19.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0725_s069_adrianachechik_p19.txt) |
 | 🔥 **POST THESE** | 69 | Adriana Chechik | #GTA6 Launch Day: Aquarium Antics! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0719_s069_adrianachechik_p18.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0719_s069_adrianachechik_p18.txt) |
 |  | 69 | Adriana Chechik | #GTA6 Launch Day: Sweet Talk Leads to a Ship Robbery | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0712_s069_adrianachechik_p17.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0712_s069_adrianachechik_p17.txt) |
+|  | 66 | Adriana Chechik | #GTA6 Launch Day Chaos: Losing Money on a Junk Car | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0752_s066_adrianachechik_p24.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0752_s066_adrianachechik_p24.txt) |
 |  | 65 | Adriana Chechik | Adriana's Radio Picks #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0737_s065_adrianachechik_p22.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0737_s065_adrianachechik_p22.txt) |
 |  | 61 | Adriana Chechik | #GTA6 Launch Day Chaos: Adriana’s Breaking Point | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0741_s061_adrianachechik_p23.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0741_s061_adrianachechik_p23.txt) |
 |  | 61 | Adriana Chechik | #GTA6 Launch Day: Alien Mystery at the Aquarium | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0727_s061_adrianachechik_p21.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0727_s061_adrianachechik_p21.txt) |
