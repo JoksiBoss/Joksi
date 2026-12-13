@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 13 Dec 2026 08:16 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 13 Dec 2026 08:26 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -12,6 +12,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 77 | Adriana Chechik | #GTA6 launch day surprise screen glitch | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0811_s077_adrianachechik_p27.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0811_s077_adrianachechik_p27.txt) |
 | 🔥 **POST THESE** | 71 | Adriana Chechik | #GTA6 Launch Day Chaos: Car Trouble and Panic | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0802_s071_adrianachechik_p25.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0802_s071_adrianachechik_p25.txt) |
 | 🔥 **POST THESE** | 63 | Adriana Chechik | #GTA6 Launch Day Chaos: Adriana’s Wild Chase | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0815_s063_adrianachechik_p28.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0815_s063_adrianachechik_p28.txt) |
+|  | 62 | Adriana Chechik | #GTA6 Launch Day Madness: Near Miss on Harbor Island | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0819_s062_adrianachechik_p29.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0819_s062_adrianachechik_p29.txt) |
 
 ### 13/12/2026 07:00–08:00 CET
 
