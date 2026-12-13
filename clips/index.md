@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 13 Dec 2026 09:56 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 13 Dec 2026 10:06 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 13/12/2026 10:00–11:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 64 | Adriana Chechik | #GTA6 Adriana’s wild reaction | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1004_s064_adrianachechik_p47.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1004_s064_adrianachechik_p47.txt) |
 
 ### 13/12/2026 09:00–10:00 CET
 
@@ -999,22 +1005,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 58 | Nick Eh 30 | Nick: "Oh hey we got some food" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2140_s058_nickeh30_p17.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2140_s058_nickeh30_p17.txt) |
 |  | 54 | ohnePixel | Pixel's risky hack in GTA6 #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2117_s054_ohnepixel_p41.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2117_s054_ohnepixel_p41.txt) |
 |  | 50 | ohnePixel | #GTA6 Vice City Mystery Unlocked | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2105_s050_ohnepixel_p40.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2105_s050_ohnepixel_p40.txt) |
-
-### 30/11/2026 20:00–21:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 73 | Nick Eh 30 | Nick finds a hidden bunker #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2031_s073_nickeh30_p08.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2031_s073_nickeh30_p08.txt) |
-| 🔥 **POST THESE** | 69 | Nick Eh 30 | Nick's wild encounter with a flamingo #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2046_s069_nickeh30_p10.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2046_s069_nickeh30_p10.txt) |
-| 🔥 **POST THESE** | 64 | Nick Eh 30 | Nick’s Flamingo Fiasco #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2048_s064_nickeh30_p11.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2048_s064_nickeh30_p11.txt) |
-|  | 64 | Nick Eh 30 | Nick’s cash dilemma in GTA 6 #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2020_s064_nickeh30_p07.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2020_s064_nickeh30_p07.txt) |
-|  | 63 | ohnePixel | Pixel faces a harsh NPC in #GTA6 Vice City | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2003_s063_ohnepixel_p33.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2003_s063_ohnepixel_p33.txt) |
-|  | 62 | Nick Eh 30 | Nick’s Launch Day Hunt #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2028_s062_nickeh30_p09.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2028_s062_nickeh30_p09.txt) |
-|  | 60 | Nick Eh 30 | Nick's wild reaction on launch day #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2057_s060_nickeh30_p12.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2057_s060_nickeh30_p12.txt) |
-|  | 60 | ohnePixel | #GTA6 Pixel's wild moment with Rodridge | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2005_s060_ohnepixel_p34.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2005_s060_ohnepixel_p34.txt) |
-|  | 59 | ohnePixel | #GTA6 Pixel's wild driver drop | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2026_s059_ohnepixel_p36.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2026_s059_ohnepixel_p36.txt) |
-|  | 57 | ohnePixel | Pixel: "What the fuck?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2053_s057_ohnepixel_p38.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2053_s057_ohnepixel_p38.txt) |
-|  | 56 | Nick Eh 30 | #GTA6 Nick drops gear and enters the airport | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2005_s056_nickeh30_p05.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2005_s056_nickeh30_p05.txt) |
-|  | 54 | ohnePixel | Pixel: "Fuck this guy is insane" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2035_s054_ohnepixel_p37.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2035_s054_ohnepixel_p37.txt) |
-|  | 52 | ohnePixel | Pixel's unexpected grab #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2024_s052_ohnepixel_p35.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2024_s052_ohnepixel_p35.txt) |
-|  | 44 | Nick Eh 30 | Nick's wild runway attempt #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2013_s044_nickeh30_p06.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2013_s044_nickeh30_p06.txt) |
