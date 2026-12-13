@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 13 Dec 2026 10:16 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 13 Dec 2026 10:26 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -9,9 +9,10 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
+| 🔥 **POST THESE** | 73 | Adriana Chechik | #GTA6 Launch Day Rush: Adriana heads to the main tank | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1020_s073_adrianachechik_p51.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1020_s073_adrianachechik_p51.txt) |
 | 🔥 **POST THESE** | 69 | Adriana Chechik | Adriana’s Surprising Moment #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1014_s069_adrianachechik_p49.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1014_s069_adrianachechik_p49.txt) |
 | 🔥 **POST THESE** | 67 | Adriana Chechik | Adriana’s Orange Glow Confusion #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1010_s067_adrianachechik_p50.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1010_s067_adrianachechik_p50.txt) |
-| 🔥 **POST THESE** | 64 | Adriana Chechik | #GTA6 Adriana’s wild reaction | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1004_s064_adrianachechik_p47.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1004_s064_adrianachechik_p47.txt) |
+|  | 64 | Adriana Chechik | #GTA6 Adriana’s wild reaction | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1004_s064_adrianachechik_p47.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1004_s064_adrianachechik_p47.txt) |
 
 ### 13/12/2026 09:00–10:00 CET
 
