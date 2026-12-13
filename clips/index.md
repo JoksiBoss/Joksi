@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 13 Dec 2026 11:53 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 13 Dec 2026 11:54 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -20,6 +20,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 64 | Adriana Chechik | #GTA6 Launch Day Chaos: Yoga Clothes Everywhere | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1131_s064_adrianachechik_p66.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1131_s064_adrianachechik_p66.txt) |
 |  | 64 | Adriana Chechik | #GTA6 Unexpected NPC Reveal! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1124_s064_adrianachechik_p63.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1124_s064_adrianachechik_p63.txt) |
 |  | 64 | Adriana Chechik | #GTA6 Campus Crash Chaos | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1121_s064_adrianachechik_p64.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1121_s064_adrianachechik_p64.txt) |
+|  | 61 | Adriana Chechik | #GTA6 Stream Wrap-Up: Console Confusion | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1150_s061_adrianachechik_p70.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1150_s061_adrianachechik_p70.txt) |
 
 ### 13/12/2026 10:00–11:00 CET
 
