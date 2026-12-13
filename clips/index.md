@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 13 Dec 2026 08:46 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 13 Dec 2026 08:56 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -10,8 +10,9 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 77 | Adriana Chechik | #GTA6 launch day surprise screen glitch | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0811_s077_adrianachechik_p27.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0811_s077_adrianachechik_p27.txt) |
+| 🔥 **POST THESE** | 71 | Adriana Chechik | Adriana’s daring card heist #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0849_s071_adrianachechik_p34.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0849_s071_adrianachechik_p34.txt) |
 | 🔥 **POST THESE** | 71 | Adriana Chechik | #GTA6 Launch Day Chaos: Car Trouble and Panic | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0802_s071_adrianachechik_p25.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0802_s071_adrianachechik_p25.txt) |
-| 🔥 **POST THESE** | 69 | Adriana Chechik | #GTA6 Live: Caller asks if Billy's gay during bank‑rob movie chat | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0831_s069_adrianachechik_p31.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0831_s069_adrianachechik_p31.txt) |
+|  | 69 | Adriana Chechik | #GTA6 Live: Caller asks if Billy's gay during bank‑rob movie chat | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0831_s069_adrianachechik_p31.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0831_s069_adrianachechik_p31.txt) |
 |  | 63 | Adriana Chechik | #GTA6 Launch Day Chaos: Adriana’s Wild Chase | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0815_s063_adrianachechik_p28.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0815_s063_adrianachechik_p28.txt) |
 |  | 62 | Adriana Chechik | #GTA6 Launch Day Madness: Near Miss on Harbor Island | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0819_s062_adrianachechik_p29.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0819_s062_adrianachechik_p29.txt) |
 |  | 61 | Adriana Chechik | #GTA6 chaotic chat about movies and panic | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0829_s061_adrianachechik_p32.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0829_s061_adrianachechik_p32.txt) |
