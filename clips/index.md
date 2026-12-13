@@ -11,7 +11,8 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 72 | Adriana Chechik | #GTA6 Launch Day Chaos – Adriana vs. the City | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0905_s072_adrianachechik_p36.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0905_s072_adrianachechik_p36.txt) |
 | 🔥 **POST THESE** | 69 | Adriana Chechik | #GTA6 Launch Day: Adriana's $830 Heist Plan | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0915_s069_adrianachechik_p38.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0915_s069_adrianachechik_p38.txt) |
-| 🔥 **POST THESE** | 66 | Adriana Chechik | #GTA6 Launch Day: Will Adriana finally rob the liquor store? | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0903_s066_adrianachechik_p37.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0903_s066_adrianachechik_p37.txt) |
+| 🔥 **POST THESE** | 69 | Adriana Chechik | #GTA6 Alien Hunt After Crash | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0913_s069_adrianachechik_p39.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0913_s069_adrianachechik_p39.txt) |
+|  | 66 | Adriana Chechik | #GTA6 Launch Day: Will Adriana finally rob the liquor store? | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0903_s066_adrianachechik_p37.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0903_s066_adrianachechik_p37.txt) |
 
 ### 13/12/2026 08:00–09:00 CET
 
