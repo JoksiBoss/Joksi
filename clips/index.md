@@ -17,6 +17,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 64 | Adriana Chechik | #GTA6 Launch Day Chaos: Which Car? | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0622_s064_adrianachechik_p08.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0622_s064_adrianachechik_p08.txt) |
 |  | 64 | Adriana Chechik | #GTA6 Launch Day: 100k Gold & Style Hunt | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0612_s064_adrianachechik_p06.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0612_s064_adrianachechik_p06.txt) |
 |  | 64 | Adriana Chechik | #GTA6 Launch Day Chaos: Adriana vs. the Uncooperative Car | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0601_s064_adrianachechik_p03.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0601_s064_adrianachechik_p03.txt) |
+|  | 59 | Adriana Chechik | Adriana's Reaction Is Everything #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0636_s059_adrianachechik_p12.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0636_s059_adrianachechik_p12.txt) |
 
 ### 13/12/2026 05:00–06:00 CET
 
