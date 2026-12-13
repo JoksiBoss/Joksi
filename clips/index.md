@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 13 Dec 2026 07:56 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 13 Dec 2026 08:06 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 13/12/2026 08:00–09:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 71 | Adriana Chechik | #GTA6 Launch Day Chaos: Car Trouble and Panic | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0802_s071_adrianachechik_p25.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0802_s071_adrianachechik_p25.txt) |
 
 ### 13/12/2026 07:00–08:00 CET
 
@@ -1000,15 +1006,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 59 | ohnePixel | Pixel: "Here could be anywhere storm drain" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1943_s059_ohnepixel_p31.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1943_s059_ohnepixel_p31.txt) |
 |  | 54 | Nick Eh 30 | Nick's Airport Drop at Gate E #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-1953_s054_nickeh30_p04.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-1953_s054_nickeh30_p04.txt) |
 |  | 49 | Nick Eh 30 | #GTA6 Launch Day Glitch Reaction | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-1932_s049_nickeh30_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-1932_s049_nickeh30_p02.txt) |
-
-### 30/11/2026 18:00–19:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 73 | ohnePixel | #GTA6 Exhaust Dilemma Before the Mission | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1807_s073_ohnepixel_p21.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1807_s073_ohnepixel_p21.txt) |
-| 🔥 **POST THESE** | 70 | ohnePixel | Pixel faces double Lusha missions #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1857_s070_ohnepixel_p26.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1857_s070_ohnepixel_p26.txt) |
-| 🔥 **POST THESE** | 70 | ohnePixel | Pixel's wild reaction in Vice City #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1826_s070_ohnepixel_p23.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1826_s070_ohnepixel_p23.txt) |
-|  | 63 | ohnePixel | #GTA6 Launch Day Chaos with Pixel | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1837_s063_ohnepixel_p24.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1837_s063_ohnepixel_p24.txt) |
-|  | 61 | ohnePixel | Pixel's brief pause on launch day #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1846_s061_ohnepixel_p25.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1846_s061_ohnepixel_p25.txt) |
-|  | 58 | ohnePixel | Pixel tests car colors at night #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1803_s058_ohnepixel_p20.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1803_s058_ohnepixel_p20.txt) |
-|  | 57 | ohnePixel | Pixel's tense face‑off with security #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1820_s057_ohnepixel_p22.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1820_s057_ohnepixel_p22.txt) |
