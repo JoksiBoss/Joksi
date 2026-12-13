@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 13 Dec 2026 10:56 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 13 Dec 2026 11:06 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -9,9 +9,10 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
+| 🔥 **POST THESE** | 73 | Adriana Chechik | Heading to Keylento South #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1056_s073_adrianachechik_p58.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1056_s073_adrianachechik_p58.txt) |
 | 🔥 **POST THESE** | 73 | Adriana Chechik | #GTA6 Launch Day Rush: Adriana heads to the main tank | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1020_s073_adrianachechik_p51.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1020_s073_adrianachechik_p51.txt) |
 | 🔥 **POST THESE** | 71 | Adriana Chechik | #GTA6 Launch Day: Adriana's Crystal Ritual | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1019_s071_adrianachechik_p52.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1019_s071_adrianachechik_p52.txt) |
-| 🔥 **POST THESE** | 69 | Adriana Chechik | Adriana’s Surprising Moment #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1014_s069_adrianachechik_p49.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1014_s069_adrianachechik_p49.txt) |
+|  | 69 | Adriana Chechik | Adriana’s Surprising Moment #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1014_s069_adrianachechik_p49.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1014_s069_adrianachechik_p49.txt) |
 |  | 67 | Adriana Chechik | Adriana’s Orange Glow Confusion #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1010_s067_adrianachechik_p50.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1010_s067_adrianachechik_p50.txt) |
 |  | 65 | Adriana Chechik | #GTA6 Launch Day: Adriana's helicopter scramble | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1035_s065_adrianachechik_p54.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1035_s065_adrianachechik_p54.txt) |
 |  | 64 | Adriana Chechik | #GTA6 Radio Tower Shutdown Chaos | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1050_s064_adrianachechik_p56.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1050_s064_adrianachechik_p56.txt) |
