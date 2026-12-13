@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 13 Dec 2026 08:56 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 13 Dec 2026 09:06 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 13/12/2026 09:00–10:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 72 | Adriana Chechik | #GTA6 Launch Day Chaos – Adriana vs. the City | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0905_s072_adrianachechik_p36.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0905_s072_adrianachechik_p36.txt) |
 
 ### 13/12/2026 08:00–09:00 CET
 
@@ -1002,17 +1008,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 54 | ohnePixel | Pixel: "Fuck this guy is insane" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2035_s054_ohnepixel_p37.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2035_s054_ohnepixel_p37.txt) |
 |  | 52 | ohnePixel | Pixel's unexpected grab #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2024_s052_ohnepixel_p35.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-2024_s052_ohnepixel_p35.txt) |
 |  | 44 | Nick Eh 30 | Nick's wild runway attempt #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2013_s044_nickeh30_p06.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2013_s044_nickeh30_p06.txt) |
-
-### 30/11/2026 19:00–20:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 85 | ohnePixel | #GTA6 Pixel’s accidental slip-up during Vice City chaos | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1945_s085_ohnepixel_p32.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1945_s085_ohnepixel_p32.txt) |
-| 🔥 **POST THESE** | 78 | ohnePixel | #GTA6 Pixel's wild NPC encounter on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1918_s078_ohnepixel_p28.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1918_s078_ohnepixel_p28.txt) |
-| 🔥 **POST THESE** | 71 | ohnePixel | Pixel's weird gym encounter #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1915_s071_ohnepixel_p29.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1915_s071_ohnepixel_p29.txt) |
-|  | 69 | ohnePixel | Pixel's shady oil deal #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1931_s069_ohnepixel_p30.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1931_s069_ohnepixel_p30.txt) |
-|  | 61 | ohnePixel | #GTA6 Vice City launch day: Waiting on Nate | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1911_s061_ohnepixel_p27.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1911_s061_ohnepixel_p27.txt) |
-|  | 60 | Nick Eh 30 | #GTA6 Airport scramble as Nick hunts a plane | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-1940_s060_nickeh30_p03.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-1940_s060_nickeh30_p03.txt) |
-|  | 59 | ohnePixel | Pixel: "Here could be anywhere storm drain" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1943_s059_ohnepixel_p31.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/ohnepixel-20261130/20261130-1943_s059_ohnepixel_p31.txt) |
-|  | 54 | Nick Eh 30 | Nick's Airport Drop at Gate E #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-1953_s054_nickeh30_p04.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-1953_s054_nickeh30_p04.txt) |
-|  | 49 | Nick Eh 30 | #GTA6 Launch Day Glitch Reaction | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-1932_s049_nickeh30_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-1932_s049_nickeh30_p02.txt) |
