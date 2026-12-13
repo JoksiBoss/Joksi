@@ -10,6 +10,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 69 | Adriana Chechik | Adriana’s Surprising Moment #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1014_s069_adrianachechik_p49.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1014_s069_adrianachechik_p49.txt) |
+| 🔥 **POST THESE** | 67 | Adriana Chechik | Adriana’s Orange Glow Confusion #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1010_s067_adrianachechik_p50.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1010_s067_adrianachechik_p50.txt) |
 | 🔥 **POST THESE** | 64 | Adriana Chechik | #GTA6 Adriana’s wild reaction | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1004_s064_adrianachechik_p47.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1004_s064_adrianachechik_p47.txt) |
 
 ### 13/12/2026 09:00–10:00 CET
