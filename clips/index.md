@@ -26,6 +26,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 61 | Adriana Chechik | #GTA6 Second Playthrough: Club Snack Surprise | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0649_s061_adrianachechik_p14.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0649_s061_adrianachechik_p14.txt) |
 |  | 61 | Adriana Chechik | Spontaneous Vice City Party Madness #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0647_s061_adrianachechik_p13.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0647_s061_adrianachechik_p13.txt) |
 |  | 59 | Adriana Chechik | Adriana's Reaction Is Everything #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0636_s059_adrianachechik_p12.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0636_s059_adrianachechik_p12.txt) |
+|  | 56 | Adriana Chechik | Adriana: "Oh fuck me" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0656_s056_adrianachechik_p16.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0656_s056_adrianachechik_p16.txt) |
 
 ### 13/12/2026 05:00–06:00 CET
 
