@@ -14,6 +14,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 75 | Adriana Chechik | #GTA6 Launch Day Chaos: Unexpected Turtle Encounter | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1108_s075_adrianachechik_p61.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1108_s075_adrianachechik_p61.txt) |
 |  | 66 | Adriana Chechik | Crazy Customization Talk #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1101_s066_adrianachechik_p59.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1101_s066_adrianachechik_p59.txt) |
 |  | 64 | Adriana Chechik | #GTA6 Unexpected NPC Reveal! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1124_s064_adrianachechik_p63.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1124_s064_adrianachechik_p63.txt) |
+|  | 64 | Adriana Chechik | #GTA6 Campus Crash Chaos | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1121_s064_adrianachechik_p64.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-1121_s064_adrianachechik_p64.txt) |
 
 ### 13/12/2026 10:00–11:00 CET
 
