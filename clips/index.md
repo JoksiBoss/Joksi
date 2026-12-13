@@ -26,6 +26,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 64 | Adriana Chechik | Adriana’s Bizarre Room Visit #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0932_s064_adrianachechik_p43.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0932_s064_adrianachechik_p43.txt) |
 |  | 64 | Adriana Chechik | Adriana’s Surprising Encounter #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0927_s064_adrianachechik_p42.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0927_s064_adrianachechik_p42.txt) |
 |  | 61 | Adriana Chechik | GTA 6 Launch Day: Adriana's Million Dollar Question #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0924_s061_adrianachechik_p41.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0924_s061_adrianachechik_p41.txt) |
+|  | 56 | Adriana Chechik | Adriana: "Why would they have an alarm?" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0957_s056_adrianachechik_p48.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0957_s056_adrianachechik_p48.txt) |
 
 ### 13/12/2026 08:00–09:00 CET
 
