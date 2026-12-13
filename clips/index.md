@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 13 Dec 2026 08:36 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 13 Dec 2026 08:46 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -16,6 +16,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 62 | Adriana Chechik | #GTA6 Launch Day Madness: Near Miss on Harbor Island | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0819_s062_adrianachechik_p29.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0819_s062_adrianachechik_p29.txt) |
 |  | 61 | Adriana Chechik | #GTA6 chaotic chat about movies and panic | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0829_s061_adrianachechik_p32.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0829_s061_adrianachechik_p32.txt) |
 |  | 60 | Adriana Chechik | #GTA6 Unexpected TV cameo on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0823_s060_adrianachechik_p30.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0823_s060_adrianachechik_p30.txt) |
+|  | 50 | Adriana Chechik | Adriana: "Less than her" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0844_s050_adrianachechik_p33.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0844_s050_adrianachechik_p33.txt) |
 
 ### 13/12/2026 07:00–08:00 CET
 
