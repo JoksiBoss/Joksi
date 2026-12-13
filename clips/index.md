@@ -13,6 +13,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 71 | Adriana Chechik | #GTA6 Launch Day Chaos: Car Trouble and Panic | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0802_s071_adrianachechik_p25.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0802_s071_adrianachechik_p25.txt) |
 | 🔥 **POST THESE** | 63 | Adriana Chechik | #GTA6 Launch Day Chaos: Adriana’s Wild Chase | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0815_s063_adrianachechik_p28.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0815_s063_adrianachechik_p28.txt) |
 |  | 62 | Adriana Chechik | #GTA6 Launch Day Madness: Near Miss on Harbor Island | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0819_s062_adrianachechik_p29.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0819_s062_adrianachechik_p29.txt) |
+|  | 60 | Adriana Chechik | #GTA6 Unexpected TV cameo on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0823_s060_adrianachechik_p30.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0823_s060_adrianachechik_p30.txt) |
 
 ### 13/12/2026 07:00–08:00 CET
 
