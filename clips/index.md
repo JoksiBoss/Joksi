@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 13 Dec 2026 06:36 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 13 Dec 2026 06:46 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -9,9 +9,10 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
+| 🔥 **POST THESE** | 72 | Adriana Chechik | Launching into a second run! #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0644_s072_adrianachechik_p11.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0644_s072_adrianachechik_p11.txt) |
 | 🔥 **POST THESE** | 72 | Adriana Chechik | #GTA6 Launch Day Chaos: Adriana’s Confused Moment | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0615_s072_adrianachechik_p05.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0615_s072_adrianachechik_p05.txt) |
 | 🔥 **POST THESE** | 69 | Adriana Chechik | #GTA6 Launch Day Triumph – We Did It! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0633_s069_adrianachechik_p09.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0633_s069_adrianachechik_p09.txt) |
-| 🔥 **POST THESE** | 69 | Adriana Chechik | #GTA6 Chaos: Stealth Attempt Gone Awkward | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0623_s069_adrianachechik_p07.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0623_s069_adrianachechik_p07.txt) |
+|  | 69 | Adriana Chechik | #GTA6 Chaos: Stealth Attempt Gone Awkward | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0623_s069_adrianachechik_p07.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0623_s069_adrianachechik_p07.txt) |
 |  | 68 | Adriana Chechik | #GTA6 Launch Day Door Drama | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0630_s068_adrianachechik_p10.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0630_s068_adrianachechik_p10.txt) |
 |  | 64 | Adriana Chechik | #GTA6 Launch Day Chaos: Which Car? | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0622_s064_adrianachechik_p08.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0622_s064_adrianachechik_p08.txt) |
 |  | 64 | Adriana Chechik | #GTA6 Launch Day: 100k Gold & Style Hunt | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0612_s064_adrianachechik_p06.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0612_s064_adrianachechik_p06.txt) |
