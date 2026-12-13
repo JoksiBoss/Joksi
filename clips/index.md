@@ -14,6 +14,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 69 | Adriana Chechik | #GTA6 Launch Day: Adriana's $830 Heist Plan | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0915_s069_adrianachechik_p38.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0915_s069_adrianachechik_p38.txt) |
 |  | 69 | Adriana Chechik | #GTA6 Alien Hunt After Crash | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0913_s069_adrianachechik_p39.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0913_s069_adrianachechik_p39.txt) |
 |  | 66 | Adriana Chechik | #GTA6 Launch Day: Will Adriana finally rob the liquor store? | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0903_s066_adrianachechik_p37.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0903_s066_adrianachechik_p37.txt) |
+|  | 61 | Adriana Chechik | GTA 6 Launch Day: Adriana's Million Dollar Question #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0924_s061_adrianachechik_p41.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0924_s061_adrianachechik_p41.txt) |
 
 ### 13/12/2026 08:00–09:00 CET
 
