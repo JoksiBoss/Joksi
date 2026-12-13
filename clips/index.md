@@ -9,6 +9,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
+| 🔥 **POST THESE** | 69 | Adriana Chechik | #GTA6 Launch Day Madness: Aquarium Chaos | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0725_s069_adrianachechik_p19.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0725_s069_adrianachechik_p19.txt) |
 | 🔥 **POST THESE** | 69 | Adriana Chechik | #GTA6 Launch Day: Aquarium Antics! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0719_s069_adrianachechik_p18.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0719_s069_adrianachechik_p18.txt) |
 | 🔥 **POST THESE** | 69 | Adriana Chechik | #GTA6 Launch Day: Sweet Talk Leads to a Ship Robbery | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0712_s069_adrianachechik_p17.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0712_s069_adrianachechik_p17.txt) |
 |  | 59 | Adriana Chechik | Launch Day Mayhem #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0703_s059_adrianachechik_p15.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261213/20261213-0703_s059_adrianachechik_p15.txt) |
