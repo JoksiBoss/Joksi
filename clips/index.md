@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 19 Dec 2026 11:59 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 19 Dec 2026 12:09 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 19/12/2026 12:00–13:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 75 | Adriana Chechik | Adriana's GTA 6 Online Frustration #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1208_s075_adrianachechik_p47.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1208_s075_adrianachechik_p47.txt) |
 
 ### 19/12/2026 11:00–12:00 CET
 
@@ -1004,14 +1010,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 60 | Nick Eh 30 | #GTA6 Launch Day: Nick speeds to the beach | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0420_s060_nickeh30_p24.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0420_s060_nickeh30_p24.txt) |
 |  | 53 | Nick Eh 30 | #GTA6 Nick hunts the Bugatti on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0410_s053_nickeh30_p23.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0410_s053_nickeh30_p23.txt) |
 |  | 43 | Nick Eh 30 | GTA 6 Broke Nick #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0440_s043_nickeh30_p26.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0440_s043_nickeh30_p26.txt) |
-
-### 01/12/2026 03:00–04:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 62 | Nick Eh 30 | Nick's wild hotel crash plan #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0331_s062_nickeh30_p19.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0331_s062_nickeh30_p19.txt) |
-| 🔥 **POST THESE** | 60 | Nick Eh 30 | #GTA6 Nick hunts a new crash zone at Locassa hotel | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0313_s060_nickeh30_p17.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0313_s060_nickeh30_p17.txt) |
-|  | 58 | Nick Eh 30 | #GTA6 Fire Truck Mayhem on Launch Day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0349_s058_nickeh30_p21.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0349_s058_nickeh30_p21.txt) |
-|  | 58 | Nick Eh 30 | #GTA6 Nick hunts for the perfect enemy wipe spot | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0320_s058_nickeh30_p18.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0320_s058_nickeh30_p18.txt) |
-|  | 55 | Nick Eh 30 | Nick: "Let's go flying" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0346_s055_nickeh30_p20.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0346_s055_nickeh30_p20.txt) |
-|  | 51 | Nick Eh 30 | #GTA6 Nick's exploding football challenge on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0301_s051_nickeh30_p16.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0301_s051_nickeh30_p16.txt) |
