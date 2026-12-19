@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 19 Dec 2026 10:59 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 19 Dec 2026 11:09 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 19/12/2026 11:00–12:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 70 | Adriana Chechik | #GTA6 Chaos: Adriana Calls for a Car | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1101_s070_adrianachechik_p36.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1101_s070_adrianachechik_p36.txt) |
 
 ### 19/12/2026 10:00–11:00 CET
 
@@ -999,15 +1005,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 58 | Nick Eh 30 | #GTA6 Nick hunts for the perfect enemy wipe spot | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0320_s058_nickeh30_p18.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0320_s058_nickeh30_p18.txt) |
 |  | 55 | Nick Eh 30 | Nick: "Let's go flying" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0346_s055_nickeh30_p20.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0346_s055_nickeh30_p20.txt) |
 |  | 51 | Nick Eh 30 | #GTA6 Nick's exploding football challenge on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0301_s051_nickeh30_p16.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0301_s051_nickeh30_p16.txt) |
-
-### 01/12/2026 02:00–03:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 67 | Nick Eh 30 | Nick's massive drink spree #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0212_s067_nickeh30_p10.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0212_s067_nickeh30_p10.txt) |
-| 🔥 **POST THESE** | 65 | Nick Eh 30 | #GTA6 Beach Stunt Gone Wild - Nick's First Cart Hunt | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0201_s065_nickeh30_p09.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0201_s065_nickeh30_p09.txt) |
-| 🔥 **POST THESE** | 64 | Nick Eh 30 | #GTA6 Nick’s risky stunt and the auto‑save dilemma | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0218_s064_nickeh30_p11.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0218_s064_nickeh30_p11.txt) |
-|  | 62 | Nick Eh 30 | #GTA6 Exploding Football Surprise on the Bridge | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0258_s062_nickeh30_p15.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0258_s062_nickeh30_p15.txt) |
-|  | 61 | Nick Eh 30 | #GTA6 Chaos: Nick fights a rogue car! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0221_s061_nickeh30_p12.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0221_s061_nickeh30_p12.txt) |
-|  | 60 | Nick Eh 30 | #GTA6 Crazy Hotel Punch Challenge | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0242_s060_nickeh30_p14.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0242_s060_nickeh30_p14.txt) |
-|  | 59 | Nick Eh 30 | Nick: "No it's like one direction it looks like" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0233_s059_nickeh30_p13.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0233_s059_nickeh30_p13.txt) |
