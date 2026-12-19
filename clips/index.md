@@ -10,6 +10,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 70 | Adriana Chechik | #GTA6 Glitch on the Roof – Unexpected Visitor | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0800_s070_adrianachechik_p03.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0800_s070_adrianachechik_p03.txt) |
+| 🔥 **POST THESE** | 58 | Adriana Chechik | #GTA6 Night Escape: Adriana’s Wild Drive | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0806_s058_adrianachechik_p04.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0806_s058_adrianachechik_p04.txt) |
 
 ### 19/12/2026 07:00–08:00 CET
 
