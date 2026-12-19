@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 19 Dec 2026 10:29 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 19 Dec 2026 10:39 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -11,7 +11,8 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 75 | Adriana Chechik | #GTA6 Mini‑Golf Finale with Bone Broth Hot Chocolate | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1003_s075_adrianachechik_p25.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1003_s075_adrianachechik_p25.txt) |
 | 🔥 **POST THESE** | 72 | Adriana Chechik | #GTA6 Heist Dilemma: Cop Trouble? | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1019_s072_adrianachechik_p29.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1019_s072_adrianachechik_p29.txt) |
-| 🔥 **POST THESE** | 69 | Adriana Chechik | Crazy chase in Vice City #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1023_s069_adrianachechik_p30.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1023_s069_adrianachechik_p30.txt) |
+| 🔥 **POST THESE** | 69 | Adriana Chechik | #GTA6 Chill Mode: Adriana Wants a TV Marathon | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1030_s069_adrianachechik_p31.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1030_s069_adrianachechik_p31.txt) |
+|  | 69 | Adriana Chechik | Crazy chase in Vice City #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1023_s069_adrianachechik_p30.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1023_s069_adrianachechik_p30.txt) |
 |  | 69 | Adriana Chechik | Soaked but sipping bone broth hot chocolate #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1000_s069_adrianachechik_p26.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1000_s069_adrianachechik_p26.txt) |
 |  | 65 | Adriana Chechik | Grand Opening Heist Plan #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1018_s065_adrianachechik_p27.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1018_s065_adrianachechik_p27.txt) |
 |  | 61 | Adriana Chechik | #GTA6 Flood Chaos & a Thirsty Hamster | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1009_s061_adrianachechik_p28.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1009_s061_adrianachechik_p28.txt) |
