@@ -10,6 +10,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 75 | Adriana Chechik | #GTA6 Mini‑Golf Date Madness | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0754_s075_adrianachechik_p01.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0754_s075_adrianachechik_p01.txt) |
+| 🔥 **POST THESE** | 67 | Adriana Chechik | #GTA6 Cooking Challenge: Adriana's Tofu Triumph? | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0752_s067_adrianachechik_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0752_s067_adrianachechik_p02.txt) |
 
 ### 13/12/2026 11:00–12:00 CET
 
