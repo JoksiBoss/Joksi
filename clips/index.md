@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 19 Dec 2026 07:59 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 19 Dec 2026 08:09 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 19/12/2026 08:00–09:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 70 | Adriana Chechik | #GTA6 Glitch on the Roof – Unexpected Visitor | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0800_s070_adrianachechik_p03.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0800_s070_adrianachechik_p03.txt) |
 
 ### 19/12/2026 07:00–08:00 CET
 
@@ -988,16 +994,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 60 | Nick Eh 30 | #GTA6 Dog Poop Dilemma on Launch Day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261201-0032_s060_nickeh30_p42.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261201-0032_s060_nickeh30_p42.txt) |
 |  | 59 | Nick Eh 30 | Nick discovers a tennis court on launch day #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261201-0021_s059_nickeh30_p40.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261201-0021_s059_nickeh30_p40.txt) |
 |  | 48 | Nick Eh 30 | #GTA6 Boardwalk Race Drama | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261201-0000_s048_nickeh30_p38.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261201-0000_s048_nickeh30_p38.txt) |
-
-### 30/11/2026 23:00–00:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 75 | Nick Eh 30 | #GTA6 Nick’s wild chase moment | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2303_s075_nickeh30_p30.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2303_s075_nickeh30_p30.txt) |
-| 🔥 **POST THESE** | 73 | Nick Eh 30 | #GTA6 Nick's chaotic bank run | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2313_s073_nickeh30_p31.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2313_s073_nickeh30_p31.txt) |
-| 🔥 **POST THESE** | 69 | Nick Eh 30 | Nick battles GTA 6 glitches on launch day #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2308_s069_nickeh30_p32.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2308_s069_nickeh30_p32.txt) |
-|  | 61 | Nick Eh 30 | #GTA6 Wild crash aftermath on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2347_s061_nickeh30_p36.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2347_s061_nickeh30_p36.txt) |
-|  | 60 | Nick Eh 30 | #GTA6 Zoom Glitch Leaves Nick Stumped | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2350_s060_nickeh30_p37.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2350_s060_nickeh30_p37.txt) |
-|  | 59 | Nick Eh 30 | Nick: "I see that bro" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2342_s059_nickeh30_p35.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2342_s059_nickeh30_p35.txt) |
-|  | 59 | Nick Eh 30 | Nick: "Let me think I do it" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2318_s059_nickeh30_p33.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2318_s059_nickeh30_p33.txt) |
-|  | 57 | Nick Eh 30 | Nick Can'T Believe What Just Happened #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2330_s057_nickeh30_p34.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261130-2330_s057_nickeh30_p34.txt) |
