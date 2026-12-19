@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 19 Dec 2026 08:59 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 19 Dec 2026 09:09 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 19/12/2026 09:00–10:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 75 | Adriana Chechik | #GTA6 Wild police chase on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0902_s075_adrianachechik_p13.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0902_s075_adrianachechik_p13.txt) |
 
 ### 19/12/2026 08:00–09:00 CET
 
@@ -990,16 +996,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 59 | Nick Eh 30 | #GTA6 Highway Cart Mayhem | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0112_s059_nickeh30_p03.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0112_s059_nickeh30_p03.txt) |
 |  | 59 | Nick Eh 30 | #GTA6 Shopping Cart C4 showdown on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0106_s059_nickeh30_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0106_s059_nickeh30_p02.txt) |
 |  | 58 | Nick Eh 30 | #GTA6 Floaty Madness on Vice City Beach | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0123_s058_nickeh30_p04.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0123_s058_nickeh30_p04.txt) |
-
-### 01/12/2026 00:00–01:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 69 | Nick Eh 30 | #GTA6 Nick grabs a shopping cart on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0056_s069_nickeh30_p01.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0056_s069_nickeh30_p01.txt) |
-| 🔥 **POST THESE** | 68 | Nick Eh 30 | Nick discovers a shocking dog poop feature #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261201-0039_s068_nickeh30_p43.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261201-0039_s068_nickeh30_p43.txt) |
-| 🔥 **POST THESE** | 63 | Nick Eh 30 | #GTA6 Dog Chaos on Nick's Launch Day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261201-0030_s063_nickeh30_p41.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261201-0030_s063_nickeh30_p41.txt) |
-|  | 62 | Nick Eh 30 | Nick's beach hunt gone wrong #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261201-0009_s062_nickeh30_p39.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261201-0009_s062_nickeh30_p39.txt) |
-|  | 61 | Nick Eh 30 | #GTA6 Launch Day Chaos: Nick vs. Dog Poop | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261201-0036_s061_nickeh30_p44.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261201-0036_s061_nickeh30_p44.txt) |
-|  | 60 | Nick Eh 30 | #GTA6 Dog Poop Dilemma on Launch Day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261201-0032_s060_nickeh30_p42.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261201-0032_s060_nickeh30_p42.txt) |
-|  | 59 | Nick Eh 30 | Nick discovers a tennis court on launch day #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261201-0021_s059_nickeh30_p40.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261201-0021_s059_nickeh30_p40.txt) |
-|  | 48 | Nick Eh 30 | #GTA6 Boardwalk Race Drama | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261201-0000_s048_nickeh30_p38.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261130/20261201-0000_s048_nickeh30_p38.txt) |
