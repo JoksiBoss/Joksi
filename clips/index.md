@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 19 Dec 2026 09:19 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 19 Dec 2026 09:29 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -13,6 +13,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 64 | Adriana Chechik | Adriana's fresh ride shines #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0914_s064_adrianachechik_p15.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0914_s064_adrianachechik_p15.txt) |
 | 🔥 **POST THESE** | 63 | Adriana Chechik | #GTA6 Chaotic escape with a corpse | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0918_s063_adrianachechik_p16.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0918_s063_adrianachechik_p16.txt) |
 |  | 60 | Adriana Chechik | #GTA6 Adriana's Heist Countdown | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0900_s060_adrianachechik_p14.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0900_s060_adrianachechik_p14.txt) |
+|  | 56 | Adriana Chechik | Adriana: "Oh yeah my car's gonna sting" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0926_s056_adrianachechik_p17.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0926_s056_adrianachechik_p17.txt) |
 
 ### 19/12/2026 08:00–09:00 CET
 
