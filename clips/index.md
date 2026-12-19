@@ -10,6 +10,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 70 | Adriana Chechik | #GTA6 Chaos: Adriana Calls for a Car | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1101_s070_adrianachechik_p36.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1101_s070_adrianachechik_p36.txt) |
+| 🔥 **POST THESE** | 60 | Adriana Chechik | #GTA6 Chaos: Adriana's stolen car gets reported instantly | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1100_s060_adrianachechik_p37.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1100_s060_adrianachechik_p37.txt) |
 
 ### 19/12/2026 10:00–11:00 CET
 
