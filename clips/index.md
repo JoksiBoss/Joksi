@@ -10,6 +10,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 75 | Adriana Chechik | #GTA6 Mini‑Golf Finale with Bone Broth Hot Chocolate | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1003_s075_adrianachechik_p25.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1003_s075_adrianachechik_p25.txt) |
+| 🔥 **POST THESE** | 69 | Adriana Chechik | Soaked but sipping bone broth hot chocolate #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1000_s069_adrianachechik_p26.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1000_s069_adrianachechik_p26.txt) |
 
 ### 19/12/2026 09:00–10:00 CET
 
