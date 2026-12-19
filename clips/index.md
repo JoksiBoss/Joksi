@@ -14,6 +14,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 63 | Adriana Chechik | #GTA6 Chaotic escape with a corpse | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0918_s063_adrianachechik_p16.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0918_s063_adrianachechik_p16.txt) |
 |  | 60 | Adriana Chechik | #GTA6 Adriana's Heist Countdown | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0900_s060_adrianachechik_p14.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0900_s060_adrianachechik_p14.txt) |
 |  | 56 | Adriana Chechik | Adriana: "Oh yeah my car's gonna sting" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0926_s056_adrianachechik_p17.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0926_s056_adrianachechik_p17.txt) |
+|  | 55 | Adriana Chechik | Adriana: "Use L or R2 to swing the putter" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0927_s055_adrianachechik_p18.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0927_s055_adrianachechik_p18.txt) |
 
 ### 19/12/2026 08:00–09:00 CET
 
