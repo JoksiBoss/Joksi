@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 19 Dec 2026 12:49 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 19 Dec 2026 12:59 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -18,6 +18,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 64 | Adriana Chechik | #GTA6 AI Filter Chaos – Unexpected Turn! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1233_s064_adrianachechik_p54.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1233_s064_adrianachechik_p54.txt) |
 |  | 64 | Adriana Chechik | #GTA6 Health Boost & Hot Pursuit | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1226_s064_adrianachechik_p51.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1226_s064_adrianachechik_p51.txt) |
 |  | 64 | Adriana Chechik | #GTA6 Near‑miss Gone Wrong | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1215_s064_adrianachechik_p50.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1215_s064_adrianachechik_p50.txt) |
+|  | 60 | Adriana Chechik | #GTA6 Unexpected Reflection from Adriana | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1252_s060_adrianachechik_p57.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1252_s060_adrianachechik_p57.txt) |
 |  | 60 | Adriana Chechik | #GTA6 Health Panic on Launch Day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1223_s060_adrianachechik_p52.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1223_s060_adrianachechik_p52.txt) |
 
 ### 19/12/2026 11:00–12:00 CET
