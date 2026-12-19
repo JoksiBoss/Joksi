@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 19 Dec 2026 12:29 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 19 Dec 2026 12:39 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -11,7 +11,8 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 78 | Adriana Chechik | Adriana's hot‑ass outfit debate #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1209_s078_adrianachechik_p49.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1209_s078_adrianachechik_p49.txt) |
 | 🔥 **POST THESE** | 75 | Adriana Chechik | Adriana's GTA 6 Online Frustration #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1208_s075_adrianachechik_p47.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1208_s075_adrianachechik_p47.txt) |
-| 🔥 **POST THESE** | 65 | Adriana Chechik | #GTA6 Crash Drama on Launch Day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1203_s065_adrianachechik_p48.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1203_s065_adrianachechik_p48.txt) |
+| 🔥 **POST THESE** | 73 | Adriana Chechik | Rich Crack Addict AI Glitch #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1230_s073_adrianachechik_p53.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1230_s073_adrianachechik_p53.txt) |
+|  | 65 | Adriana Chechik | #GTA6 Crash Drama on Launch Day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1203_s065_adrianachechik_p48.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1203_s065_adrianachechik_p48.txt) |
 |  | 64 | Adriana Chechik | #GTA6 Health Boost & Hot Pursuit | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1226_s064_adrianachechik_p51.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1226_s064_adrianachechik_p51.txt) |
 |  | 64 | Adriana Chechik | #GTA6 Near‑miss Gone Wrong | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1215_s064_adrianachechik_p50.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1215_s064_adrianachechik_p50.txt) |
 |  | 60 | Adriana Chechik | #GTA6 Health Panic on Launch Day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1223_s060_adrianachechik_p52.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1223_s060_adrianachechik_p52.txt) |
