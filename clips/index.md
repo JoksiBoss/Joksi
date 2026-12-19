@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 19 Dec 2026 08:29 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 19 Dec 2026 08:39 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -14,6 +14,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 69 | Adriana Chechik | #GTA6 Jewelry Heist Talk | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0823_s069_adrianachechik_p08.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0823_s069_adrianachechik_p08.txt) |
 |  | 69 | Adriana Chechik | #GTA6 Shooting Range Friday Vibes | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0815_s069_adrianachechik_p05.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0815_s069_adrianachechik_p05.txt) |
 |  | 64 | Adriana Chechik | Adriana abandons the empty range for food #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0817_s064_adrianachechik_p06.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0817_s064_adrianachechik_p06.txt) |
+|  | 59 | Adriana Chechik | Adriana: "Oh all right I upgraded it" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0834_s059_adrianachechik_p09.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0834_s059_adrianachechik_p09.txt) |
 |  | 58 | Adriana Chechik | #GTA6 Night Escape: Adriana’s Wild Drive | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0806_s058_adrianachechik_p04.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0806_s058_adrianachechik_p04.txt) |
 
 ### 19/12/2026 07:00–08:00 CET
