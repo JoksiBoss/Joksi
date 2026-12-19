@@ -11,7 +11,8 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 75 | Adriana Chechik | #GTA6 Wild police chase on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0902_s075_adrianachechik_p13.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0902_s075_adrianachechik_p13.txt) |
 | 🔥 **POST THESE** | 64 | Adriana Chechik | Adriana's fresh ride shines #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0914_s064_adrianachechik_p15.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0914_s064_adrianachechik_p15.txt) |
-| 🔥 **POST THESE** | 60 | Adriana Chechik | #GTA6 Adriana's Heist Countdown | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0900_s060_adrianachechik_p14.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0900_s060_adrianachechik_p14.txt) |
+| 🔥 **POST THESE** | 63 | Adriana Chechik | #GTA6 Chaotic escape with a corpse | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0918_s063_adrianachechik_p16.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0918_s063_adrianachechik_p16.txt) |
+|  | 60 | Adriana Chechik | #GTA6 Adriana's Heist Countdown | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0900_s060_adrianachechik_p14.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0900_s060_adrianachechik_p14.txt) |
 
 ### 19/12/2026 08:00–09:00 CET
 
