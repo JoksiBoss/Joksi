@@ -18,6 +18,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 68 | Adriana Chechik | #GTA6 Wild Moment: Adriana’s Psycho Mom Drama | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1132_s068_adrianachechik_p43.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1132_s068_adrianachechik_p43.txt) |
 |  | 64 | Adriana Chechik | #GTA6 Glitch Chaos on Launch Day! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1124_s064_adrianachechik_p41.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1124_s064_adrianachechik_p41.txt) |
 |  | 60 | Adriana Chechik | #GTA6 Chaos: Adriana's stolen car gets reported instantly | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1100_s060_adrianachechik_p37.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1100_s060_adrianachechik_p37.txt) |
+|  | 59 | Adriana Chechik | Adriana: "Alright GG's child let's go!" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1143_s059_adrianachechik_p45.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1143_s059_adrianachechik_p45.txt) |
 
 ### 19/12/2026 10:00–11:00 CET
 
