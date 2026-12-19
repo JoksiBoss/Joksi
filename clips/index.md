@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 19 Dec 2026 11:39 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 19 Dec 2026 11:49 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -13,6 +13,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | 🔥 **POST THESE** | 75 | Adriana Chechik | Adriana's Sunday Night Stream Plan #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1135_s075_adrianachechik_p42.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1135_s075_adrianachechik_p42.txt) |
 | 🔥 **POST THESE** | 72 | Adriana Chechik | Adriana's car dilemma #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1109_s072_adrianachechik_p39.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1109_s072_adrianachechik_p39.txt) |
 |  | 70 | Adriana Chechik | #GTA6 Chaos: Adriana Calls for a Car | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1101_s070_adrianachechik_p36.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1101_s070_adrianachechik_p36.txt) |
+|  | 69 | Adriana Chechik | #GTA6 Backyard Curiosity – Adriana’s First Adventure | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1142_s069_adrianachechik_p44.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1142_s069_adrianachechik_p44.txt) |
 |  | 69 | Adriana Chechik | #GTA6 chaotic moment – Adriana’s sudden pause! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1121_s069_adrianachechik_p40.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1121_s069_adrianachechik_p40.txt) |
 |  | 68 | Adriana Chechik | #GTA6 Wild Moment: Adriana’s Psycho Mom Drama | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1132_s068_adrianachechik_p43.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1132_s068_adrianachechik_p43.txt) |
 |  | 64 | Adriana Chechik | #GTA6 Glitch Chaos on Launch Day! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1124_s064_adrianachechik_p41.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1124_s064_adrianachechik_p41.txt) |
