@@ -10,6 +10,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 64 | Adriana Chechik | #GTA6 Quick Heist Triumph – Adriana's Crew Shows Skill | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1304_s064_adrianachechik_p58.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1304_s064_adrianachechik_p58.txt) |
+| 🔥 **POST THESE** | 60 | Adriana Chechik | #GTA6 Stream: Adriana's fresh style upgrade | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1306_s060_adrianachechik_p59.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1306_s060_adrianachechik_p59.txt) |
 
 ### 19/12/2026 12:00–13:00 CET
 
