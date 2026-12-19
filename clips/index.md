@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 19 Dec 2026 09:39 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 19 Dec 2026 09:49 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -10,8 +10,9 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 75 | Adriana Chechik | #GTA6 Wild police chase on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0902_s075_adrianachechik_p13.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0902_s075_adrianachechik_p13.txt) |
+| 🔥 **POST THESE** | 74 | Adriana Chechik | #GTA6 Rainy Chaos: Adriana's Missing Item | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0942_s074_adrianachechik_p21.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0942_s074_adrianachechik_p21.txt) |
 | 🔥 **POST THESE** | 64 | Adriana Chechik | Adriana's fresh ride shines #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0914_s064_adrianachechik_p15.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0914_s064_adrianachechik_p15.txt) |
-| 🔥 **POST THESE** | 63 | Adriana Chechik | #GTA6 Chaotic escape with a corpse | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0918_s063_adrianachechik_p16.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0918_s063_adrianachechik_p16.txt) |
+|  | 63 | Adriana Chechik | #GTA6 Chaotic escape with a corpse | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0918_s063_adrianachechik_p16.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0918_s063_adrianachechik_p16.txt) |
 |  | 61 | Adriana Chechik | #GTA6 Mini‑Golf Madness: Adriana's shocked moment | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0935_s061_adrianachechik_p19.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0935_s061_adrianachechik_p19.txt) |
 |  | 61 | Adriana Chechik | #GTA6 Mini‑Golf Clutch Moment! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0935_s061_adrianachechik_p20.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0935_s061_adrianachechik_p20.txt) |
 |  | 60 | Adriana Chechik | #GTA6 Adriana's Heist Countdown | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0900_s060_adrianachechik_p14.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0900_s060_adrianachechik_p14.txt) |
