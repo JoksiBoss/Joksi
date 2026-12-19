@@ -1,6 +1,6 @@
 # GTA 6 clips — newest first
 
-_Updated 19 Dec 2026 08:39 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 19 Dec 2026 08:49 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
@@ -9,9 +9,10 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
+| 🔥 **POST THESE** | 75 | Adriana Chechik | Adriana's bold move #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0841_s075_adrianachechik_p10.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0841_s075_adrianachechik_p10.txt) |
 | 🔥 **POST THESE** | 70 | Adriana Chechik | #GTA6 Mystery Car Confusion on Launch Day! | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0825_s070_adrianachechik_p07.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0825_s070_adrianachechik_p07.txt) |
 | 🔥 **POST THESE** | 70 | Adriana Chechik | #GTA6 Glitch on the Roof – Unexpected Visitor | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0800_s070_adrianachechik_p03.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0800_s070_adrianachechik_p03.txt) |
-| 🔥 **POST THESE** | 69 | Adriana Chechik | #GTA6 Jewelry Heist Talk | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0823_s069_adrianachechik_p08.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0823_s069_adrianachechik_p08.txt) |
+|  | 69 | Adriana Chechik | #GTA6 Jewelry Heist Talk | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0823_s069_adrianachechik_p08.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0823_s069_adrianachechik_p08.txt) |
 |  | 69 | Adriana Chechik | #GTA6 Shooting Range Friday Vibes | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0815_s069_adrianachechik_p05.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0815_s069_adrianachechik_p05.txt) |
 |  | 64 | Adriana Chechik | Adriana abandons the empty range for food #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0817_s064_adrianachechik_p06.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0817_s064_adrianachechik_p06.txt) |
 |  | 59 | Adriana Chechik | Adriana: "Oh all right I upgraded it" #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0834_s059_adrianachechik_p09.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-0834_s059_adrianachechik_p09.txt) |
