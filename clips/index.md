@@ -10,6 +10,7 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 | | Score | Creator | Title | Video | Title + description |
 |---|---|---|---|---|---|
 | 🔥 **POST THESE** | 75 | Adriana Chechik | Adriana's GTA 6 Online Frustration #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1208_s075_adrianachechik_p47.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1208_s075_adrianachechik_p47.txt) |
+| 🔥 **POST THESE** | 65 | Adriana Chechik | #GTA6 Crash Drama on Launch Day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1203_s065_adrianachechik_p48.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1203_s065_adrianachechik_p48.txt) |
 
 ### 19/12/2026 11:00–12:00 CET
 
