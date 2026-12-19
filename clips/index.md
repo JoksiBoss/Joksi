@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 19 Dec 2026 12:59 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 19 Dec 2026 13:09 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 19/12/2026 13:00–14:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 64 | Adriana Chechik | #GTA6 Quick Heist Triumph – Adriana's Crew Shows Skill | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1304_s064_adrianachechik_p58.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261219/20261219-1304_s064_adrianachechik_p58.txt) |
 
 ### 19/12/2026 12:00–13:00 CET
 
@@ -1010,13 +1016,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 71 | MontanaBlack | Monte testet sein Fahrzeug – plötzliches Durcheinander #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1116_s071_montanablack88_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1116_s071_montanablack88_p02.txt) |
 |  | 69 | MontanaBlack | #GTA6 Monte verliert sein Testauto – was passiert? | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1121_s069_montanablack88_p04.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1121_s069_montanablack88_p04.txt) |
 |  | 67 | MontanaBlack | Monte über das verrückte Fahrzeug‑Moment #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1149_s067_montanablack88_p08.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1149_s067_montanablack88_p08.txt) |
-
-### 01/12/2026 04:00–05:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 65 | Nick Eh 30 | #GTA6 Nick hunts an alligator at a gas station | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0437_s065_nickeh30_p25.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0437_s065_nickeh30_p25.txt) |
-| 🔥 **POST THESE** | 65 | Nick Eh 30 | #GTA6 Bike Madness Inside a Strip Club? | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0403_s065_nickeh30_p22.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0403_s065_nickeh30_p22.txt) |
-| 🔥 **POST THESE** | 60 | Nick Eh 30 | #GTA6 Launch Day: Nick speeds to the beach | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0420_s060_nickeh30_p24.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0420_s060_nickeh30_p24.txt) |
-|  | 53 | Nick Eh 30 | #GTA6 Nick hunts the Bugatti on launch day | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0410_s053_nickeh30_p23.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0410_s053_nickeh30_p23.txt) |
-|  | 43 | Nick Eh 30 | GTA 6 Broke Nick #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0440_s043_nickeh30_p26.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/nickeh30-20261201/20261201-0440_s043_nickeh30_p26.txt) |
