@@ -1,9 +1,15 @@
 # GTA 6 clips — newest first
 
-_Updated 19 Dec 2026 13:10 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
+_Updated 21 Dec 2026 10:39 CET · [All releases](https://github.com/JoksiBoss/Joksi/releases)_
 
 Download on your tablet: tap **MP4** to save the video, tap **TXT** for the ready-to-paste title + description.
 Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
+
+### 21/12/2026 10:00–11:00 CET
+
+| | Score | Creator | Title | Video | Title + description |
+|---|---|---|---|---|---|
+| 🔥 **POST THESE** | 51 | Adriana Chechik | Adriana's heartfelt monologue #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261221/20261221-1035_s051_adrianachechik_p01.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/adrianachechik-20261221/20261221-1035_s051_adrianachechik_p01.txt) |
 
 ### 19/12/2026 13:00–14:00 CET
 
@@ -1003,18 +1009,3 @@ Post only the 🔥 **POST THESE** clips (best 2–3 per hour), not all of them.
 |  | 67 | MontanaBlack | Monte kämpft mit einem Baum #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1210_s067_montanablack88_p13.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1210_s067_montanablack88_p13.txt) |
 |  | 60 | MontanaBlack | Monte entfernt 6 Sterne im #GTA6 Launch-Stream | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1255_s060_montanablack88_p20.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1255_s060_montanablack88_p20.txt) |
 |  | 60 | MontanaBlack | Monte kämpft gegen den Baum #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1213_s060_montanablack88_p14.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1213_s060_montanablack88_p14.txt) |
-
-### 01/12/2026 11:00–12:00 CET
-
-| | Score | Creator | Title | Video | Title + description |
-|---|---|---|---|---|---|
-| 🔥 **POST THESE** | 82 | MontanaBlack | Monte will chillen, aber #GTA6 lässt nicht nach | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1143_s082_montanablack88_p07.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1143_s082_montanablack88_p07.txt) |
-| 🔥 **POST THESE** | 81 | MontanaBlack | Monte sucht das perfekte Auto #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1154_s081_montanablack88_p09.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1154_s081_montanablack88_p09.txt) |
-| 🔥 **POST THESE** | 78 | MontanaBlack | Monte's Verwirrung beim Fahrzeugtest #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1135_s078_montanablack88_p05.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1135_s078_montanablack88_p05.txt) |
-|  | 76 | MontanaBlack | Monte’s Telefonchaos beim Fahrzeugtest #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1124_s076_montanablack88_p03.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1124_s076_montanablack88_p03.txt) |
-|  | 75 | MontanaBlack | Monte macht Pose für Lucia #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1132_s075_montanablack88_p06.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1132_s075_montanablack88_p06.txt) |
-|  | 74 | MontanaBlack | Monte testet sein Fahrzeug – Danke, Mr. Devil! #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1156_s074_montanablack88_p10.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1156_s074_montanablack88_p10.txt) |
-|  | 74 | MontanaBlack | Monte zeigt sein sexy Auto im #GTA6 Launchday | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1114_s074_montanablack88_p01.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1114_s074_montanablack88_p01.txt) |
-|  | 71 | MontanaBlack | Monte testet sein Fahrzeug – plötzliches Durcheinander #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1116_s071_montanablack88_p02.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1116_s071_montanablack88_p02.txt) |
-|  | 69 | MontanaBlack | #GTA6 Monte verliert sein Testauto – was passiert? | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1121_s069_montanablack88_p04.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1121_s069_montanablack88_p04.txt) |
-|  | 67 | MontanaBlack | Monte über das verrückte Fahrzeug‑Moment #GTA6 | [MP4](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1149_s067_montanablack88_p08.mp4) | [TXT](https://github.com/JoksiBoss/Joksi/releases/download/montanablack88-20261201/20261201-1149_s067_montanablack88_p08.txt) |
